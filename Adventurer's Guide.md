@@ -1069,25 +1069,19 @@ We’ll start by creating Varia, the elven berserker.
 ### Origins
 
 Who is your character? Where do they come from?
-
 What drives them forward?
 
-  Creating your character generally begins by asking
 
+Creating your character generally begins by asking
 yourself a series of questions about not just the type
 of adventurer you want to play but also what type
 of person they are and how they came to be who
-
 they are.
 
-  Origins are detailed later on in the book but
-
+Origins are detailed later on in the book but
 consist of four main aspects: heritage, culture,
-
 background, and destiny. As you go through the
-
 character creation process, each of these aspects
-
 will help you flesh out more details about your
 character or prompt you to determine traits you
 otherwise may not have considered.
@@ -1114,24 +1108,16 @@ A veteran of a war that ended centuries ago, Varia is
 ### Heritage
 
 Characters in the world belong to a heritage which
-
 includes certain biological characteristics and defines
-
 some aspects of their physical appearance. Other
-
 things, such as a character’s speed and size, are
-
 also derived from their heritage. While a heritage
-
 may be a factor in your character’s story, that’s just
-
 the beginning. Who they are is defined by the
-
 experiences and the actions that lead them to
-
 where they are now.
 
-   Choosing a heritage grants your character access
+Choosing a heritage grants your character access
  to additional traits and a heritage gift, which helps
  you make your character stand out from the crowd.
  For example, a dragonborn’s trait allows them to
@@ -1140,8 +1126,10 @@ where they are now.
  freeze their enemies. Meanwhile some dragonborn
  have scales like iron while others have developed
  aquatic adaptations.
-   In addition, as your character levels up, they choose
+
+In addition, as your character levels up, they choose
  a paragon heritage gift that is unique to their heritage.
+
 <aside>
 
 <header>BUILDING VARIA</header>
@@ -1164,7 +1152,8 @@ She was born with the gift of preternatural awareness,
  provides a number of traits including proficiencies,
  languages, and other benefits related to the culture
  that influenced their development.
-   One of the key things to keep in mind during
+
+One of the key things to keep in mind during
  character creation is that culture options are
  universal and aren’t limited to specific heritages.
  This opens up a number of fun and interesting
@@ -1192,7 +1181,7 @@ Varia grew up as part of a war horde that attracted her
 
 <section class="multi-col" id="pg_14">
 
-        Thus she has the warhordling culture, which represents
+Thus she has the warhordling culture, which represents
      her earlier years supporting not just her parents but the
      war horde as a whole. She gains the Aggressive, Menacing,
      War Horde Weapon Training, and Wartime Scrounger
@@ -1202,18 +1191,17 @@ Varia grew up as part of a war horde that attracted her
 
 
 ### Background
-If a culture tells how a character started, their back-
-ground helps outline where their journey led. There
+
+If a culture tells how a character started, their background helps outline where their journey led. There
 are a number of backgrounds to choose from each
 of which provides bonuses to your ability scores,
-additional proficiencies, and features your char-
-acter can use while adventuring.
-   That’s just mechanics though, and thinking
+additional proficiencies, and features your character can use while adventuring.
+
+That’s just mechanics though, and thinking
 about the details of how a background influences
 your character’s thoughts and actions is a great
 way to add depth to a concept. Deciding on your
-character’s memento (an object of personal impor-
-tance) and connection (a person who matters to
+character’s memento (an object of personal importance) and connection (a person who matters to
 them) helps you create stakes in the world.
 
 <aside>
@@ -1273,7 +1261,8 @@ help you better understand who they are and where
 you want them to go, but also help the Narrator get
 an idea of what you’re looking for as a player. It is a
 summation of their motivations, goals and outlook.
-   It also provides your character an edge at key
+
+It also provides your character an edge at key
 moments that would help them move toward that
 destiny. More details can be found in Chapter 2:
 Origins.
@@ -1307,9 +1296,10 @@ the world in different ways. Class is the term used
 to broadly describe the set of skills and abilities they
 use while confronting the challenges of the world.
 
-  While your origin describes your character’s past,
+While your origin describes your character’s past,
 your class represents what they are doing now.
-  Choosing a class for your character provides them
+
+Choosing a class for your character provides them
 with class features, the unique talents and expertise
 inherent to their class that set them apart from other
 classes. In addition, you also gain certain proficien-
@@ -1320,7 +1310,8 @@ and more. Proficiencies essentially outline the things
 your character can do well, such as performing for
 a packed room or holding on to their sanity after a
 particularly powerful psychic spell.
-  Depending on which class you choose, between 1st
+
+Depending on which class you choose, between 1st
 and 3rd level you select a class archetype. Every class
 has its own set of disciplines that each specialize in
 one particular aspect of the adventuring tradition.
@@ -1336,14 +1327,17 @@ adventuring and gaining experience points (XP).
 A good way to picture a character at this level is
 to see them as a newcomer to some of the more
 difficult challenges you’ll face.
-  Record your level on the character sheet as 1st level
+
+Record your level on the character sheet as 1st level
 and indicate that your starting experience is zero.
-  Depending on the campaign your Narrator is
+
+Depending on the campaign your Narrator is
 making for the group, your game’s stakes may be
 high enough that your character starts at a higher
 level. In those cases think about what dangerous
          and fascinating events may have brought you to
          that point as you begin creating your character.
+
 
                     Skill Specialties
      At 1st level you gain your first two skill specialties, chosen
@@ -1377,7 +1371,6 @@ Your character’s hit points provide a rough idea of
          modifier which will be covered later in the character
          creation process. Another use for Hit Dice is the
          ability to roll them in order to recover hit points
-
          during a short rest.
 
 The total number of hit points you have available
@@ -1395,26 +1388,23 @@ Your proficiency bonus can be found in the table
          with a +2 to proficiency and that bonus applies to a
          number of important character elements:
 
-             • Attacks you make with weapons you are
-               proficient with.
-             • Spell attacks cast against your adversaries.
-             • Ability checks made using proficiency-
-               based skills.
-
-
-
+- Attacks you make with weapons you are
+  proficient with.
+- Spell attacks cast against your adversaries.
+- Ability checks made using proficiency-
+  based skills.
 
 Unless noted otherwise, when rounding in Level Up you
-
 round down.
 
 
-    • Ability checks made to utilize tools that you
+- Ability checks made to utilize tools that you
       are proficient with.
-    • Saving throw DCs for features, spells, and
+-  Saving throw DCs for features, spells, and
       traits you use.
-    • Saving throws you have proficiency in.
-  Proficiencies come from a number of sources,
+-  Saving throws you have proficiency in.
+
+Proficiencies come from a number of sources,
 including backgrounds, classes, feats, and more. Be
 sure to keep a look out for when your character gains
 a proficiency and note it on the character sheet.
@@ -1471,42 +1461,64 @@ gained from their background.
 
 <section class="multi-col" id="pg_17">
 
-TABLE: ABILITY SCORES IN THEORY AND PRACTICE                                     TABLE: ABILITY SCORES AND MODIFIERS
+TABLE: ABILITY SCORES AND MODIFIERS
 
- STRENGTH                                                                              SCORE           MODIFIER
+      SCORE      |     MODIFIER
+:---------------:|:-------------:
+         1       |        -5
+       2–3       |        -4
+       4–5       |        -3
+       6–7       |        -2
+       8–9       |        -1
+       10–11     |        +0
+       12–13     |        +1
+       14–15     |        +2
+       16–17     |        +3
+      18–19      |        +4
+      20–21      |        +5
+      22–23      |        +6
+      24–25      |        +7
+      26–27      |        +8
+      28–29      |        +9
+        30       |        +10
 
- How hard can I hit with this weapon?                                                     1               –5
 
-                                                                                        2–3               –4
+TABLE: ABILITY SCORES IN THEORY AND PRACTICE                                     
+
+ STRENGTH                                                                        
+
+ How hard can I hit with this weapon?                                            
+
+                                                                                 
  Represents the physical power your character can exert upon
- the world.                                                                             4–5               –3
+ the world.                                                                      
    Important for: berserkers, fighters, heralds.
-                                                                                        6–7               –2
+                                                                                 
  DEXTERITY
-                                                                                        8–9               –1
+                                                                                 
  Can I avoid getting hit by their weapon?
-                                                                                        10–11             +0
+                                                                                 
 
- Represents your character’s physical agility and reflexes.                             12–13             +1
+ Represents your character’s physical agility and reflexes.                      
    Important for: adept, fighters, rangers, rogues.
-                                                                                        14–15             +2
+                                                                                 
  CONSTITUTION
-                                                                                        16–17             +3
+                                                                                 
  How many strikes from their weapon can I take?
-                                                                                       18–19              +4
+                                                                                 
 
- Represents your character’s health, stamina, and endurance.                           20–21              +5
+ Represents your character’s health, stamina, and endurance.                     
    Important for: everyone (especially characters intending to take
- significant amounts of damage).                                                       22–23              +6
+ significant amounts of damage).                                                 
 
  INTELLIGENCE
-                                                                                       24–25              +7
+                                                                                 
 
-                                                                                       26–27              +8
+                                                                                 
  Theoretically, I can calculate how many strikes I can take before I pass out.
-                                                                                       28–29              +9
+                                                                                 
  Represents your character’s mental power, including information
- recall and general knowledge.                                                           30               +10
+ recall and general knowledge.                                                   
    Important for: warlocks , wizards.
 
  WISDOM
@@ -1529,24 +1541,28 @@ TABLE: ABILITY SCORES IN THEORY AND PRACTICE                                    
 
 <section class="multi-col" id="pg_18">
 
-   The final ability scores will determine your ability
+The final ability scores will determine your ability
  modifiers, which can be seen in the Ability Scores       
  and Modifiers table.                                     
-   To figure out your ability modifier without the        
+
+To figure out your ability modifier without the        
  table, subtract 10 from an ability score and then        
  divide the result by 2 (round down). Record the          
  modifier next to your ability scores.                    
                                                           
- Variant: Standard Ability Array                          
- Instead of rolling dice to determine your six ability    
+Variant: Standard Ability Array                          
+
+Instead of rolling dice to determine your six ability    
  scores, you may choose to use the following scores       
  instead: 15, 14, 13, 12, 10, 8.                          
                                                           
                                                           
- Variant: Custom Ability Scores                           
- With the Narrator’s approval, you can use the            
+Variant: Custom Ability Scores                           
+
+With the Narrator’s approval, you can use the            
  following method to create ability scores.               
-   You have 27 points to spend on ability scores.         
+
+You have 27 points to spend on ability scores.         
  The cost of each score is shown on the Ability           
  Score Point Cost table. This approach to ability         
  score generation limits the highest score to 15          
@@ -1556,21 +1572,16 @@ TABLE: ABILITY SCORES IN THEORY AND PRACTICE                                    
        TABLE: ABILITY SCORE POINT COST
                                                           
                                                           
-               SCORE              COST
-                                                          
-                 8                  0                     
-                                                          
-                 9                  1                     
-                 10                 2                     
-                                                          
-                 11                 3                     
-                 12                 4                     
-                                                          
-                 13                 5                     
-                                                          
-                 14                 7
-                                                          
-                 15                 9                     
+|  SCORE    |    COST
+|:---------:|:-------:|                                                    
+|    8      |      0                     
+|    9      |      1                     
+|    10     |      2                     
+|    11     |      3                     
+|    12     |      4                     
+|    13     |      5                     
+|    14     |      7
+|    15     |      9                     
                                                           
                                                           
 <aside>
@@ -1596,7 +1607,7 @@ Next, we’ll add in our bonuses from Varia’s background.
 
 Our final ability scores for Varia are thus: Strength 16
   (+3), Dexterity 10 (+0), Constitution 14 (+2), Intelligence
-  8 (–1), Wisdom 12 (+1), Charisma 14 (+2).
+  8 (-1), Wisdom 12 (+1), Charisma 14 (+2).
 
 Now that we know her final Constitution score and its
   modifier (+2) we add +2 to her 1st level hit points (12 +2)
@@ -1606,43 +1617,45 @@ Now that we know her final Constitution score and its
 
 
 Gear Up for Adventure
+
 Your character begins the game with starting
 equipment determined by their background and
 class. Starting equipment includes everything from
 weapons and armor to general tools and items. Be
 sure to record your starting equipment on the
 character sheet.
-  If you’d like to have more flexibility in the gear your
+
+If you’d like to have more flexibility in the gear your
 character starts the game with you can alternatively
 use your class’ gold pieces (gp) to buy your own.
-  Be sure to keep in mind that your character has to
+
+Be sure to keep in mind that your character has to
 carry everything you buy! Strength scores determine
 the maximum amount of equipment characters can
 carry. Avoid going over a total weight in pounds
 greater than your Strength score times 15, and be
 mindful of any bulky items that weigh over 40
 pounds or are larger than 2 feet across.
-  If your character is going on a journey, they will
+
+If your character is going on a journey, they will
 also need to carry food and water with them (or
 whatever it is they eat and drink). You can carry
 a number of days’ Supply equal to your Strength
 score, in addition to your equipment, weapons,
 and armor.
-                                                          
-                                                          
-                                                          
-                                                          
 
 </section>
 
 <section class="multi-col" id="pg_19">
 
 Defense
+
 Your Armor Class (AC) represents your charac-
 ter’s ability to avoid sustaining damage in battle.
 Numerous things affect your AC in various ways,
 such as armor, traits, features, Dexterity and more.
-  Unarmored, your character’s AC is 10 + their
+
+Unarmored, your character’s AC is 10 + their
 Dexterity modifier. While wearing armor, utilizing
 shields, or taking advantage of traits and features,
 the AC calculation will differ based on the circum-
@@ -1650,10 +1663,12 @@ stances. For equipment the details of AC calculation
 are available as part of an item’s description, and the
 criteria and effects of other options are listed in your
 character’s class, heritage, or culture.
-  When your character is subject to more than one
+
+When your character is subject to more than one
 way to calculate their AC, you can choose which
 one to apply.
-  One of the key things to remember when making
+
+One of the key things to remember when making
 your character is that not everyone can use armor
 and shields. Your character must be proficient with
 armor and shields in order to use them with any
@@ -1662,31 +1677,53 @@ struggling to use either without knowing how to
 properly do so (see Chapter 4: Equipment).
 
 Save Difficulty Classes
+
 Some of your attacks and spells may force your target
 to make a saving throw to resist it. You have two
 saving throw difficulty classes (DCs), one used for
-                                                             Melee weapons use your character’s Strength
 combat maneuvers, and the other for spellcasting.
-                                                           modifier or Dexterity modifier for attack and
-  Maneuver save DC = 8 + your proficiency bonus +
-                                                           damage rolls.
+                                                          
+Maneuver save DC = 8 + your proficiency bonus +
 your Strength or Dexterity modifier.
-                                                             Meanwhile, ranged weapons use Dexterity for
-  Spell save DC = 8 + your proficiency bonus + your
-                                                           attack and damage rolls. Some weapons with the
+                                                          
+
+Spell save DC = 8 + your proficiency bonus + your
 spellcasting ability modifier.
-                                                           thrown property, such as javelins, allow you to
-                                                           use your character’s Strength modifier instead.
-Offense                                                      All attacks also indicate the type of damage they
-Weapons are the bread and butter of any savvy              deal. A sickle deals slashing damage while a heavy
-adventurer, even those who use them as only a              maul deals bludgeoning damage. Damage types,
-last resort.                                               besides being cool aspects of your character, also
-  Weapon attacks are made by rolling a d20 and             come into play as some situations may call for one
-adding your proficiency bonus (as long as your             type of damage type over the other.
-character is actually proficient with the weapon) and        Some special attacks (basic combat maneuvers
-the appropriate ability modifier. Weapon damage is         that you use to grapple or shove a creature) instead
-calculated by rolling the weapon’s damage die and          do an amount of damage called basic melee damage.
-adding any applicable modifiers.                           This is equal to 1 + your Strength modifier.
+                                                          
+                                                          
+Offense
+
+Weapons are the bread and butter of any savvy             
+adventurer, even those who use them as only a             
+last resort.                                              
+
+Weapon attacks are made by rolling a d20 and            
+adding your proficiency bonus (as long as your            
+character is actually proficient with the weapon) and     
+the appropriate ability modifier. Weapon damage is        
+calculated by rolling the weapon’s damage die and         
+adding any applicable modifiers.                          
+
+Melee weapons use your character’s Strength
+ modifier or Dexterity modifier for attack and
+ damage rolls.
+
+Meanwhile, ranged weapons use Dexterity for
+ attack and damage rolls. Some weapons with the
+ thrown property, such as javelins, allow you to
+ use your character’s Strength modifier instead.
+
+All attacks also indicate the type of damage they
+ deal. A sickle deals slashing damage while a heavy
+ maul deals bludgeoning damage. Damage types,
+ besides being cool aspects of your character, also
+ come into play as some situations may call for one
+ type of damage type over the other.
+
+Some special attacks (basic combat maneuvers
+ that you use to grapple or shove a creature) instead
+ do an amount of damage called basic melee damage.
+ This is equal to 1 + your Strength modifier.
 
 </section>
 
@@ -1838,32 +1875,31 @@ increase your hit point maximum by that amount.
 The challenges your characters face and the adven-
 tures they take can be classified into five main tiers
 of play. Tiers of play help give you an idea of what
-
 to expect involving the scale of the challenges you
 face and how the world generally reacts to you.
-  At tier 0 (levels 1st–2nd) your characters are
+
+At tier 0 (levels 1st–2nd) your characters are
 entirely new to adventuring, just beginning to learn
 how dangerous the world around them can really be.
-  At tier 1 (levels 3rd–4th) your characters are
-local heroes. They are coming into their own as
 
+At tier 1 (levels 3rd–4th) your characters are
+local heroes. They are coming into their own as
 adventurers and learning the basic elements of their
 classes. Threats are small in scale and scope.
-  At tier 2 (levels 5th–10th) your characters are
 
+At tier 2 (levels 5th–10th) your characters are
 regional heroes. They are accessing new levels of
 martial or magical power and can use skills, features,
 and magic that attract attention and acclaim.
 
-  At tier 3 (levels 11th–16th) your characters are
+At tier 3 (levels 11th–16th) your characters are
 masters of their craft, well beyond the abilities of
 other people and even other adventurers. Spells can
-
-
 bend the definition of what’s possible while martial
 characters taking to the battlefield can and have
 turned the tides of massive battles.
-  At tier 4 (levels 17th–20th) your characters have
+
+At tier 4 (levels 17th–20th) your characters have
 reached a point where the challenges they face are
 of world-changing size and proportion. At this tier,
 your character’s actions have the potential to funda-
@@ -1871,27 +1907,28 @@ mentally alter the lives and wellbeing of those that
 rely on (or fear) them.
 
 TABLE: CHARACTER ADVANCEMENT
-  EXPERIENCE         LEVEL     PROFICIENCY BONUS
-  0                   1st               +2
-  300                 2nd               +2
-  900                 3rd               +2
-  2,700               4th               +2
-  6,500               5th               +3
-  14,000              6th               +3
-  23,000              7th               +3
-  34,000              8th               +3
-  48,000              9th               +4
-  64,000              10th              +4
-  85,000              11th              +4
-  100,000             12th              +4
-  120,000             13th              +5
-  140,000             14th              +5
-  165,000             15th              +5
-  195,000             16th              +5
-  225,000             17th              +6
-  265,000             18th              +6
-  305,000             19th              +6
-  355,000            20th               +6
+| EXPERIENCE  |    LEVEL   | PROFICIENCY BONUS
+|-------------|:----------:|:-----------------:
+| 0           |     1st    |          +2
+| 300         |     2nd    |          +2
+| 900         |     3rd    |          +2
+| 2,700       |     4th    |          +2
+| 6,500       |     5th    |          +3
+| 14,000      |     6th    |          +3
+| 23,000      |     7th    |          +3
+| 34,000      |     8th    |          +3
+| 48,000      |     9th    |          +4
+| 64,000      |     10th   |          +4
+| 85,000      |     11th   |          +4
+| 100,000     |     12th   |          +4
+| 120,000     |     13th   |          +5
+| 140,000     |     14th   |          +5
+| 165,000     |     15th   |          +5
+| 195,000     |     16th   |          +5
+| 225,000     |     17th   |          +6
+| 265,000     |     18th   |          +6
+| 305,000     |     19th   |          +6
+| 355,000     |    20th    |          +6
 
 </section>
 
@@ -6390,7 +6427,7 @@ with in this way but you gain an expertise die on        after transformation.
 checks made to influence it. The knowledge and             If your character would remain an adventurer,
 awareness of a creature is limited by its intellect or   you may choose and become an appropriate crea-
 perceptions, but most give you information about         ture with a CR equal to or lower than your class
-nearby locations, monsters in the area, and knowl-       level –2 (as per the spell true polymorph, except
+nearby locations, monsters in the area, and knowl-       level -2 (as per the spell true polymorph, except
 edge of whatever it perceived within the past day.       that this transformation is permanent and cannot
   This connection lasts for up to 1 hour or until        be dispelled.)
 you use an action to end it.                               If your character would not remain an adventurer,
@@ -13412,7 +13449,7 @@ one of the following.
    While you are conscious, any ally within range
                                                         At 7th level, choose one of the following.
    of your Commanding Presence that makes an
-   attack roll can choose to roll with a –5 penalty.
+   attack roll can choose to roll with a -5 penalty.
    If the attack hits, the attack deals an extra 2d6       Desperate Avoidance
    damage. At 15th level, the amount of extra              When you make a saving throw you can choose to
    damage increases to 3d6.                                make the saving throw with advantage, but you
@@ -14656,7 +14693,7 @@ gain a level, you may change this choice.                 with it; the apparent 
    Once per turn, when you make an attack with            of your choice that can see or hear you. On
    a ranged weapon you can choose to add your             a failure, until the end of your next turn the
    proficiency bonus to the damage roll.                  creatures have disadvantage on Perception checks
-                                                          and a –5 to their passive Perception scores.
+                                                          and a -5 to their passive Perception scores.
 
 </section>
 
@@ -21277,7 +21314,7 @@ compared to the unknown dangers on the trail.
           way towards better things. Dining and lodging               circles is useful when seeking out nobility, heads
           in poor social circles is useful when seeking out           of state, royalty, or any leader or high-ranking
           underworld contacts, fences, and assassins. A               member of a major organization. A rich lifestyle
-          poor lifestyle inflicts a –1 Prestige penalty (to a         grants a +1 Prestige bonus.
+          poor lifestyle inflicts a -1 Prestige penalty (to a         grants a +1 Prestige bonus.
           minimum of 0).
                                                                    Spending Gold
                                                                    There are many motivations for beginning an adven-
@@ -24248,7 +24285,7 @@ beings — can have scores as high as 30.                  An ability check test
 Ability Scores and Modifiers                             Narrator calls for an ability check when a creature
                                                          attempts any action (other than an attack) that has
 Each ability has a modifier, derived from its score,     a chance of failure. When an outcome is uncertain,
-ranging from –5 (for a score of 1) to +10 (for a score   it is determined by a roll of the dice.
+ranging from -5 (for a score of 1) to +10 (for a score   it is determined by a roll of the dice.
 of 30). Table: Ability Scores and Modifiers lists the       For every ability check, the Narrator decides which
 ability modifiers for the range of possible ability      of the six abilities is relevant to the task at hand and
 scores, from 1 to 30, but note only through extraor-     the difficulty of the task, represented by a Difficulty
@@ -24263,15 +24300,15 @@ associated scores.                                       is a success and the ch
        TABLE: ABILITY SCORES AND MODIFIERS               it’s a failure.
               SCORE             MODIFIER
 
-                 1                 –5
+                 1                 -5
 
-                2–3                –4
+                2–3                -4
 
-                4–5                –3
+                4–5                -3
 
-                6–7                –2
+                6–7                -2
 
-                8–9                –1
+                8–9                -1
 
                10–11               +0
 
@@ -24867,9 +24904,9 @@ holy symbols, gods, morality, prophecy, undead.         tracking, wayfinding.
   10 Maneuver quickly through a light crowd; rappel
      safely down a rope                                      Deception is usually contested by a creature’s
   15   Do a standing flip; keep your balance in a sudden,    passive Insight.
-       strong earthquake                                      –2	Victim wants to believe the lie, as it’s convenient
+       strong earthquake                                      -2	Victim wants to believe the lie, as it’s convenient
   18   Balance along a tightrope; swing from a chandelier         or beautiful
-  20 Contort into a space too narrow for your body to         –2 Victim trusts the liar deeply and implicitly
+  20 Contort into a space too narrow for your body to         -2 Victim trusts the liar deeply and implicitly
      fit through; escape basic shackles                       +2 Victim stands to lose something from the lie
 
  Animal Handling                                              +4 Victim is undertaking serious risk by believing the lie
@@ -24962,9 +24999,9 @@ Nature                                                         15   Make an obje
                                                               ception of the creature you’re hiding from. The following
  20 Anticipate natural disasters from local animal            modifiers are appropriate.
     behavior; assess the long-term health of a natural
-                                                               –2	The hider is wearing distinctive or bright garments
+                                                               -2	The hider is wearing distinctive or bright garments
     environment from a short examination
-                                                               –2	The area is still and there’s little movement otherwise
+                                                               -2	The area is still and there’s little movement otherwise
 Perception                                                     +2	The hider is wearing common or subdued garments
 Also see Sleight of Hand and Stealth.                          +2 The area is active and there are distractions
  10   Spot a hunter’s trap before bumbling into it; notice
@@ -24987,9 +25024,9 @@ Performance                                                    20 Light a campfi
  15   Give a performance that catches the attention of a
                                                               Treasure for more information on tracking.
       potential patron; show off for a minor noble
-                                                                –2	The quarry traveled on a commonly used path
+                                                                -2	The quarry traveled on a commonly used path
  18   Draw a substantial crowd through busking; cause a
-      massive distraction                                       –2 Firm ground with faint tracks
+      massive distraction                                       -2 Firm ground with faint tracks
  20 Give a performance worthy of a lavish party; win             +2 The quarry used a new path or none at all
     over a wealthy patron                                        +2 Soft ground with distinct tracks
                                                                  +2 The quarry is in a group of 6 or more
@@ -25061,7 +25098,7 @@ Critical Failure                                          Critical Failure
         highest level spell slots. When this does not      3.    Harm. The target takes 1d4 bludgeoning,
         apply, reroll.                                              piercing, or slashing damage.
  3.     Boring Topic. You find this topic incredibly      4.       Infect Wound. The target must make a DC
-         boring. For the next 24 hours, you take a –2                12 Constitution saving throw or becomes
+         boring. For the next 24 hours, you take a -2                12 Constitution saving throw or becomes
          penalty on checks against similar targets.                  infected with sewer plague (Chapter 7:
  4.    Earworm. You are trying to concentrate but                   Maladies in Trials & Treasures).
          all you can remember is an advertising jingle.    5.   O pen Wound. The target takes 1 ongoing
@@ -25130,7 +25167,7 @@ Critical Success
           tor’s choice) gains the broken condition.           2.     Escalating Tension. The target calls over some
    2.   Jam. You jam your fingers or toes, and for                   friends that are not fans of you and your cause.
           the next 10 minutes your melee attack bonus         3.      False Negative. You believe something truthful
-          or AC are reduced by –1 (Narrator’s choice).                 that the target says to be a lie.
+          or AC are reduced by -1 (Narrator’s choice).                 that the target says to be a lie.
    3.     Loosened Latch. Something you are wearing          4.       Gossip. After this conversation, the attitudes
            inexplicably gains the broken condition                      of the target’s close allies worsen towards
            (Narrator’s choice).                                         you. Someone who was apathetic might be
@@ -30483,7 +30520,7 @@ own material component.
                                                           unoccupied space). A target native to a different
 Rare: Aurana’s Augmented Awaken. When cast at             plane is instead banished to its native plane.
   higher levels, add 30 days to the charm effect of         At the end of each of its turns, a banished creature
-  this spell for every 2 slot levels above 5th.           can repeat the saving throw with a –1 penalty for
+  this spell for every 2 slot levels above 5th.           can repeat the saving throw with a -1 penalty for
 Rare: Sidoneth’s Slippery Awaken. Oozes can be            each round it has spent banished, returning on a
   targeted by this spell.                                 success. If the spell ends before its maximum
                                                           duration, the target reappears in the space it left
@@ -31374,7 +31411,7 @@ Speed 30 ft.; burrow 30 ft. (Earth only); fly 30 ft.
                                                             Conjure Woodland Beings
                                                             4th-level (conjuration; nature)
  STR     DEX        CON       INT     WIS        CHA        Classes: Druid
-12 (+1) 12 (+1)    15 (+2)   10 (+0) 10 (+0)     6 (–2)
+12 (+1) 12 (+1)    15 (+2)   10 (+0) 10 (+0)     6 (-2)
                                                             Casting Time: 1 action
 Damage Immunities fire (Fire only), poison                  Range: Medium (60 feet)
 Condition Immunities fatigue, paralyzed, petrified,
@@ -33037,7 +33074,7 @@ takes 3d8 force damage.                                 HP 217 (15d20+60)
   Cast at Higher Levels. The damage increases by        Speed 50 ft., climb 30 ft.
 1d8 for each slot level above 1st.
                                                          STR      DEX       CON       INT     WIS      CHA
-Rare: Vorax-Hul’s Mighty Force Punch. The target is     25 (+7)   6 (–2)   18 (+4)   10 (+0) 10 (+0)   7 (–2)
+Rare: Vorax-Hul’s Mighty Force Punch. The target is     25 (+7)   6 (-2)   18 (+4)   10 (+0) 10 (+0)   7 (-2)
   pushed 5 feet away from you for every 10 points       Damage Vulnerabilities fire
   of damage dealt.                                      Damage Resistances bludgeoning, piercing
                                                         Condition Immunities charmed, frightened, grap-
@@ -35504,7 +35541,7 @@ reattaches itself.                                         Target: One creature 
  the target to fit inside. The sphere can be destroyed       closes all mortal wounds and restores any missing
  without harming anyone inside by being dealt at             body parts.
  least 15 force damage at once or by being targeted             Being raised from the dead takes a toll on the
- with a dispel magic spell cast using a 4th-level or         body, mind, and spirit. The target takes a –4 penalty
+ with a dispel magic spell cast using a 4th-level or         body, mind, and spirit. The target takes a -4 penalty
  higher spell slot. The sphere is immune to all other        to attack rolls, saving throws, and ability checks.
  damage, and no spell effects, physical objects, or          At the conclusion of each long rest, the penalty is
  anything else can pass through, though a target             reduced by 1 until the target completely recovers.
@@ -35639,7 +35676,7 @@ extradimensional space can see out of a 3-foot-by-
                                                          KNOWLEDGE OR                                    DC
                                                          PHYSICAL CONNECTION                           MODIFIER
 
-                                                         You have heard of the target                    –5
+                                                         You have heard of the target                    -5
 
                                                          You have met the target                         +0
 
@@ -38294,7 +38331,7 @@ TABLE: RELIGIOUS CONSPIRACIES
  HP 51 (6d12 + 12; bloodied 25)                              HP 3 (1d4 + 1; bloodied 1)
  Speed 20 ft.                                                Speed 20 ft., burrow 5 ft.
    STR      DEX       CON       INT       WIS      CHA         STR      DEX       CON        INT       WIS      CHA
-  18 (+4)   6 (–2)   14 (+2)   10 (+0)   10 (+0)   8 (–1)     4 (–3)   10 (+0)   12 (+1)    2 (–4)    12 (+1)   4 (–3)
+  18 (+4)   6 (-2)   14 (+2)   10 (+0)   10 (+0)   8 (-1)     4 (-3)   10 (+0)   12 (+1)    2 (-4)    12 (+1)   4 (-3)
  Proficiency +2; Maneuver DC 14                              Proficiency +2; Maneuver DC 10
  Damage Vulnerabilities fire                                 Senses darkvision 30 ft., passive Perception 11
  Damage Resistances bludgeoning, piercing                    Languages —
@@ -38312,7 +38349,7 @@ TABLE: RELIGIOUS CONSPIRACIES
                                                              HP 19 (3d8+6; bloodied 9)
                                                              Speed 40 ft., climb 30 ft.
                                                               STR       DEX       CON        INT       WIS      CHA
-                                                             14 (+2)   10 (+0)   14 (+2)    2 (–4)    12 (+1)   6 (–2)
+                                                             14 (+2)   10 (+0)   14 (+2)    2 (-4)    12 (+1)   6 (-2)
                                                              Proficiency +2; Maneuver DC 12
                                                              Skills Perception +3
                                                              Senses passive Perception 13
@@ -38344,8 +38381,8 @@ HP 76 (8d12 + 24; bloodied 38)
 Speed 40 ft.
                                                               Speed 30 ft.
  STR       DEX       CON         INT      WIS        CHA
-22 (+6)    8 (–1)   16 (+3)     4 (–3)   10 (+0)     6 (–2)     STR      DEX          CON       INT       WIS       CHA
-                                                               6 (–2)   14 (+2)      10 (+0)   2 (–4)    10 (+0)    4 (–3)
+22 (+6)    8 (-1)   16 (+3)     4 (-3)   10 (+0)     6 (-2)     STR      DEX          CON       INT       WIS       CHA
+                                                               6 (-2)   14 (+2)      10 (+0)   2 (-4)    10 (+0)    4 (-3)
 Proficiency +2; Maneuver DC 16
                                                               Proficiency +2; Maneuver DC 12
 Senses passive Perception 10
@@ -38381,11 +38418,11 @@ HUGE BEAST                                    2,900 XP
 AC 14 (natural armor)
                                                                STR       DEX          CON       INT       WIS       CHA
 HP 115 (11d12 + 44; bloodied 57)
-                                                              20 (+5)   10 (+0)      18 (+4)   2 (–4)    10 (+0)    4 (–3)
+                                                              20 (+5)   10 (+0)      18 (+4)   2 (-4)    10 (+0)    4 (-3)
 Speed 40 ft., climb 40 ft.
                                                               Proficiency +3; Maneuver DC 16
  STR       DEX       CON         INT      WIS        CHA      Skills Perception +3
-20 (+5)   14 (+2)   18 (+4)     6 (–2)   12 (+1)     6 (–2)
+20 (+5)   14 (+2)   18 (+4)     6 (-2)   12 (+1)     6 (-2)
                                                               Senses blindsight 60 ft., passive Perception 13
 Proficiency +3; Maneuver DC 16
                                                               Languages —
@@ -38422,7 +38459,7 @@ Rock. Ranged Weapon Attack: +8 to hit, range 50/100 ft.,
  Speed 50 ft.                                                   before the attack, the attack deals an extra 7 (2d6)
                                                                 piercing damage.
    STR         DEX       CON       INT      WIS       CHA
-  11 (+0)     19 (+4)   16 (+3)   6 (–2)   17 (+3)   14 (+2)   BONUS ACTIONS
+  11 (+0)     19 (+4)   16 (+3)   6 (-2)   17 (+3)   14 (+2)   BONUS ACTIONS
  Proficiency Bonus +2; Maneuver DC 14                          Nimble Escape. The jackalope takes the Disengage or
  Saving Throws Str +2, Dex +6, Con +5                           Hide action.
  Skills Athletics +2 (+1d4), Deception +4, Perception +5       REACTIONS
@@ -38437,7 +38474,7 @@ Rock. Ranged Weapon Attack: +8 to hit, range 50/100 ft.,
    half damage, the jackalope instead takes no damage if       HP 123 (13d10 + 52; bloodied 61)
    it succeeds on the saving throw, and only half damage       Speed 20 ft., swim 20 ft.
    if it fails.                                                 STR       DEX       CON         INT       WIS      CHA
- Keen Hearing. The jackalope has advantage on Perception       18 (+4)   10 (+0)   18 (+4)     6 (–2)    12 (+1)   6 (–2)
+ Keen Hearing. The jackalope has advantage on Perception       18 (+4)   10 (+0)   18 (+4)     6 (-2)    12 (+1)   6 (-2)
    checks that rely on hearing.                                Proficiency +3; Maneuver DC 15
  Mimicry. The jackalope can imitate sounds it hears            Skills Stealth +3
    frequently, such as a simple phrase or an animal noise.     Damage Resistances cold, fire, piercing
@@ -38480,7 +38517,7 @@ HP 30 (4d10 + 8; bloodied 15)                                ACTIONS
 Speed 40 ft.                                                 Hooves. Melee Weapon Attack: +6 to hit, reach 5 ft., one
                                                                target. Hit: 7 (1d6 + 4) bludgeoning damage. If the horse
   STR       DEX       CON        INT       WIS      CHA
- 16 (+3)   14 (+2)   14 (+2)    3 (–4)    12 (+1)   4 (–3)     moves at least 20 feet straight towards the target before
+ 16 (+3)   14 (+2)   14 (+2)    3 (-4)    12 (+1)   4 (-3)     moves at least 20 feet straight towards the target before
 Proficiency +2; Maneuver DC 13                                 the attack, the target makes a DC 14 Strength saving
 Skills Perception +3, Stealth +4 (+1d4)                        throw, falling prone on a failure.
 Senses darkvision 60 ft., passive Perception 13
@@ -38493,7 +38530,7 @@ ACTIONS
                                                              Speed 40 ft.
 Bite. Melee Weapon Attack: +5 to hit, reach 5 ft., one
  target. Hit: 8 (1d10 + 3) piercing damage.                    STR       DEX       CON         INT       WIS       CHA
-                                                              12 (+1)   14 (+2)   12 (+1)     3 (–4)    12 (+1)    6 (–2)
+                                                              12 (+1)   14 (+2)   12 (+1)     3 (-4)    12 (+1)    6 (-2)
 Claws. Melee Weapon Attack: +5 to hit, reach 5 ft., one
                                                              Proficiency +2; Maneuver DC 12
  target. Hit: 7 (1d8 + 3) slashing damage. If the tiger
@@ -38518,7 +38555,7 @@ HP 30 (4d10 + 8; bloodied 15)                                 target. Hit: 5 (1d
 Speed 50 ft.                                                  is a creature, it makes a DC 12 Strength saving throw,
                                                               falling prone on a failure.
   STR       DEX       CON        INT       WIS      CHA
- 18 (+4)   12 (+1)   14 (+2)    3 (–4)    12 (+1)   6 (–2)
+ 18 (+4)   12 (+1)   14 (+2)    3 (-4)    12 (+1)   6 (-2)
 
 Appendix D: Compatibility
 Level Up: Advanced 5th Edition (A5E) is designed             Narrator’s book with new magic items and rewarding
