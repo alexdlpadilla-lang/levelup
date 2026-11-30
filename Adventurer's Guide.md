@@ -115,7 +115,7 @@ PO Box 1858 | Southampton | SO18 6RX | United Kingdom
   - [Proficiency Bonus](#proficiency-bonus) _[16](#pg_16)_
   - [Determine Ability Scores](#determine-ability-scores) _[16](#pg_16)_
   - [Bring Your Character to Life](#bring-your-character-to-life) _[20](#pg_20)_
-  - [Why Fight Alone?](#why-fight-alone?) _[20](#pg_20)_
+  - [Why Fight Alone?](#why-fight-alone) _[20](#pg_20)_
   - [Beyond the First Steps](#beyond-the-first-steps) _[21](#pg_21)_
   - [The World and You](#the-world-and-you) _[21](#pg_21)_
 - [CHAPTER 2: Origins]() _[22](#pg_22)_
@@ -873,7 +873,7 @@ In a group check, every player makes an ability
  group succeeds in their check, the group as a whole
  succeeds. If half or less of the group succeed, the
  group as a whole fails.
- 
+
  Criticals and Fumbles
 
  When you roll a 20 on a d20 attack roll, saving
@@ -1009,241 +1009,463 @@ Good luck, have fun, and Level Up!
 
 • In a distant city, the orc attaché Rowan
      peruses the tomes in his embassy’s
-                                                   T      he world of Level Up offers an infinite combina-
-                                                          tion of possibilities and circumstances that shape
-                                                   the lives of the characters who live within it. Your
+
+
+
      extensive library in his search for the
-                                                   first step is deciding what type of character you want
-     perfect addition to his spellbook.            to create. Their personality, appearance, aspirations,
-                                                   desires, and fears are all up to you. It’s through
-• The elven warrior Varia wields an                their eyes that you’ll experience the world, and all
-     improvised battleaxe of scavenged wood        the details you give them shape how you — and by
-     and repurposed metal as she leads her orc     extension they— interact with the world and respond
-     comrades against a siege of undead. The       to what takes place during the course of gameplay.
-     weapon is no less effective in her hands as      Before diving into the mechanics of the character
-     she cleaves through brittle bone with ease.   creation process try to imagine what you’re looking
-                                                   for in a character and what interests you as a player.
-• A gnome in rich attire fit for a noble,          Are you fascinated by the dynamics between gods
-     Vi enters the court with a song on their      and mortals? Are you intrigued by combat in all its
-     lips and a flair for theatrics as golden      myriad forms? Or do you prefer to be the source of
-     magical lights trail behind them.             knowledge for the party, surprising them with just
-                                                   the right tidbit of information to save the day or
-                                                   ruin it for someone else?
+
+     perfect addition to his spellbook.
+
+• The elven warrior Varia wields an
+     improvised battleaxe of scavenged wood
+     and repurposed metal as she leads her orc
+     comrades against a siege of undead. The
+     weapon is no less effective in her hands as
+     she cleaves through brittle bone with ease.
+
+• A gnome in rich attire fit for a noble,
+     Vi enters the court with a song on their
+     lips and a flair for theatrics as golden
+     magical lights trail behind them.
+
+The world of Level Up offers an infinite combina-
+       tion of possibilities and circumstances that shape
+the lives of the characters who live within it. Your
+first step is deciding what type of character you want
+to create. Their personality, appearance, aspirations,
+desires, and fears are all up to you. It’s through
+their eyes that you’ll experience the world, and all
+the details you give them shape how you — and by
+extension they— interact with the world and respond
+to what takes place during the course of gameplay.
+
+Before diving into the mechanics of the character
+creation process try to imagine what you’re looking
+for in a character and what interests you as a player.
+Are you fascinated by the dynamics between gods
+and mortals? Are you intrigued by combat in all its
+myriad forms? Or do you prefer to be the source of
+knowledge for the party, surprising them with just
+the right tidbit of information to save the day or
+ruin it for someone else?
 
 </section>
 
 <section class="multi-col" id="pg_13">
 
-  BUILDING VARIA                                                     Choosing a heritage grants your character access
-  Let’s build an example character to walk you through the         to additional traits and a heritage gift, which helps
-  character creation process.                                      you make your character stand out from the crowd.
-    We’ll start by creating Varia, the elven berserker.            For example, a dragonborn’s trait allows them to
-                                                                   do what dragons do best and exhale a breath based
-                                                                   on that ancestry that can burn, electrify, and even
+<aside>
 
-Origins                                                            freeze their enemies. Meanwhile some dragonborn
-                                                                   have scales like iron while others have developed
+<header>BUILDING VARIA</header>
+
+Let’s build an example character to walk you through the
+  character creation process.
+
+We’ll start by creating Varia, the elven berserker.
+
+</aside>
+
+
+
+### Origins
+
 Who is your character? Where do they come from?
-                                                                   aquatic adaptations.
+
 What drives them forward?
-                                                                     In addition, as your character levels up, they choose
+
   Creating your character generally begins by asking
-                                                                   a paragon heritage gift that is unique to their heritage.
+
 yourself a series of questions about not just the type
-of adventurer you want to play but also what type                    BUILDING VARIA
+of adventurer you want to play but also what type
 of person they are and how they came to be who
-                                                                     Varia, as an elf, has access to a number of traits including
+
 they are.
-                                                                     darkvision, fey ancestry, and the ability to enter a trance
+
   Origins are detailed later on in the book but
-                                                                     rather than sleep.
+
 consist of four main aspects: heritage, culture,
-                                                                       She was born with the gift of preternatural awareness,
+
 background, and destiny. As you go through the
-                                                                     and she has long relied on her keen senses both on and off
+
 character creation process, each of these aspects
-                                                                     the battlefield.
+
 will help you flesh out more details about your
 character or prompt you to determine traits you
 otherwise may not have considered.
-                                                                   Culture
-  BUILDING VARIA                                                   Your character’s culture details the society and
-  Varia is an elf with a protective personality who begins her     circumstances that helped shape who they are. This
-  adventuring career in her late fifth century. When enraged       provides a number of traits including proficiencies,
-  she is a terrifying person to behold on the battlefield, but     languages, and other benefits related to the culture
-  invokes a great sense of safety in those she seeks to protect.   that influenced their development.
-     A veteran of a war that ended centuries ago, Varia is           One of the key things to keep in mind during
-  called back to adventuring to relive her glory days and          character creation is that culture options are
-  finds herself amazed—and in some cases concerned—with            universal and aren’t limited to specific heritages.
-  the changes that have happened since she secluded herself.       This opens up a number of fun and interesting
-                                                                   options and opportunities for your creativity to
-                                                                   color outside of the lines!
 
-Heritage                                                             BUILDING VARIA
+<aside>
+
+<header>BUILDING VARIA</header>
+
+Varia is an elf with a protective personality who begins her
+  adventuring career in her late fifth century. When enraged
+  she is a terrifying person to behold on the battlefield, but
+  invokes a great sense of safety in those she seeks to protect.
+
+A veteran of a war that ended centuries ago, Varia is
+  called back to adventuring to relive her glory days and
+  finds herself amazed—and in some cases concerned—with
+  the changes that have happened since she secluded herself.
+
+</aside>
+
+
+
+
+### Heritage
+
 Characters in the world belong to a heritage which
-                                                                     Varia grew up as part of a war horde that attracted her
+
 includes certain biological characteristics and defines
-                                                                     mercenary parents and numerous other adventurers due
+
 some aspects of their physical appearance. Other
-                                                                     to a shared interest in stopping an incursion of a malevo-
+
 things, such as a character’s speed and size, are
-                                                                     lent archfey and their minions from taking over their small
+
 also derived from their heritage. While a heritage
-                                                                     country. With nearly every part of the region under assault
+
 may be a factor in your character’s story, that’s just
-                                                                     by portals from the Dreaming, no place was considered
+
 the beginning. Who they are is defined by the
-                                                                     safe. Anyone who could work was expected to and Varia
+
 experiences and the actions that lead them to
-                                                                     found herself not just surviving in the chaos, but actually
+
 where they are now.
-                                                                     managing to thrive.
+
+   Choosing a heritage grants your character access
+ to additional traits and a heritage gift, which helps
+ you make your character stand out from the crowd.
+ For example, a dragonborn’s trait allows them to
+ do what dragons do best and exhale a breath based
+ on that ancestry that can burn, electrify, and even
+ freeze their enemies. Meanwhile some dragonborn
+ have scales like iron while others have developed
+ aquatic adaptations.
+   In addition, as your character levels up, they choose
+ a paragon heritage gift that is unique to their heritage.
+<aside>
+
+<header>BUILDING VARIA</header>
+
+Varia, as an elf, has access to a number of traits including
+   darkvision, fey ancestry, and the ability to enter a trance
+   rather than sleep.
+
+She was born with the gift of preternatural awareness,
+   and she has long relied on her keen senses both on and off
+   the battlefield.
+
+</aside>
+
+
+### Culture
+
+ Your character’s culture details the society and
+ circumstances that helped shape who they are. This
+ provides a number of traits including proficiencies,
+ languages, and other benefits related to the culture
+ that influenced their development.
+   One of the key things to keep in mind during
+ character creation is that culture options are
+ universal and aren’t limited to specific heritages.
+ This opens up a number of fun and interesting
+ options and opportunities for your creativity to
+ color outside of the lines!
+
+<aside>
+
+<header>BUILDING VARIA</header>
+
+Varia grew up as part of a war horde that attracted her
+   mercenary parents and numerous other adventurers due
+   to a shared interest in stopping an incursion of a malevo-
+   lent archfey and their minions from taking over their small
+   country. With nearly every part of the region under assault
+   by portals from the Dreaming, no place was considered
+   safe. Anyone who could work was expected to and Varia
+   found herself not just surviving in the chaos, but actually
+   managing to thrive.
+
+</aside>
+
 
 </section>
 
 <section class="multi-col" id="pg_14">
 
-        Thus she has the warhordling culture, which represents   BUILDING VARIA
-     her earlier years supporting not just her parents but the   Varia has the Soldier background, joining the fight as best as
-     war horde as a whole. She gains the Aggressive, Menacing,   she could as soon as she could. However, the erratic nature
-     War Horde Weapon Training, and Wartime Scrounger            of the Dreaming War meant that formal training was a
-     traits. She also knows Common and one language of her       luxury. Many of the new recruits learned through a trial by
-     choice. Orcish proves to be far more useful and practical   fire after a basic introductory course by whoever could be
-     given her circumstances.                                    spared for a few months of training. Because she’d
-                                                                 received her own training from her parents, she found
-                                                                 herself learning a great deal more about the world at
-Background                                                       large not long after her first assignment with a group of
-If a culture tells how a character started, their back-          fellow soldiers.
-ground helps outline where their journey led. There                 The soldier background grants an ability score increase
-are a number of backgrounds to choose from each                  of +1 Strength and +1 to any other ability score, which she
-of which provides bonuses to your ability scores,                has in Charisma from all her time working with her fellow
-additional proficiencies, and features your char-                soldiers as an impromptu weapons trainer.
-acter can use while adventuring.                                    She gains proficiency with Athletics and then chooses
-   That’s just mechanics though, and thinking                    between two other skills — since she has a caring and
-about the details of how a background influences                 protective side we’ll go with Animal Handling instead of
-your character’s thoughts and actions is a great                 Intimidation. There’s also a tool proficiency for any type
-way to add depth to a concept. Deciding on your                  of gaming set, and we’ll select gaming set (playing cards).
-character’s memento (an object of personal impor-                In addition to those she gains an additional language and
-tance) and connection (a person who matters to                   Sylvan makes a lot of sense for obvious survival reasons.
-them) helps you create stakes in the world.                      She also gains the feature Military Bearing, which improves
+        Thus she has the warhordling culture, which represents
+     her earlier years supporting not just her parents but the
+     war horde as a whole. She gains the Aggressive, Menacing,
+     War Horde Weapon Training, and Wartime Scrounger
+     traits. She also knows Common and one language of her
+     choice. Orcish proves to be far more useful and practical
+     given her circumstances.
+
+
+### Background
+If a culture tells how a character started, their back-
+ground helps outline where their journey led. There
+are a number of backgrounds to choose from each
+of which provides bonuses to your ability scores,
+additional proficiencies, and features your char-
+acter can use while adventuring.
+   That’s just mechanics though, and thinking
+about the details of how a background influences
+your character’s thoughts and actions is a great
+way to add depth to a concept. Deciding on your
+character’s memento (an object of personal impor-
+tance) and connection (a person who matters to
+them) helps you create stakes in the world.
+
+<aside>
+
+<header>BUILDING VARIA</header>
+
+Varia has the Soldier background, joining the fight as best as
+she could as soon as she could. However, the erratic nature
+of the Dreaming War meant that formal training was a
+luxury. Many of the new recruits learned through a trial by
+fire after a basic introductory course by whoever could be
+spared for a few months of training. Because she’d
+received her own training from her parents, she found
+herself learning a great deal more about the world at
+large not long after her first assignment with a group of
+fellow soldiers.
+
+The soldier background grants an ability score increase
+of +1 Strength and +1 to any other ability score, which she
+has in Charisma from all her time working with her fellow
+soldiers as an impromptu weapons trainer.
+
+She gains proficiency with Athletics and then chooses
+between two other skills — since she has a caring and
+protective side we’ll go with Animal Handling instead of
+Intimidation. There’s also a tool proficiency for any type
+of gaming set, and we’ll select gaming set (playing cards).
+In addition to those she gains an additional language and
+Sylvan makes a lot of sense for obvious survival reasons.
+She also gains the feature Military Bearing, which improves
+  her communications with fellow soldiers, and the choice
+  of a memento which is represented as her war horde’s
+  sigil. For a connection, let’s go with Mia, an orc captain
+  descended from one of the warhordlings that Varia helped
+  train and later fought alongside with against the fey.
+
+Varia wants good mobility so for one of her skill
+  specialties she chooses jumping (Athletics). To make her
+  a better explorer, she picks riding (Animal Handling)
+  as her second specialty.
+
+</aside>
 
 </section>
 
 <section class="multi-col" id="pg_15">
 
-  her communications with fellow soldiers, and the choice           While your origin describes your character’s past,
-  of a memento which is represented as her war horde’s            your class represents what they are doing now.
-  sigil. For a connection, let’s go with Mia, an orc captain        Choosing a class for your character provides them
-  descended from one of the warhordlings that Varia helped        with class features, the unique talents and expertise
-  train and later fought alongside with against the fey.          inherent to their class that set them apart from other
-     Varia wants good mobility so for one of her skill            classes. In addition, you also gain certain proficien-
-  specialties she chooses jumping (Athletics). To make her        cies which represent your character’s skills and what
-  a better explorer, she picks riding (Animal Handling)           they are best at resisting (their saving throws), as well
-  as her second specialty.                                        as their ability to use certain tools, armor, weapons
-                                                                  and more. Proficiencies essentially outline the things
-                                                                  your character can do well, such as performing for
-Destiny                                                           a packed room or holding on to their sanity after a
-                                                                  particularly powerful psychic spell.
+
+
+### Destiny
+
 All characters in the world have a destiny that they
-move towards, though whether or not they will reach                 Depending on which class you choose, between 1st
-it is a mystery. When creating a character you are                and 3rd level you select a class archetype. Every class
-able to place a mark of destiny upon them to not just             has its own set of disciplines that each specialize in
-help you better understand who they are and where                 one particular aspect of the adventuring tradition.
-you want them to go, but also help the Narrator get               Some rogues are very sneaky, others utilize magic
-an idea of what you’re looking for as a player. It is a           in their thievery, and there are those who become
-summation of their motivations, goals and outlook.                master assassins — all rogues that made different
-   It also provides your character an edge at key                 choices with their archetypes.
+move towards, though whether or not they will reach
+it is a mystery. When creating a character you are
+able to place a mark of destiny upon them to not just
+help you better understand who they are and where
+you want them to go, but also help the Narrator get
+an idea of what you’re looking for as a player. It is a
+summation of their motivations, goals and outlook.
+   It also provides your character an edge at key
 moments that would help them move toward that
-destiny. More details can be found in Chapter 2:                  Level
-Origins.                                                          Most characters start at 1st level and advance by
-                                                                  adventuring and gaining experience points (XP).
-  BUILDING VARIA                                                  A good way to picture a character at this level is
-  This is a tough one but the destiny for Varia is something      to see them as a newcomer to some of the more
-  that she doesn’t really expect. Driven by the motivation of     difficult challenges you’ll face.
-  simply experiencing the world again after years of isolation,     Record your level on the character sheet as 1st level
-  she’s secretly hoping to give her life meaning again by doing   and indicate that your starting experience is zero.
-  great deeds and making her mark in the world.                     Depending on the campaign your Narrator is
-     As a character she has the Underdog destiny. She has         making for the group, your game’s stakes may be
-  little patience for those who bully and mistreat others and     high enough that your character starts at a higher
-  surviving the unsurvivable on more than one occasion has        level. In those cases think about what dangerous
+destiny. More details can be found in Chapter 2:
+Origins.
+
+<aside>
+
+<header>BUILDING VARIA</header>
+
+This is a tough one but the destiny for Varia is something
+  that she doesn’t really expect. Driven by the motivation of
+  simply experiencing the world again after years of isolation,
+  she’s secretly hoping to give her life meaning again by doing
+  great deeds and making her mark in the world.
+
+As a character she has the Underdog destiny. She has
+  little patience for those who bully and mistreat others and
+  surviving the unsurvivable on more than one occasion has
   left her more than willing to challenge openly what others
   would be scared to even discuss in secret.
-     She gains inspiration from acts of defiance (as well as
-  from good roleplaying just like any other player character)                         Skill Specialties
-  and can use the Nose for Trouble feature.
-                                                                       At 1st level you gain your first two skill specialties, chosen
-                                                                       from skills you are proficient with. When you make an
 
-Class                                                                  ability check to which your skill specialty applies, you gain
-                                                                       an expertise die. You may not gain the same skill specialty
-Adventurers come from all walks of life and approach                   twice. If your Intelligence is 12 or higher, you gain extra
-the world in different ways. Class is the term used                    skill specialties; more information on skill specialties are
-to broadly describe the set of skills and abilities they               on pages 405 and 408–411 in Chapter 6: Ability Scores.
+She gains inspiration from acts of defiance (as well as
+  from good roleplaying just like any other player character)
+  and can use the Nose for Trouble feature.
+
+</aside>
+
+### Class
+
+Adventurers come from all walks of life and approach
+the world in different ways. Class is the term used
+to broadly describe the set of skills and abilities they
 use while confronting the challenges of the world.
+
+  While your origin describes your character’s past,
+your class represents what they are doing now.
+  Choosing a class for your character provides them
+with class features, the unique talents and expertise
+inherent to their class that set them apart from other
+classes. In addition, you also gain certain proficien-
+cies which represent your character’s skills and what
+they are best at resisting (their saving throws), as well
+as their ability to use certain tools, armor, weapons
+and more. Proficiencies essentially outline the things
+your character can do well, such as performing for
+a packed room or holding on to their sanity after a
+particularly powerful psychic spell.
+  Depending on which class you choose, between 1st
+and 3rd level you select a class archetype. Every class
+has its own set of disciplines that each specialize in
+one particular aspect of the adventuring tradition.
+Some rogues are very sneaky, others utilize magic
+in their thievery, and there are those who become
+master assassins — all rogues that made different
+choices with their archetypes.
+
+### Level
+
+Most characters start at 1st level and advance by
+adventuring and gaining experience points (XP).
+A good way to picture a character at this level is
+to see them as a newcomer to some of the more
+difficult challenges you’ll face.
+  Record your level on the character sheet as 1st level
+and indicate that your starting experience is zero.
+  Depending on the campaign your Narrator is
+making for the group, your game’s stakes may be
+high enough that your character starts at a higher
+level. In those cases think about what dangerous
+         and fascinating events may have brought you to
+         that point as you begin creating your character.
+
+                    Skill Specialties
+     At 1st level you gain your first two skill specialties, chosen
+     from skills you are proficient with. When you make an
+     ability check to which your skill specialty applies, you gain
+     an expertise die. You may not gain the same skill specialty
+     twice. If your Intelligence is 12 or higher, you gain extra
+     skill specialties; more information on skill specialties are
+     on pages 405 and 408–411 in Chapter 6: Ability Scores.
 
 </section>
 
 <section class="multi-col" id="pg_16">
 
-         and fascinating events may have brought you to                 • Ability checks made to utilize tools that you
-         that point as you begin creating your character.                 are proficient with.
-           A higher level character would typically begin               • Saving throw DCs for features, spells, and
-         with the minimum experience points necessary for                 traits you use.
+A higher level character would typically begin
+         with the minimum experience points necessary for
          that level. In the case of higher level characters, be
-                                                                        • Saving throws you have proficiency in.
-         sure you understand the various features and traits
-         that come with each additional level in the class.           Proficiencies come from a number of sources,
-                                                                    including backgrounds, classes, feats, and more. Be
-         Hit Points and Hit Dice                                    sure to keep a look out for when your character gains
-                                                                    a proficiency and note it on the character sheet.
-         Your character’s hit points provide a rough idea of
-         how much damage they can withstand. Your hit                 Your proficiency bonus can only be added to a
-         points are determined by your Hit Dice which are           die roll or any other circumstance once. The only
-         in turn tied to your class. At 1st level, your character   exceptions are cases where the bonus is modified
-         begins with 1 Hit Die and hit points equal to the          before being applied to a roll. If circumstances arise
-         maximum number of that Hit Die. You also gain              that indicate your bonus should be halved, doubled,
-         additional hit points based on your Constitution           or multiplied more than once, the golden rule is to
-         modifier which will be covered later in the character      only halve, double, or multiply it once.
-         creation process. Another use for Hit Dice is the            BUILDING VARIA
-         ability to roll them in order to recover hit points
-                                                                      Varia’s approach to battle is a mix of intuitive reactions
-         during a short rest.
-                                                                      and brute force cultivated by self-training and the sheer,
-            The total number of hit points you have available
-                                                                      uncontrolled exultation she feels in lethal struggles. The
-         is called your hit point maximum.
-                                                                      best representation of her class would be the berserker.
-            Be sure to record your character’s Hit Dice and
-                                                                        As a 1st level berserker, Varia has 1 Hit Die — a
-         hit points on the character sheet.
-                                                                      d12 — and starts with hit points equal to 12 + her
 
-         Proficiency Bonus                                            Constitution modifier (which will be determined in the
-                                                                      next section). Her proficiency bonus at this level is +2.
-         Your proficiency bonus can be found in the table
+         sure you understand the various features and traits
+         that come with each additional level in the class.
+
+### Hit Points and Hit Dice
+
+Your character’s hit points provide a rough idea of
+         how much damage they can withstand. Your hit
+         points are determined by your Hit Dice which are
+         in turn tied to your class. At 1st level, your character
+         begins with 1 Hit Die and hit points equal to the
+         maximum number of that Hit Die. You also gain
+         additional hit points based on your Constitution
+         modifier which will be covered later in the character
+         creation process. Another use for Hit Dice is the
+         ability to roll them in order to recover hit points
+
+         during a short rest.
+
+The total number of hit points you have available
+         is called your hit point maximum.
+
+Be sure to record your character’s Hit Dice and
+         hit points on the character sheet.
+
+
+### Proficiency Bonus
+
+Your proficiency bonus can be found in the table
          that describes the features you gain at each level of
-         your class. Characters starting out at 1st level begin     Determine Ability Scores
-                                                                    There are six key ability scores that factor into
+         your class. Characters starting out at 1st level begin
          with a +2 to proficiency and that bonus applies to a
-                                                                    everything that your character does in the game:
          number of important character elements:
-                                                                    Strength, Dexterity, Constitution, Intelligence,
-             • Attacks you make with weapons you are                Wisdom, and Charisma. These abilities and their
-               proficient with.                                     uses are described in detail in later chapters. Review
-             • Spell attacks cast against your adversaries.         Table: Ability Scores in Theory and Practice to get
-             • Ability checks made using proficiency-               an idea of what they are, what classes rely on them,
-               based skills.                                        and how they may come up in play.
-                                                                      Ability scores are generated randomly by rolling
-                                                                    four 6-sided dice and recording the total of the highest
-                                                                    three dice on a spare sheet of paper. You continue to
-                                                                    do this until you have a total of six numbers.
+
+             • Attacks you make with weapons you are
+               proficient with.
+             • Spell attacks cast against your adversaries.
+             • Ability checks made using proficiency-
+               based skills.
+
+
+
+
 Unless noted otherwise, when rounding in Level Up you
-                                                                      Choose where you’d like to assign these numbers
+
 round down.
-                                                                    by recording each next to an ability score.
-                                                                      After that’s done, modify your ability scores to
-                                                                    account for any additional bonuses your character
-                                                                    gained from their background.
+
+
+    • Ability checks made to utilize tools that you
+      are proficient with.
+    • Saving throw DCs for features, spells, and
+      traits you use.
+    • Saving throws you have proficiency in.
+  Proficiencies come from a number of sources,
+including backgrounds, classes, feats, and more. Be
+sure to keep a look out for when your character gains
+a proficiency and note it on the character sheet.
+
+Your proficiency bonus can only be added to a
+die roll or any other circumstance once. The only
+exceptions are cases where the bonus is modified
+before being applied to a roll. If circumstances arise
+that indicate your bonus should be halved, doubled,
+or multiplied more than once, the golden rule is to
+only halve, double, or multiply it once.
+
+<aside>
+
+<header>BUILDING VARIA</header>
+
+Varia’s approach to battle is a mix of intuitive reactions
+  and brute force cultivated by self-training and the sheer,
+  uncontrolled exultation she feels in lethal struggles. The
+  best representation of her class would be the berserker.
+
+As a 1st level berserker, Varia has 1 Hit Die — a
+  d12 — and starts with hit points equal to 12 + her
+  Constitution modifier (which will be determined in the
+  next section). Her proficiency bonus at this level is +2.
+
+</aside>
+
+### Determine Ability Scores
+
+There are six key ability scores that factor into
+everything that your character does in the game:
+Strength, Dexterity, Constitution, Intelligence,
+Wisdom, and Charisma. These abilities and their
+uses are described in detail in later chapters. Review
+Table: Ability Scores in Theory and Practice to get
+an idea of what they are, what classes rely on them,
+and how they may come up in play.
+
+Ability scores are generated randomly by rolling
+four 6-sided dice and recording the total of the highest
+three dice on a spare sheet of paper. You continue to
+do this until you have a total of six numbers.
+
+Choose where you’d like to assign these numbers
+by recording each next to an ability score.
+
+After that’s done, modify your ability scores to
+account for any additional bonuses your character
+gained from their background.
+
 
 </section>
 
@@ -1307,56 +1529,109 @@ TABLE: ABILITY SCORES IN THEORY AND PRACTICE                                    
 
 <section class="multi-col" id="pg_18">
 
-   The final ability scores will determine your ability     BUILDING VARIA
- modifiers, which can be seen in the Ability Scores         For simplicity, we’ll use the standard set of numbers to create
- and Modifiers table.                                       Varia. Varia is a fierce warrior whose strategy focuses on
-   To figure out your ability modifier without the          leveraging overwhelming force against her enemies and
- table, subtract 10 from an ability score and then          using her charismatic presence to inspire her allies. On
- divide the result by 2 (round down). Record the            the battlefield she may not be the fastest, but she’s been
- modifier next to your ability scores.                      the last one on her feet when many have fallen, enduring
-                                                            numerous wounds through sheer tenacity.
- Variant: Standard Ability Array                               We’ll assign the ability scores as follows: Strength 15
- Instead of rolling dice to determine your six ability      (9 points), Dexterity 10 (2 points), Constitution 14
- scores, you may choose to use the following scores         (7 points), Intelligence 8 (0 points), Wisdom 12 (4 points),
- instead: 15, 14, 13, 12, 10, 8.                            Charisma 13 (5 points).
-                                                               Next, we’ll add in our bonuses from Varia’s background.
-                                                            As a soldier, Varia adds +1 to her Strength and +1 to
- Variant: Custom Ability Scores                             any other ability score, which we’ll put into Charisma.
- With the Narrator’s approval, you can use the                 Our final ability scores for Varia are thus: Strength 16
- following method to create ability scores.                 (+3), Dexterity 10 (+0), Constitution 14 (+2), Intelligence
-   You have 27 points to spend on ability scores.           8 (–1), Wisdom 12 (+1), Charisma 14 (+2).
- The cost of each score is shown on the Ability                Now that we know her final Constitution score and its
- Score Point Cost table. This approach to ability           modifier (+2) we add +2 to her 1st level hit points (12 +2)
- score generation limits the highest score to 15            for a hit point maximum of 14.
+   The final ability scores will determine your ability
+ modifiers, which can be seen in the Ability Scores       
+ and Modifiers table.                                     
+   To figure out your ability modifier without the        
+ table, subtract 10 from an ability score and then        
+ divide the result by 2 (round down). Record the          
+ modifier next to your ability scores.                    
+                                                          
+ Variant: Standard Ability Array                          
+ Instead of rolling dice to determine your six ability    
+ scores, you may choose to use the following scores       
+ instead: 15, 14, 13, 12, 10, 8.                          
+                                                          
+                                                          
+ Variant: Custom Ability Scores                           
+ With the Narrator’s approval, you can use the            
+ following method to create ability scores.               
+   You have 27 points to spend on ability scores.         
+ The cost of each score is shown on the Ability           
+ Score Point Cost table. This approach to ability         
+ score generation limits the highest score to 15          
  before the application of ability score increases
  from other sources.
 
        TABLE: ABILITY SCORE POINT COST
-                                                          Gear Up for Adventure
-                                                          Your character begins the game with starting
+                                                          
+                                                          
                SCORE              COST
-                                                          equipment determined by their background and
-                 8                  0                     class. Starting equipment includes everything from
-                                                          weapons and armor to general tools and items. Be
-                 9                  1                     sure to record your starting equipment on the
-                 10                 2                     character sheet.
-                                                            If you’d like to have more flexibility in the gear your
-                 11                 3                     character starts the game with you can alternatively
-                 12                 4                     use your class’ gold pieces (gp) to buy your own.
-                                                            Be sure to keep in mind that your character has to
-                 13                 5                     carry everything you buy! Strength scores determine
-                                                          the maximum amount of equipment characters can
+                                                          
+                 8                  0                     
+                                                          
+                 9                  1                     
+                 10                 2                     
+                                                          
+                 11                 3                     
+                 12                 4                     
+                                                          
+                 13                 5                     
+                                                          
                  14                 7
-                                                          carry. Avoid going over a total weight in pounds
-                 15                 9                     greater than your Strength score times 15, and be
-                                                          mindful of any bulky items that weigh over 40
-                                                          pounds or are larger than 2 feet across.
-                                                            If your character is going on a journey, they will
-                                                          also need to carry food and water with them (or
-                                                          whatever it is they eat and drink). You can carry
-                                                          a number of days’ Supply equal to your Strength
-                                                          score, in addition to your equipment, weapons,
-                                                          and armor.
+                                                          
+                 15                 9                     
+                                                          
+                                                          
+<aside>
+
+<header>BUILDING VARIA</header>
+
+For simplicity, we’ll use the standard set of numbers to create
+  Varia. Varia is a fierce warrior whose strategy focuses on
+  leveraging overwhelming force against her enemies and
+  using her charismatic presence to inspire her allies. On
+  the battlefield she may not be the fastest, but she’s been
+  the last one on her feet when many have fallen, enduring
+  numerous wounds through sheer tenacity.
+
+We’ll assign the ability scores as follows: Strength 15
+  (9 points), Dexterity 10 (2 points), Constitution 14
+  (7 points), Intelligence 8 (0 points), Wisdom 12 (4 points),
+  Charisma 13 (5 points).
+
+Next, we’ll add in our bonuses from Varia’s background.
+  As a soldier, Varia adds +1 to her Strength and +1 to
+  any other ability score, which we’ll put into Charisma.
+
+Our final ability scores for Varia are thus: Strength 16
+  (+3), Dexterity 10 (+0), Constitution 14 (+2), Intelligence
+  8 (–1), Wisdom 12 (+1), Charisma 14 (+2).
+
+Now that we know her final Constitution score and its
+  modifier (+2) we add +2 to her 1st level hit points (12 +2)
+  for a hit point maximum of 14.
+
+</aside>
+
+
+Gear Up for Adventure
+Your character begins the game with starting
+equipment determined by their background and
+class. Starting equipment includes everything from
+weapons and armor to general tools and items. Be
+sure to record your starting equipment on the
+character sheet.
+  If you’d like to have more flexibility in the gear your
+character starts the game with you can alternatively
+use your class’ gold pieces (gp) to buy your own.
+  Be sure to keep in mind that your character has to
+carry everything you buy! Strength scores determine
+the maximum amount of equipment characters can
+carry. Avoid going over a total weight in pounds
+greater than your Strength score times 15, and be
+mindful of any bulky items that weigh over 40
+pounds or are larger than 2 feet across.
+  If your character is going on a journey, they will
+also need to carry food and water with them (or
+whatever it is they eat and drink). You can carry
+a number of days’ Supply equal to your Strength
+score, in addition to your equipment, weapons,
+and armor.
+                                                          
+                                                          
+                                                          
+                                                          
 
 </section>
 
@@ -1417,108 +1692,206 @@ adding any applicable modifiers.                           This is equal to 1 + 
 
 <section class="multi-col" id="pg_20">
 
-                                                                        Bring Your Character to Life
-                                                                        Now that the mechanics are worked out here comes
-                                                                        the fun: what does your character look like? How
-                                                                        do they act? What brought them to where they are?
-                                                                        Be sure to take into account how their culture, back-
-                                                                        ground, destiny, and ability scores may come into
-                                                                        play in their approaches, attitudes, and appearance.
-                                                                           An orc wizard trained in an elite city academy
-                                                                        will approach magic differently than a dragonborn
-                                                                        wizard who taught himself using a spellbook he
-                                                                        won in a rigged game.
-                                                                           Also don’t be afraid to get creative on how an
-                                                                        ability score is represented for your character!
-                                                                        Not every character with high Strength is built
-                                                                        like a mountain and not every character with low
-                                                                        Charisma is a quiet mouse.
 
-                                                                          BUILDING VARIA
-                                                                          Varia is an elf with light brown skin, bright green eyes
-                                                                          like emeralds, and medium length black hair slowly being
-                                                                          overtaken by streaks of gray. While most people believe
-                                                                          all elves are svelte and lithe, Varia’s muscular 6 foot frame
-                                                                          smashes that misconception. Her body is covered in black
-     BUILDING VARIA                                                       and red orcish tattoos of her war clan, the group of warhord-
-     Varia begins her adventures with all the equipment tied to           lings that she worked the most closely with during the war.
-     her berserker class, or may instead decide to have 120 gold             She has a tendency to default to Orcish when speaking to
-     to spend on equipment. She can choose to either use her              people instead of using the common tongue. Due to language
-     Battle Defense class feature for her AC calculation (10 +            changes, she sometimes has to stop and process responses
-     Dexterity Modifier + Constitution Modifier ) or equip                in order to grasp their meaning. She’s also taken an avid
-     armor (which she’d need to buy using her starting gold),             interest in maps since starting her adventuring career,
-     and rather than “waste” gold on armor, Varia decides                 enjoying the hobby of comparing what are now “antiques”
-     to use her money to buy a simple medium shield. While                to the more recent one to spot changes and learn not just
-     her shield is donned it increases her AC by 2, and she’ll            the what, but the how.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<aside>
+
+<header>BUILDING VARIA</header>
+
+
+Varia begins her adventures with all the equipment tied to
+     her berserker class, or may instead decide to have 120 gold
+     to spend on equipment. She can choose to either use her
+     Battle Defense class feature for her AC calculation (10 +
+     Dexterity Modifier + Constitution Modifier ) or equip
+     armor (which she’d need to buy using her starting gold),
+     and rather than “waste” gold on armor, Varia decides
+     to use her money to buy a simple medium shield. While
+     her shield is donned it increases her AC by 2, and she’ll
      otherwise rely on her class training to protect her. This
      makes her total AC 14.
-        She keeps her old battleaxe for emergencies, but decides        Why Fight Alone?
-     to mainly rely on her handaxes due to being able to throw          The world is full of dangers and perils mundane and
-     them if need be.                                                   mystic. Most characters don’t try to brave it alone,
-        For melee attacks her Strength modifier (+3) and                especially adventurers heading directly towards those
-     proficiency bonus (+2) give her a total attack bonus of            types of situations. Instead most of them form a
-     +5 while her melee and thrown weapon attacks deal an               party, a group of people working towards a shared
-     extra +3 damage.                                                   goal. When starting a game be sure to work with
-        This leaves her with some gold in her pocket as the game        other players and the Narrator to figure out not just
-     starts, so if she sees something she wants in the marketplace      how everyone came to know each other, but also how
-     or decides to have a wild night at the tavern she can afford it.   your similarities and differences work together so that
-                                                                        the group can achieve the impossible and improbable.
+
+She keeps her old battleaxe for emergencies, but decides
+     to mainly rely on her handaxes due to being able to throw
+     them if need be.
+
+For melee attacks her Strength modifier (+3) and
+     proficiency bonus (+2) give her a total attack bonus of
+     +5 while her melee and thrown weapon attacks deal an
+     extra +3 damage.
+
+This leaves her with some gold in her pocket as the game
+     starts, so if she sees something she wants in the marketplace
+     or decides to have a wild night at the tavern she can afford it.
+
+</aside>
+
+### Bring Your Character to Life
+
+Now that the mechanics are worked out here comes
+the fun: what does your character look like? How
+do they act? What brought them to where they are?
+Be sure to take into account how their culture, back-
+ground, destiny, and ability scores may come into
+play in their approaches, attitudes, and appearance.
+   An orc wizard trained in an elite city academy
+will approach magic differently than a dragonborn
+wizard who taught himself using a spellbook he
+won in a rigged game.
+   Also don’t be afraid to get creative on how an
+ability score is represented for your character!
+Not every character with high Strength is built
+like a mountain and not every character with low
+Charisma is a quiet mouse.
+
+<aside>
+
+<header>BUILDING VARIA</header>
+
+
+Varia is an elf with light brown skin, bright green eyes
+  like emeralds, and medium length black hair slowly being
+  overtaken by streaks of gray. While most people believe
+  all elves are svelte and lithe, Varia’s muscular 6 foot frame
+  smashes that misconception. Her body is covered in black
+  and red orcish tattoos of her war clan, the group of warhord-
+  lings that she worked the most closely with during the war.
+
+She has a tendency to default to Orcish when speaking to
+  people instead of using the common tongue. Due to language
+  changes, she sometimes has to stop and process responses
+  in order to grasp their meaning. She’s also taken an avid
+  interest in maps since starting her adventuring career,
+  enjoying the hobby of comparing what are now “antiques”
+  to the more recent one to spot changes and learn not just
+  the what, but the how.
+
+</aside>
+
+### Why Fight Alone?
+
+The world is full of dangers and perils mundane and
+mystic. Most characters don’t try to brave it alone,
+especially adventurers heading directly towards those
+types of situations. Instead most of them form a
+party, a group of people working towards a shared
+goal. When starting a game be sure to work with
+other players and the Narrator to figure out not just
+how everyone came to know each other, but also how
+your similarities and differences work together so that
+the group can achieve the impossible and improbable.
 
 </section>
 
 <section class="multi-col" id="pg_21">
 
-Beyond the First Steps                                     bend the definition of what’s possible while martial
-From fighting on the frontlines to raiding royal           characters taking to the battlefield can and have
-repositories, the activities of your character and their   turned the tides of massive battles.
-party members gains them experience points. As these         At tier 4 (levels 17th–20th) your characters have
-accumulate a character will eventually gain a level        reached a point where the challenges they face are
-when they’ve acquired a certain number of experience       of world-changing size and proportion. At this tier,
-points as seen on Table: Character Advancement.            your character’s actions have the potential to funda-
-  At tier 0 (levels 1st–2nd) your characters are           mentally alter the lives and wellbeing of those that
-novices. They are taking their very first steps towards    rely on (or fear) them.
+### Beyond the First Steps
+
+From fighting on the frontlines to raiding royal
+repositories, the activities of your character and their
+party members gains them experience points. As these
+accumulate a character will eventually gain a level
+when they’ve acquired a certain number of experience
+points as seen on Table: Character Advancement.
+  At tier 0 (levels 1st–2nd) your characters are
+novices. They are taking their very first steps towards
 destiny, perhaps traveling further from their homes
-than ever before. The obstacles and foes they face are     TABLE: CHARACTER ADVANCEMENT
+than ever before. The obstacles and foes they face are
 only slightly more perilous than what commoners
-                                                             EXPERIENCE         LEVEL     PROFICIENCY BONUS
+
 contend with, albeit more frequent.
-  When your character gains a level their class offers       0                   1st               +2
+  When your character gains a level their class offers
 additional features, and at certain levels their profi-
-                                                             300                 2nd               +2
+
 ciency bonus increases. Leveling up will eventually
-provide the opportunity to increase your ability             900                 3rd               +2
+provide the opportunity to increase your ability
 scores; however no ability score can surpass 20.
-  As part of the process, each level provides your           2,700               4th               +2
-character with an additional Hit Die. You may either         6,500               5th               +3
+  As part of the process, each level provides your
+character with an additional Hit Die. You may either
 roll this die or take the average result of the die
-(rounded up), add your Constitution modifier, and            14,000              6th               +3
-increase your hit point maximum by that amount.              23,000              7th               +3
+(rounded up), add your Constitution modifier, and
+increase your hit point maximum by that amount.
 
-The World and You                                            34,000              8th               +3
+### The World and You
 
-The challenges your characters face and the adven-           48,000              9th               +4
+The challenges your characters face and the adven-
 tures they take can be classified into five main tiers
-of play. Tiers of play help give you an idea of what         64,000              10th              +4
+of play. Tiers of play help give you an idea of what
 
-to expect involving the scale of the challenges you          85,000              11th              +4
+to expect involving the scale of the challenges you
 face and how the world generally reacts to you.
-  At tier 0 (levels 1st–2nd) your characters are             100,000             12th              +4
-entirely new to adventuring, just beginning to learn         120,000             13th              +5
+  At tier 0 (levels 1st–2nd) your characters are
+entirely new to adventuring, just beginning to learn
 how dangerous the world around them can really be.
-  At tier 1 (levels 3rd–4th) your characters are             140,000             14th              +5
+  At tier 1 (levels 3rd–4th) your characters are
 local heroes. They are coming into their own as
-                                                             165,000             15th              +5
+
 adventurers and learning the basic elements of their
-classes. Threats are small in scale and scope.               195,000             16th              +5
+classes. Threats are small in scale and scope.
   At tier 2 (levels 5th–10th) your characters are
-                                                             225,000             17th              +6
+
 regional heroes. They are accessing new levels of
-martial or magical power and can use skills, features,       265,000             18th              +6
+martial or magical power and can use skills, features,
 and magic that attract attention and acclaim.
-                                                             305,000             19th              +6
+
   At tier 3 (levels 11th–16th) your characters are
-masters of their craft, well beyond the abilities of         355,000            20th               +6
+masters of their craft, well beyond the abilities of
 other people and even other adventurers. Spells can
+
+
+bend the definition of what’s possible while martial
+characters taking to the battlefield can and have
+turned the tides of massive battles.
+  At tier 4 (levels 17th–20th) your characters have
+reached a point where the challenges they face are
+of world-changing size and proportion. At this tier,
+your character’s actions have the potential to funda-
+mentally alter the lives and wellbeing of those that
+rely on (or fear) them.
+
+TABLE: CHARACTER ADVANCEMENT
+  EXPERIENCE         LEVEL     PROFICIENCY BONUS
+  0                   1st               +2
+  300                 2nd               +2
+  900                 3rd               +2
+  2,700               4th               +2
+  6,500               5th               +3
+  14,000              6th               +3
+  23,000              7th               +3
+  34,000              8th               +3
+  48,000              9th               +4
+  64,000              10th              +4
+  85,000              11th              +4
+  100,000             12th              +4
+  120,000             13th              +5
+  140,000             14th              +5
+  165,000             15th              +5
+  195,000             16th              +5
+  225,000             17th              +6
+  265,000             18th              +6
+  305,000             19th              +6
+  355,000            20th               +6
 
 </section>
 
