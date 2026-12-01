@@ -159,7 +159,7 @@ PO Box 1858 | Southampton | SO18 6RX | United Kingdom
     - [Planetouched](#planetouched) _[45](#pg_45)_
       - [Planetouched Traits](#planetouched-traits) _[45](#pg_45)_
       - [Planetouched Gifts](#planetouched-gifts) _[45](#pg_45)_
-      - [Paragon Gift](#paragon-gift) _[46](#pg_46)_
+      - [Planetouched Paragon](#planetouched-paragon) _[46](#pg_46)_
       - [Planetouched Culture](#planetouched-culture) _[46](#pg_46)_
   - [Step 2: Culture](#step-2-culture) _[47](#pg_47)_
     - [Caravanner](#caravanner) _[47](#pg_47)_
@@ -414,9 +414,15 @@ PO Box 1858 | Southampton | SO18 6RX | United Kingdom
 
 </section>
 
-<section class="single-col" id="pg_6">
+<chapter>
+
+<header>
 
 ## INTRODUCTION
+
+</header>
+
+<section class="single-col" id="pg_6">
 
 You sneak through the rocks, noting the
 hot steam rising from the crevices in the
@@ -425,8 +431,7 @@ the surface. Your brow glistens with sweat
 as you nervously clutch your scimitar. One
 wrong move, one false step, could mean
 the end for you. Slowly, carefully, you
-creep round the corner into a great cavern—
-and freeze. Before you lies an enormous
+creep round the corner into a great cavern — and freeze. Before you lies an enormous
 pile of gold, a treasure hoard like none
 you’ve ever seen. And curled around it is
 a winged, scaled serpent with claws the
@@ -447,17 +452,13 @@ Whether this is your introduction to tabletop
 role playing games, or you’re a long-time gamer
 with your very own hoard of shiny dice, Level Up
 has something to offer you. Looking to play a fun
-game with friends? Look no further. Heard some-
-body talking about a ‘Critical Hit’ and wondered
+game with friends? Look no further. Heard somebody talking about a ‘Critical Hit’ and wondered
 what all the fuss is about? You’ve come to the right
 place. Searching for a game that’s more interested
 in opening doors than in keeping gates? There’s a
 place for you here.
 
 Welcome to Level Up.
-
-
-
 
 </section>
 
@@ -477,8 +478,7 @@ adventure and see what happens” kind of game.
 
 That said, there are challenges and levels —and
 yes, even epic boss fights — in Level Up. The players
-have plenty of objectives to accomplish and achieve-
-ments to earn. But the journey it takes to reach those
+have plenty of objectives to accomplish and achievements to earn. But the journey it takes to reach those
 goals is just as important as the goals themselves.
 
 ### Roles and Responsibilities
@@ -543,8 +543,7 @@ A roll of two ‘0’s means 100.
 ### Imaginative Play
 
 Creating a fictional character, identifying their
-strengths and weaknesses, imagining their back-
-story, deciding on a personality, and then assuming
+strengths and weaknesses, imagining their backstory, deciding on a personality, and then assuming
 the persona of that character may seem more like steps
 for practicing method acting than for playing a game.
 But it’s really much less daunting than it sounds.
@@ -567,9 +566,6 @@ as I face the oncoming threat!”), it is just as valid
 to narrate in the third person (“Tho’dak attempts
 to evade detection by slipping into the shadows
 
-
-
-
 </section>
 
 <section class="single-col" id="pg_8">
@@ -586,14 +582,10 @@ to evade detection by slipping into the shadows
         or tactical ways for their characters to overcome
         obstacles is their go-to mode of play. Some find
         that the wonder of discovery — the new worlds,
-        the intriguing mysteries, and the colorful charac-
-        ters — are what bring them back to the table time
+        the intriguing mysteries, and the colorful characters — are what bring them back to the table time
         and again. While one mode of play may be favored
         over another, most players do engage with and
         enjoy multiple modes at the same time.
-
-
-
 
             Published Worlds
 Amongst the many published campaign settings in which
@@ -619,26 +611,26 @@ war — perhaps an ally, perhaps themselves, perhaps even
 anarchy. They can usher the world into a golden age, or let
 it be scorched under a rain of fire.
 
-
 ### Three-Pronged Approach
 
 Level Up is designed around three aspects of play,
 each of which has equal priority.
 
-Combat. When opposing ideologies collide
+**Combat**. When opposing ideologies collide
    and tensions escalate, how are those conflicts
    handled? Often, this means epic combat, though
    there are other forms of conflict resolution.
 
-Exploration. What are the details of the
+**Exploration**. What are the details of the
    fantasy game world, where are the points of
    interest, and what places, people, and stories
    are yet to be discovered?
 
-Social Interaction. Who are the people in
+**Social Interaction**. Who are the people in
    the world, what are they like, and how do they
    interact with the world and each other?
-  These three aspects interweave to form the foundation of the game, atop which players can then
+
+These three aspects interweave to form the foundation of the game, atop which players can then
 build. At the end of the day, how you play and enjoy
 Level Up at your table is up to you and limited only
 by your imagination.
@@ -649,9 +641,9 @@ You don’t need much to play Level Up: a pencil,
 some paper, a few dice, and a couple friends, and
 you’re good to go (a big plate of nachos to share,
 while highly recommended, is not required.)
-  Of course there are also a great many other tools
-available at your disposal (another benefit of compat-
-ibility): dry erase map grids, graph and hex paper,
+
+Of course there are also a great many other tools
+available at your disposal (another benefit of compatibility): dry erase map grids, graph and hex paper,
 designer character sheets, mobile dice rolling apps,
 virtual tabletops, gigabytes and gigabytes of premade
 adventures, homebrewed rules supplements, standard
@@ -672,14 +664,11 @@ game’s setting could almost be considered a living
 character with its own secrets, personality, actions,
 and motivations.
 
-
-
-
 </section>
 
 <section class="single-col" id="pg_9">
 
-  One of the advantages tabletop RPGs have over
+One of the advantages tabletop RPGs have over
 video game RPGs is the flexibility to play in just
 about any game world. Level Up has tools to
 support a wide variety of fantasy world settings.
@@ -709,7 +698,6 @@ forms a campaign. If you think of Level Up as a
 television show, a session might be one episode
 while a campaign might be a whole season.
 
-
 ### Safety and Accessibility
 
 Just like how some movies or television shows are
@@ -719,7 +707,6 @@ for one table of players, but not for another. Just as
 in some physical games or sports there are specialized tools and equipment to help keep players safe
 and ensure game accessibility, so too in Level Up
 are there tools to help establish a gaming environment where everyone involved can have fun.
-
 
 Awareness, consent, and treating others how you
 want to be treated are the essential foundations for
@@ -830,14 +817,11 @@ Ling: Your equipment is fine, and nothing smells
 Toni: I smell not the traps you fear, Gyvwen,
        only opportunity.
 
-Dré: Let me worry about the traps and opportuni-
- ties. You just make sure to secure that rope properly.
+Dré: Let me worry about the traps and opportunities. You just make sure to secure that rope properly.
 
 Anita: Let’s stay focused. Once everyone’s across,
  we can rest here for a bit if we need a breather, but
  I’d rather not be out in the open too long.
-
-
 
         Specific Beats General
 If you see a rule about a specific circumstance which
@@ -845,8 +829,6 @@ contradicts a general rule of the game, the specific rule takes
 precedence over the general rule. Individual features, spells,
 and traits can often “break” the general rule. These specific
 instances should be considered exceptions to the general rule.
-
-
 
 ### The Core Rule
 
@@ -877,8 +859,7 @@ In a group check, every player makes an ability
  Criticals and Fumbles
 
  When you roll a 20 on a d20 attack roll, saving
- throw, or ability check (before applying any modi-
- fiers, bonuses, and penalties), this is referred to as
+ throw, or ability check (before applying any modifiers, bonuses, and penalties), this is referred to as
  a “natural 20”. Rolling a 1 on a d20 attack roll,
  saving throw, or ability check (before applying
  any modifiers, bonuses, and penalties) is referred
@@ -889,7 +870,7 @@ Critical Hits and Fumbles. A natural 20 on an
  On the flip side, rolling a natural 1 on an attack roll
  is considered a critical fumble and always misses.
 
-Critical Saves. A natural 20 on a saving throw is
+**Critical Saves**. A natural 20 on a saving throw is
  a critical save and always succeeds. A natural 1 on a
  saving throw is always a failure. When you choose
  to fail a saving throw, your result is a natural 1.
@@ -898,22 +879,21 @@ Critical Saves. A natural 20 on a saving throw is
 
 <section class="single-col" id="pg_11">
 
-Critical Successes. A natural 20 on an ability
+**Critical Successes**. A natural 20 on an ability
 check is a critical success so long as the creature
 attempting it would normally have succeeded on
 the check. For example, a baby goblin could never
 break out of steel manacles using Strength but an
 adult warrior goblin might. On a critical success
-the objective of the check is achieved and some-
-thing else happens as well (page 403).
+the objective of the check is achieved and something else happens as well (page 403).
 
-Critical Failures. A natural 1 on an ability check
+**Critical Failures**. A natural 1 on an ability check
 is a critical failure so long as the creature attempting
 it would normally have failed on the check. On a
 critical failure, the objective of the check is failed, and
 something unfortunate happens as well (page 403).
 
-Group Criticals. When making a group check,
+**Group Criticals**. When making a group check,
 a critical success is achieved if all members of the
 party succeed in their checks, while a critical failure
 takes place if all members of the party fail.
@@ -926,7 +906,6 @@ a critical hit increases the damage caused by an attack
 a fumble might also result in a complication for the
 attacker, such as their weapon getting stuck in a
 wooden door, requiring an ability check to free it.
-
 
 ### Advantage, Disadvantage, and Expertise
 
@@ -965,8 +944,7 @@ While advantage is most commonly used to
 ### Rules as Tools
 
 The rules of Level Up presented here are designed to
- provide a supportive structure and foster an enjoy-
- able environment for play. Rules provide guidance,
+ provide a supportive structure and foster an enjoyable environment for play. Rules provide guidance,
  clarity, and a common framework so everyone
  playing the game can be on the same page.
 
@@ -981,8 +959,7 @@ Even so, rules disagreements can still pop up from
 
 But even with preparation, a Narrator might still
  need to make an on-the-spot ruling when a rule is
- contested or can’t easily be referenced without inter-
- rupting the flow of play. To aid with this important
+ contested or can’t easily be referenced without interrupting the flow of play. To aid with this important
  responsibility, Narrators can make a one-time ruling
  that takes precedence over any official or unofficial
  rules, as long as it enhances the fun for everyone at
@@ -1003,51 +980,36 @@ Good luck, have fun, and Level Up!
 
 </section>
 
+</chapter>
+
 <section class="multi-col" id="pg_12">
 
 ## CHAPTER 1: Character Creation
 
-• In a distant city, the orc attaché Rowan
-     peruses the tomes in his embassy’s
+- In a distant city, the orc attaché Rowan peruses the tomes in his embassy’s
+  extensive library in his search for the perfect addition to his spellbook.
+- The elven warrior Varia wields an improvised battleaxe of scavenged wood and
+  repurposed metal as she leads her orc comrades against a siege of undead. The
+  weapon is no less effective in her hands as she cleaves through brittle bone
+  with ease.
+- A gnome in rich attire fit for a noble, Vi enters the court with a song on
+  their lips and a flair for theatrics as golden magical lights trail behind
+  them.
 
+The world of Level Up offers an infinite combination of possibilities and
+circumstances that shape the lives of the characters who live within it. Your
+first step is deciding what type of character you want to create. Their
+personality, appearance, aspirations, desires, and fears are all up to you. It’s
+through their eyes that you’ll experience the world, and all the details you
+give them shape how you — and by extension they— interact with the world and
+respond to what takes place during the course of gameplay.
 
-
-     extensive library in his search for the
-
-     perfect addition to his spellbook.
-
-• The elven warrior Varia wields an
-     improvised battleaxe of scavenged wood
-     and repurposed metal as she leads her orc
-     comrades against a siege of undead. The
-     weapon is no less effective in her hands as
-     she cleaves through brittle bone with ease.
-
-• A gnome in rich attire fit for a noble,
-     Vi enters the court with a song on their
-     lips and a flair for theatrics as golden
-     magical lights trail behind them.
-
-The world of Level Up offers an infinite combina-
-       tion of possibilities and circumstances that shape
-the lives of the characters who live within it. Your
-first step is deciding what type of character you want
-to create. Their personality, appearance, aspirations,
-desires, and fears are all up to you. It’s through
-their eyes that you’ll experience the world, and all
-the details you give them shape how you — and by
-extension they— interact with the world and respond
-to what takes place during the course of gameplay.
-
-Before diving into the mechanics of the character
-creation process try to imagine what you’re looking
-for in a character and what interests you as a player.
-Are you fascinated by the dynamics between gods
-and mortals? Are you intrigued by combat in all its
-myriad forms? Or do you prefer to be the source of
-knowledge for the party, surprising them with just
-the right tidbit of information to save the day or
-ruin it for someone else?
+Before diving into the mechanics of the character creation process try to
+imagine what you’re looking for in a character and what interests you as a
+player. Are you fascinated by the dynamics between gods and mortals? Are you
+intrigued by combat in all its myriad forms? Or do you prefer to be the source
+of knowledge for the party, surprising them with just the right tidbit of
+information to save the day or ruin it for someone else?
 
 </section>
 
@@ -1057,191 +1019,151 @@ ruin it for someone else?
 
 <header>BUILDING VARIA</header>
 
-Let’s build an example character to walk you through the
-  character creation process.
+Let’s build an example character to walk you through the character creation
+process.
 
 We’ll start by creating Varia, the elven berserker.
 
 </aside>
 
-
-
 ### Origins
 
-Who is your character? Where do they come from?
-What drives them forward?
+Who is your character? Where do they come from? What drives them forward?
 
+Creating your character generally begins by asking yourself a series of
+questions about not just the type of adventurer you want to play but also what
+type of person they are and how they came to be who they are.
 
-Creating your character generally begins by asking
-yourself a series of questions about not just the type
-of adventurer you want to play but also what type
-of person they are and how they came to be who
-they are.
-
-Origins are detailed later on in the book but
-consist of four main aspects: heritage, culture,
-background, and destiny. As you go through the
-character creation process, each of these aspects
-will help you flesh out more details about your
-character or prompt you to determine traits you
-otherwise may not have considered.
+Origins are detailed later on in the book but consist of four main aspects:
+heritage, culture, background, and destiny. As you go through the character
+creation process, each of these aspects will help you flesh out more details
+about your character or prompt you to determine traits you otherwise may not
+have considered.
 
 <aside>
 
 <header>BUILDING VARIA</header>
 
-Varia is an elf with a protective personality who begins her
-  adventuring career in her late fifth century. When enraged
-  she is a terrifying person to behold on the battlefield, but
-  invokes a great sense of safety in those she seeks to protect.
+Varia is an elf with a protective personality who begins her adventuring career
+in her late fifth century. When enraged she is a terrifying person to behold on
+the battlefield, but invokes a great sense of safety in those she seeks to
+protect.
 
-A veteran of a war that ended centuries ago, Varia is
-  called back to adventuring to relive her glory days and
-  finds herself amazed—and in some cases concerned—with
-  the changes that have happened since she secluded herself.
+A veteran of a war that ended centuries ago, Varia is called back to adventuring
+to relive her glory days and finds herself amazed—and in some cases
+concerned—with the changes that have happened since she secluded herself.
 
 </aside>
-
-
-
 
 ### Heritage
 
-Characters in the world belong to a heritage which
-includes certain biological characteristics and defines
-some aspects of their physical appearance. Other
-things, such as a character’s speed and size, are
-also derived from their heritage. While a heritage
-may be a factor in your character’s story, that’s just
-the beginning. Who they are is defined by the
-experiences and the actions that lead them to
-where they are now.
+Characters in the world belong to a heritage which includes certain biological
+characteristics and defines some aspects of their physical appearance. Other
+things, such as a character’s speed and size, are also derived from their
+heritage. While a heritage may be a factor in your character’s story, that’s
+just the beginning. Who they are is defined by the experiences and the actions
+that lead them to where they are now.
 
-Choosing a heritage grants your character access
- to additional traits and a heritage gift, which helps
- you make your character stand out from the crowd.
- For example, a dragonborn’s trait allows them to
- do what dragons do best and exhale a breath based
- on that ancestry that can burn, electrify, and even
- freeze their enemies. Meanwhile some dragonborn
- have scales like iron while others have developed
- aquatic adaptations.
+Choosing a heritage grants your character access to additional traits and a
+heritage gift, which helps you make your character stand out from the crowd. For
+example, a dragonborn’s trait allows them to do what dragons do best and exhale
+a breath based on that ancestry that can burn, electrify, and even freeze their
+enemies. Meanwhile some dragonborn have scales like iron while others have
+developed aquatic adaptations.
 
-In addition, as your character levels up, they choose
- a paragon heritage gift that is unique to their heritage.
+In addition, as your character levels up, they choose a paragon heritage gift
+that is unique to their heritage.
 
 <aside>
 
 <header>BUILDING VARIA</header>
 
-Varia, as an elf, has access to a number of traits including
-   darkvision, fey ancestry, and the ability to enter a trance
-   rather than sleep.
+Varia, as an elf, has access to a number of traits including darkvision, fey
+ancestry, and the ability to enter a trance rather than sleep.
 
-She was born with the gift of preternatural awareness,
-   and she has long relied on her keen senses both on and off
-   the battlefield.
+She was born with the gift of preternatural awareness, and she has long relied
+on her keen senses both on and off the battlefield.
 
 </aside>
-
 
 ### Culture
 
- Your character’s culture details the society and
- circumstances that helped shape who they are. This
- provides a number of traits including proficiencies,
- languages, and other benefits related to the culture
- that influenced their development.
+Your character’s culture details the society and circumstances that helped shape
+who they are. This provides a number of traits including proficiencies,
+languages, and other benefits related to the culture that influenced their
+development.
 
-One of the key things to keep in mind during
- character creation is that culture options are
- universal and aren’t limited to specific heritages.
- This opens up a number of fun and interesting
- options and opportunities for your creativity to
- color outside of the lines!
+One of the key things to keep in mind during character creation is that culture
+options are universal and aren’t limited to specific heritages. This opens up a
+number of fun and interesting options and opportunities for your creativity to
+color outside of the lines!
 
 <aside>
 
 <header>BUILDING VARIA</header>
 
-Varia grew up as part of a war horde that attracted her
-   mercenary parents and numerous other adventurers due
-   to a shared interest in stopping an incursion of a malevo-
-   lent archfey and their minions from taking over their small
-   country. With nearly every part of the region under assault
-   by portals from the Dreaming, no place was considered
-   safe. Anyone who could work was expected to and Varia
-   found herself not just surviving in the chaos, but actually
-   managing to thrive.
+Varia grew up as part of a war horde that attracted her mercenary parents and
+numerous other adventurers due to a shared interest in stopping an incursion of
+a malevolent archfey and their minions from taking over their small country.
+With nearly every part of the region under assault by portals from the Dreaming,
+no place was considered safe. Anyone who could work was expected to and Varia
+found herself not just surviving in the chaos, but actually managing to thrive.
 
 </aside>
-
 
 </section>
 
 <section class="multi-col" id="pg_14">
 
-Thus she has the warhordling culture, which represents
-     her earlier years supporting not just her parents but the
-     war horde as a whole. She gains the Aggressive, Menacing,
-     War Horde Weapon Training, and Wartime Scrounger
-     traits. She also knows Common and one language of her
-     choice. Orcish proves to be far more useful and practical
-     given her circumstances.
-
+Thus she has the warhordling culture, which represents her earlier years
+supporting not just her parents but the war horde as a whole. She gains the
+Aggressive, Menacing, War Horde Weapon Training, and Wartime Scrounger traits.
+She also knows Common and one language of her choice. Orcish proves to be far
+more useful and practical given her circumstances.
 
 ### Background
 
-If a culture tells how a character started, their background helps outline where their journey led. There
-are a number of backgrounds to choose from each
-of which provides bonuses to your ability scores,
-additional proficiencies, and features your character can use while adventuring.
+If a culture tells how a character started, their background helps outline where
+their journey led. There are a number of backgrounds to choose from each of
+which provides bonuses to your ability scores, additional proficiencies, and
+features your character can use while adventuring.
 
-That’s just mechanics though, and thinking
-about the details of how a background influences
-your character’s thoughts and actions is a great
-way to add depth to a concept. Deciding on your
-character’s memento (an object of personal importance) and connection (a person who matters to
-them) helps you create stakes in the world.
+That’s just mechanics though, and thinking about the details of how a background
+influences your character’s thoughts and actions is a great way to add depth to
+a concept. Deciding on your character’s memento (an object of personal
+importance) and connection (a person who matters to them) helps you create
+stakes in the world.
 
 <aside>
 
 <header>BUILDING VARIA</header>
 
-Varia has the Soldier background, joining the fight as best as
-she could as soon as she could. However, the erratic nature
-of the Dreaming War meant that formal training was a
-luxury. Many of the new recruits learned through a trial by
-fire after a basic introductory course by whoever could be
-spared for a few months of training. Because she’d
-received her own training from her parents, she found
-herself learning a great deal more about the world at
-large not long after her first assignment with a group of
-fellow soldiers.
+Varia has the Soldier background, joining the fight as best as she could as soon
+as she could. However, the erratic nature of the Dreaming War meant that formal
+training was a luxury. Many of the new recruits learned through a trial by fire
+after a basic introductory course by whoever could be spared for a few months of
+training. Because she’d received her own training from her parents, she found
+herself learning a great deal more about the world at large not long after her
+first assignment with a group of fellow soldiers.
 
-The soldier background grants an ability score increase
-of +1 Strength and +1 to any other ability score, which she
-has in Charisma from all her time working with her fellow
-soldiers as an impromptu weapons trainer.
+The soldier background grants an ability score increase of +1 Strength and +1 to
+any other ability score, which she has in Charisma from all her time working
+with her fellow soldiers as an impromptu weapons trainer.
 
-She gains proficiency with Athletics and then chooses
-between two other skills — since she has a caring and
-protective side we’ll go with Animal Handling instead of
-Intimidation. There’s also a tool proficiency for any type
-of gaming set, and we’ll select gaming set (playing cards).
-In addition to those she gains an additional language and
-Sylvan makes a lot of sense for obvious survival reasons.
-She also gains the feature Military Bearing, which improves
-  her communications with fellow soldiers, and the choice
-  of a memento which is represented as her war horde’s
-  sigil. For a connection, let’s go with Mia, an orc captain
-  descended from one of the warhordlings that Varia helped
-  train and later fought alongside with against the fey.
+She gains proficiency with Athletics and then chooses between two other skills —
+since she has a caring and protective side we’ll go with Animal Handling instead
+of Intimidation. There’s also a tool proficiency for any type of gaming set, and
+we’ll select gaming set (playing cards). In addition to those she gains an
+additional language and Sylvan makes a lot of sense for obvious survival
+reasons. She also gains the feature Military Bearing, which improves her
+communications with fellow soldiers, and the choice of a memento which is
+represented as her war horde’s sigil. For a connection, let’s go with Mia, an
+orc captain descended from one of the warhordlings that Varia helped train and
+later fought alongside with against the fey.
 
-Varia wants good mobility so for one of her skill
-  specialties she chooses jumping (Athletics). To make her
-  a better explorer, she picks riding (Animal Handling)
-  as her second specialty.
+Varia wants good mobility so for one of her skill specialties she chooses
+jumping (Athletics). To make her a better explorer, she picks riding (Animal
+Handling) as her second specialty.
 
 </aside>
 
@@ -1249,95 +1171,74 @@ Varia wants good mobility so for one of her skill
 
 <section class="multi-col" id="pg_15">
 
-
-
 ### Destiny
 
-All characters in the world have a destiny that they
-move towards, though whether or not they will reach
-it is a mystery. When creating a character you are
-able to place a mark of destiny upon them to not just
-help you better understand who they are and where
-you want them to go, but also help the Narrator get
-an idea of what you’re looking for as a player. It is a
-summation of their motivations, goals and outlook.
+All characters in the world have a destiny that they move towards, though
+whether or not they will reach it is a mystery. When creating a character you
+are able to place a mark of destiny upon them to not just help you better
+understand who they are and where you want them to go, but also help the
+Narrator get an idea of what you’re looking for as a player. It is a summation
+of their motivations, goals and outlook.
 
-It also provides your character an edge at key
-moments that would help them move toward that
-destiny. More details can be found in Chapter 2:
-Origins.
+It also provides your character an edge at key moments that would help them move
+toward that destiny. More details can be found in Chapter 2: Origins.
 
 <aside>
 
 <header>BUILDING VARIA</header>
 
-This is a tough one but the destiny for Varia is something
-  that she doesn’t really expect. Driven by the motivation of
-  simply experiencing the world again after years of isolation,
-  she’s secretly hoping to give her life meaning again by doing
-  great deeds and making her mark in the world.
+This is a tough one but the destiny for Varia is something that she doesn’t
+really expect. Driven by the motivation of simply experiencing the world again
+after years of isolation, she’s secretly hoping to give her life meaning again
+by doing great deeds and making her mark in the world.
 
-As a character she has the Underdog destiny. She has
-  little patience for those who bully and mistreat others and
-  surviving the unsurvivable on more than one occasion has
-  left her more than willing to challenge openly what others
-  would be scared to even discuss in secret.
+As a character she has the Underdog destiny. She has little patience for those
+who bully and mistreat others and surviving the unsurvivable on more than one
+occasion has left her more than willing to challenge openly what others would be
+scared to even discuss in secret.
 
-She gains inspiration from acts of defiance (as well as
-  from good roleplaying just like any other player character)
-  and can use the Nose for Trouble feature.
+She gains inspiration from acts of defiance (as well as from good roleplaying
+just like any other player character) and can use the Nose for Trouble feature.
 
 </aside>
 
 ### Class
 
-Adventurers come from all walks of life and approach
-the world in different ways. Class is the term used
-to broadly describe the set of skills and abilities they
-use while confronting the challenges of the world.
+Adventurers come from all walks of life and approach the world in different
+ways. Class is the term used to broadly describe the set of skills and abilities
+they use while confronting the challenges of the world.
 
-While your origin describes your character’s past,
-your class represents what they are doing now.
+While your origin describes your character’s past, your class represents what
+they are doing now.
 
-Choosing a class for your character provides them
-with class features, the unique talents and expertise
-inherent to their class that set them apart from other
-classes. In addition, you also gain certain proficien-
-cies which represent your character’s skills and what
-they are best at resisting (their saving throws), as well
-as their ability to use certain tools, armor, weapons
-and more. Proficiencies essentially outline the things
-your character can do well, such as performing for
-a packed room or holding on to their sanity after a
-particularly powerful psychic spell.
+Choosing a class for your character provides them with class features, the
+unique talents and expertise inherent to their class that set them apart from
+other classes. In addition, you also gain certain proficiencies which represent
+your character’s skills and what they are best at resisting (their saving
+throws), as well as their ability to use certain tools, armor, weapons and more.
+Proficiencies essentially outline the things your character can do well, such as
+performing for a packed room or holding on to their sanity after a particularly
+powerful psychic spell.
 
-Depending on which class you choose, between 1st
-and 3rd level you select a class archetype. Every class
-has its own set of disciplines that each specialize in
-one particular aspect of the adventuring tradition.
-Some rogues are very sneaky, others utilize magic
-in their thievery, and there are those who become
-master assassins — all rogues that made different
-choices with their archetypes.
+Depending on which class you choose, between 1st and 3rd level you select a
+class archetype. Every class has its own set of disciplines that each specialize
+in one particular aspect of the adventuring tradition. Some rogues are very
+sneaky, others utilize magic in their thievery, and there are those who become
+master assassins — all rogues that made different choices with their archetypes.
 
 ### Level
 
-Most characters start at 1st level and advance by
-adventuring and gaining experience points (XP).
-A good way to picture a character at this level is
-to see them as a newcomer to some of the more
-difficult challenges you’ll face.
+Most characters start at 1st level and advance by adventuring and gaining
+experience points (XP). A good way to picture a character at this level is to
+see them as a newcomer to some of the more difficult challenges you’ll face.
 
-Record your level on the character sheet as 1st level
-and indicate that your starting experience is zero.
+Record your level on the character sheet as 1st level and indicate that your
+starting experience is zero.
 
-Depending on the campaign your Narrator is
-making for the group, your game’s stakes may be
-high enough that your character starts at a higher
-level. In those cases think about what dangerous
-         and fascinating events may have brought you to
-         that point as you begin creating your character.
-
+Depending on the campaign your Narrator is making for the group, your game’s
+stakes may be high enough that your character starts at a higher level. In those
+cases think about what dangerous and fascinating events may have brought you to
+that point as you begin creating your character.
 
                     Skill Specialties
      At 1st level you gain your first two skill specialties, chosen
@@ -1352,110 +1253,87 @@ level. In those cases think about what dangerous
 
 <section class="multi-col" id="pg_16">
 
-A higher level character would typically begin
-         with the minimum experience points necessary for
-         that level. In the case of higher level characters, be
-
-         sure you understand the various features and traits
-         that come with each additional level in the class.
+A higher level character would typically begin with the minimum experience
+points necessary for that level. In the case of higher level characters, be sure
+you understand the various features and traits that come with each additional
+level in the class.
 
 ### Hit Points and Hit Dice
 
-Your character’s hit points provide a rough idea of
-         how much damage they can withstand. Your hit
-         points are determined by your Hit Dice which are
-         in turn tied to your class. At 1st level, your character
-         begins with 1 Hit Die and hit points equal to the
-         maximum number of that Hit Die. You also gain
-         additional hit points based on your Constitution
-         modifier which will be covered later in the character
-         creation process. Another use for Hit Dice is the
-         ability to roll them in order to recover hit points
-         during a short rest.
+Your character’s hit points provide a rough idea of how much damage they can
+withstand. Your hit points are determined by your Hit Dice which are in turn
+tied to your class. At 1st level, your character begins with 1 Hit Die and hit
+points equal to the maximum number of that Hit Die. You also gain additional hit
+points based on your Constitution modifier which will be covered later in the
+character creation process. Another use for Hit Dice is the ability to roll them
+in order to recover hit points during a short rest.
 
-The total number of hit points you have available
-         is called your hit point maximum.
+The total number of hit points you have available is called your hit point
+maximum.
 
-Be sure to record your character’s Hit Dice and
-         hit points on the character sheet.
-
+Be sure to record your character’s Hit Dice and hit points on the character
+sheet.
 
 ### Proficiency Bonus
 
-Your proficiency bonus can be found in the table
-         that describes the features you gain at each level of
-         your class. Characters starting out at 1st level begin
-         with a +2 to proficiency and that bonus applies to a
-         number of important character elements:
+Your proficiency bonus can be found in the table that describes the features you
+gain at each level of your class. Characters starting out at 1st level begin
+with a +2 to proficiency and that bonus applies to a number of important
+character elements:
 
-- Attacks you make with weapons you are
-  proficient with.
+- Attacks you make with weapons you are proficient with.
 - Spell attacks cast against your adversaries.
-- Ability checks made using proficiency-
-  based skills.
+- Ability checks made using proficiency-based skills.
 
 Unless noted otherwise, when rounding in Level Up you
 round down.
 
+- Ability checks made to utilize tools that you are proficient with.
+- Saving throw DCs for features, spells, and traits you use.
+- Saving throws you have proficiency in.
 
-- Ability checks made to utilize tools that you
-      are proficient with.
--  Saving throw DCs for features, spells, and
-      traits you use.
--  Saving throws you have proficiency in.
+Proficiencies come from a number of sources, including backgrounds, classes,
+feats, and more. Be sure to keep a look out for when your character gains a
+proficiency and note it on the character sheet.
 
-Proficiencies come from a number of sources,
-including backgrounds, classes, feats, and more. Be
-sure to keep a look out for when your character gains
-a proficiency and note it on the character sheet.
-
-Your proficiency bonus can only be added to a
-die roll or any other circumstance once. The only
-exceptions are cases where the bonus is modified
-before being applied to a roll. If circumstances arise
-that indicate your bonus should be halved, doubled,
-or multiplied more than once, the golden rule is to
-only halve, double, or multiply it once.
+Your proficiency bonus can only be added to a die roll or any other circumstance
+once. The only exceptions are cases where the bonus is modified before being
+applied to a roll. If circumstances arise that indicate your bonus should be
+halved, doubled, or multiplied more than once, the golden rule is to only halve,
+double, or multiply it once.
 
 <aside>
 
 <header>BUILDING VARIA</header>
 
-Varia’s approach to battle is a mix of intuitive reactions
-  and brute force cultivated by self-training and the sheer,
-  uncontrolled exultation she feels in lethal struggles. The
-  best representation of her class would be the berserker.
+Varia’s approach to battle is a mix of intuitive reactions and brute force
+cultivated by self-training and the sheer, uncontrolled exultation she feels in
+lethal struggles. The best representation of her class would be the berserker.
 
-As a 1st level berserker, Varia has 1 Hit Die — a
-  d12 — and starts with hit points equal to 12 + her
-  Constitution modifier (which will be determined in the
-  next section). Her proficiency bonus at this level is +2.
+As a 1st level berserker, Varia has 1 Hit Die — a d12 — and starts with hit
+points equal to 12 + her Constitution modifier (which will be determined in the
+next section). Her proficiency bonus at this level is +2.
 
 </aside>
 
 ### Determine Ability Scores
 
-There are six key ability scores that factor into
-everything that your character does in the game:
-Strength, Dexterity, Constitution, Intelligence,
-Wisdom, and Charisma. These abilities and their
-uses are described in detail in later chapters. Review
-Table: Ability Scores in Theory and Practice to get
-an idea of what they are, what classes rely on them,
-and how they may come up in play.
+There are six key ability scores that factor into everything that your character
+does in the game: Strength, Dexterity, Constitution, Intelligence, Wisdom, and
 
-Ability scores are generated randomly by rolling
-four 6-sided dice and recording the total of the highest
-three dice on a spare sheet of paper. You continue to
+**Charisma**. These abilities and their uses are described in detail in later
+chapters. Review Table: Ability Scores in Theory and Practice to get an idea of
+what they are, what classes rely on them, and how they may come up in play.
+
+Ability scores are generated randomly by rolling four 6-sided dice and recording
+the total of the highest three dice on a spare sheet of paper. You continue to
 do this until you have a total of six numbers.
 
-Choose where you’d like to assign these numbers
-by recording each next to an ability score.
+Choose where you’d like to assign these numbers by recording each next to an
+ability score.
 
-After that’s done, modify your ability scores to
-account for any additional bonuses your character
-gained from their background.
-
+After that’s done, modify your ability scores to account for any additional
+bonuses your character gained from their background.
 
 </section>
 
@@ -1463,62 +1341,56 @@ gained from their background.
 
 TABLE: ABILITY SCORES AND MODIFIERS
 
-      SCORE      |     MODIFIER
-:---------------:|:-------------:
-         1       |        -5
-       2–3       |        -4
-       4–5       |        -3
-       6–7       |        -2
-       8–9       |        -1
-       10–11     |        +0
-       12–13     |        +1
-       14–15     |        +2
-       16–17     |        +3
-      18–19      |        +4
-      20–21      |        +5
-      22–23      |        +6
-      24–25      |        +7
-      26–27      |        +8
-      28–29      |        +9
-        30       |        +10
+|  SCORE      |     MODIFIER
+|:-----------:|:-------------:
+|     1       |        -5
+|   2–3       |        -4
+|   4–5       |        -3
+|   6–7       |        -2
+|   8–9       |        -1
+|   10–11     |        +0
+|   12–13     |        +1
+|   14–15     |        +2
+|   16–17     |        +3
+|  18–19      |        +4
+|  20–21      |        +5
+|  22–23      |        +6
+|  24–25      |        +7
+|  26–27      |        +8
+|  28–29      |        +9
+|    30       |        +10
 
+TABLE: ABILITY SCORES IN THEORY AND PRACTICE
 
-TABLE: ABILITY SCORES IN THEORY AND PRACTICE                                     
+ STRENGTH
 
- STRENGTH                                                                        
+ How hard can I hit with this weapon?
 
- How hard can I hit with this weapon?                                            
-
-                                                                                 
  Represents the physical power your character can exert upon
- the world.                                                                      
+ the world.
    Important for: berserkers, fighters, heralds.
-                                                                                 
+
  DEXTERITY
-                                                                                 
+
  Can I avoid getting hit by their weapon?
-                                                                                 
 
- Represents your character’s physical agility and reflexes.                      
+ Represents your character’s physical agility and reflexes.
    Important for: adept, fighters, rangers, rogues.
-                                                                                 
- CONSTITUTION
-                                                                                 
- How many strikes from their weapon can I take?
-                                                                                 
 
- Represents your character’s health, stamina, and endurance.                     
+ CONSTITUTION
+
+ How many strikes from their weapon can I take?
+
+ Represents your character’s health, stamina, and endurance.
    Important for: everyone (especially characters intending to take
- significant amounts of damage).                                                 
+ significant amounts of damage).
 
  INTELLIGENCE
-                                                                                 
 
-                                                                                 
  Theoretically, I can calculate how many strikes I can take before I pass out.
-                                                                                 
+
  Represents your character’s mental power, including information
- recall and general knowledge.                                                   
+ recall and general knowledge.
    Important for: warlocks , wizards.
 
  WISDOM
@@ -1541,108 +1413,90 @@ TABLE: ABILITY SCORES IN THEORY AND PRACTICE
 
 <section class="multi-col" id="pg_18">
 
-The final ability scores will determine your ability
- modifiers, which can be seen in the Ability Scores       
- and Modifiers table.                                     
+The final ability scores will determine your ability modifiers, which can be
+seen in the Ability Scores and Modifiers table.
 
-To figure out your ability modifier without the        
- table, subtract 10 from an ability score and then        
- divide the result by 2 (round down). Record the          
- modifier next to your ability scores.                    
-                                                          
-Variant: Standard Ability Array                          
+To figure out your ability modifier without the table, subtract 10 from an
+ability score and then divide the result by 2 (round down). Record the modifier
+next to your ability scores.
 
-Instead of rolling dice to determine your six ability    
- scores, you may choose to use the following scores       
- instead: 15, 14, 13, 12, 10, 8.                          
-                                                          
-                                                          
-Variant: Custom Ability Scores                           
+Variant: Standard Ability Array
 
-With the Narrator’s approval, you can use the            
- following method to create ability scores.               
+Instead of rolling dice to determine your six ability scores, you may choose to
+use the following scores instead: 15, 14, 13, 12, 10, 8.
 
-You have 27 points to spend on ability scores.         
- The cost of each score is shown on the Ability           
- Score Point Cost table. This approach to ability         
- score generation limits the highest score to 15          
- before the application of ability score increases
- from other sources.
+Variant: Custom Ability Scores
 
-       TABLE: ABILITY SCORE POINT COST
-                                                          
-                                                          
+With the Narrator’s approval, you can use the following method to create ability
+scores.
+
+You have 27 points to spend on ability scores. The cost of each score is shown
+on the Ability Score Point Cost table. This approach to ability score generation
+limits the highest score to 15 before the application of ability score increases
+from other sources.
+
+TABLE: ABILITY SCORE POINT COST
+
 |  SCORE    |    COST
-|:---------:|:-------:|                                                    
-|    8      |      0                     
-|    9      |      1                     
-|    10     |      2                     
-|    11     |      3                     
-|    12     |      4                     
-|    13     |      5                     
+|:---------:|:-------:|
+|    8      |      0
+|    9      |      1
+|    10     |      2
+|    11     |      3
+|    12     |      4
+|    13     |      5
 |    14     |      7
-|    15     |      9                     
-                                                          
-                                                          
+|    15     |      9
+
 <aside>
 
 <header>BUILDING VARIA</header>
 
-For simplicity, we’ll use the standard set of numbers to create
-  Varia. Varia is a fierce warrior whose strategy focuses on
-  leveraging overwhelming force against her enemies and
-  using her charismatic presence to inspire her allies. On
-  the battlefield she may not be the fastest, but she’s been
-  the last one on her feet when many have fallen, enduring
-  numerous wounds through sheer tenacity.
+For simplicity, we’ll use the standard set of numbers to create Varia. Varia is
+a fierce warrior whose strategy focuses on leveraging overwhelming force against
+her enemies and using her charismatic presence to inspire her allies. On the
+battlefield she may not be the fastest, but she’s been the last one on her feet
+when many have fallen, enduring numerous wounds through sheer tenacity.
 
-We’ll assign the ability scores as follows: Strength 15
-  (9 points), Dexterity 10 (2 points), Constitution 14
-  (7 points), Intelligence 8 (0 points), Wisdom 12 (4 points),
-  Charisma 13 (5 points).
+We’ll assign the ability scores as follows: Strength 15 (9 points), Dexterity 10
+(2 points), Constitution 14 (7 points), Intelligence 8 (0 points), Wisdom 12 (4
+points), Charisma 13 (5 points).
 
-Next, we’ll add in our bonuses from Varia’s background.
-  As a soldier, Varia adds +1 to her Strength and +1 to
-  any other ability score, which we’ll put into Charisma.
+Next, we’ll add in our bonuses from Varia’s background. As a soldier, Varia adds
++1 to her Strength and +1 to any other ability score, which we’ll put into
 
-Our final ability scores for Varia are thus: Strength 16
-  (+3), Dexterity 10 (+0), Constitution 14 (+2), Intelligence
-  8 (-1), Wisdom 12 (+1), Charisma 14 (+2).
+**Charisma**.
 
-Now that we know her final Constitution score and its
-  modifier (+2) we add +2 to her 1st level hit points (12 +2)
-  for a hit point maximum of 14.
+Our final ability scores for Varia are thus: Strength 16 (+3), Dexterity 10
+(+0), Constitution 14 (+2), Intelligence 8 (-1), Wisdom 12 (+1), Charisma 14
+(+2).
+
+Now that we know her final Constitution score and its modifier (+2) we add +2 to
+her 1st level hit points (12 +2) for a hit point maximum of 14.
 
 </aside>
 
-
 Gear Up for Adventure
 
-Your character begins the game with starting
-equipment determined by their background and
-class. Starting equipment includes everything from
-weapons and armor to general tools and items. Be
-sure to record your starting equipment on the
-character sheet.
+Your character begins the game with starting equipment determined by their
+background and class. Starting equipment includes everything from weapons and
+armor to general tools and items. Be sure to record your starting equipment on
+the character sheet.
 
-If you’d like to have more flexibility in the gear your
-character starts the game with you can alternatively
-use your class’ gold pieces (gp) to buy your own.
+If you’d like to have more flexibility in the gear your character starts the
+game with you can alternatively use your class’ gold pieces (gp) to buy your
+own.
 
-Be sure to keep in mind that your character has to
-carry everything you buy! Strength scores determine
-the maximum amount of equipment characters can
-carry. Avoid going over a total weight in pounds
-greater than your Strength score times 15, and be
-mindful of any bulky items that weigh over 40
-pounds or are larger than 2 feet across.
+Be sure to keep in mind that your character has to carry everything you buy!
+Strength scores determine the maximum amount of equipment characters can carry.
+Avoid going over a total weight in pounds greater than your Strength score times
+15, and be mindful of any bulky items that weigh over 40 pounds or are larger
+than 2 feet across.
 
-If your character is going on a journey, they will
-also need to carry food and water with them (or
-whatever it is they eat and drink). You can carry
-a number of days’ Supply equal to your Strength
-score, in addition to your equipment, weapons,
-and armor.
+If your character is going on a journey, they will also need to carry food and
+water with them (or whatever it is they eat and drink). You can carry a number
+of days’ Supply equal to your Strength score, in addition to your equipment,
+weapons, and armor.
 
 </section>
 
@@ -1650,194 +1504,137 @@ and armor.
 
 Defense
 
-Your Armor Class (AC) represents your charac-
-ter’s ability to avoid sustaining damage in battle.
-Numerous things affect your AC in various ways,
-such as armor, traits, features, Dexterity and more.
+Your Armor Class (AC) represents your character’s ability to avoid sustaining
+damage in battle. Numerous things affect your AC in various ways, such as armor,
+traits, features, Dexterity and more.
 
-Unarmored, your character’s AC is 10 + their
-Dexterity modifier. While wearing armor, utilizing
-shields, or taking advantage of traits and features,
-the AC calculation will differ based on the circum-
-stances. For equipment the details of AC calculation
-are available as part of an item’s description, and the
-criteria and effects of other options are listed in your
-character’s class, heritage, or culture.
+Unarmored, your character’s AC is 10 + their Dexterity modifier. While wearing
+armor, utilizing shields, or taking advantage of traits and features, the AC
+calculation will differ based on the circumstances. For equipment the details of
+AC calculation are available as part of an item’s description, and the criteria
+and effects of other options are listed in your character’s class, heritage, or
+culture.
 
-When your character is subject to more than one
-way to calculate their AC, you can choose which
-one to apply.
+When your character is subject to more than one way to calculate their AC, you
+can choose which one to apply.
 
-One of the key things to remember when making
-your character is that not everyone can use armor
-and shields. Your character must be proficient with
-armor and shields in order to use them with any
-efficiency, and there are certain drawbacks from
-struggling to use either without knowing how to
-properly do so (see Chapter 4: Equipment).
+One of the key things to remember when making your character is that not
+everyone can use armor and shields. Your character must be proficient with armor
+and shields in order to use them with any efficiency, and there are certain
+drawbacks from struggling to use either without knowing how to properly do so
+(see Chapter 4: Equipment).
 
 Save Difficulty Classes
 
-Some of your attacks and spells may force your target
-to make a saving throw to resist it. You have two
-saving throw difficulty classes (DCs), one used for
+Some of your attacks and spells may force your target to make a saving throw to
+resist it. You have two saving throw difficulty classes (DCs), one used for
 combat maneuvers, and the other for spellcasting.
-                                                          
-Maneuver save DC = 8 + your proficiency bonus +
-your Strength or Dexterity modifier.
-                                                          
 
-Spell save DC = 8 + your proficiency bonus + your
-spellcasting ability modifier.
-                                                          
-                                                          
+Maneuver save DC = 8 + your proficiency bonus + your Strength or Dexterity
+modifier.
+
+Spell save DC = 8 + your proficiency bonus + your spellcasting ability modifier.
+
 Offense
 
-Weapons are the bread and butter of any savvy             
-adventurer, even those who use them as only a             
-last resort.                                              
+Weapons are the bread and butter of any savvy adventurer, even those who use
+them as only a last resort.
 
-Weapon attacks are made by rolling a d20 and            
-adding your proficiency bonus (as long as your            
-character is actually proficient with the weapon) and     
-the appropriate ability modifier. Weapon damage is        
-calculated by rolling the weapon’s damage die and         
-adding any applicable modifiers.                          
+Weapon attacks are made by rolling a d20 and adding your proficiency bonus (as
+long as your character is actually proficient with the weapon) and the
+appropriate ability modifier. Weapon damage is calculated by rolling the
+weapon’s damage die and adding any applicable modifiers.
 
-Melee weapons use your character’s Strength
- modifier or Dexterity modifier for attack and
- damage rolls.
+Melee weapons use your character’s Strength modifier or Dexterity modifier for
+attack and damage rolls.
 
-Meanwhile, ranged weapons use Dexterity for
- attack and damage rolls. Some weapons with the
- thrown property, such as javelins, allow you to
- use your character’s Strength modifier instead.
+Meanwhile, ranged weapons use Dexterity for attack and damage rolls. Some
+weapons with the thrown property, such as javelins, allow you to use your
+character’s Strength modifier instead.
 
-All attacks also indicate the type of damage they
- deal. A sickle deals slashing damage while a heavy
- maul deals bludgeoning damage. Damage types,
- besides being cool aspects of your character, also
- come into play as some situations may call for one
- type of damage type over the other.
+All attacks also indicate the type of damage they deal. A sickle deals slashing
+damage while a heavy maul deals bludgeoning damage. Damage types, besides being
+cool aspects of your character, also come into play as some situations may call
+for one type of damage type over the other.
 
-Some special attacks (basic combat maneuvers
- that you use to grapple or shove a creature) instead
- do an amount of damage called basic melee damage.
- This is equal to 1 + your Strength modifier.
+Some special attacks (basic combat maneuvers that you use to grapple or shove a
+creature) instead do an amount of damage called basic melee damage. This is
+equal to 1 + your Strength modifier.
 
 </section>
 
 <section class="multi-col" id="pg_20">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <aside>
 
 <header>BUILDING VARIA</header>
 
+Varia begins her adventures with all the equipment tied to her berserker class,
+or may instead decide to have 120 gold to spend on equipment. She can choose to
+either use her Battle Defense class feature for her AC calculation (10 +
+Dexterity Modifier + Constitution Modifier ) or equip armor (which she’d need to
+buy using her starting gold), and rather than “waste” gold on armor, Varia
+decides to use her money to buy a simple medium shield. While her shield is
+donned it increases her AC by 2, and she’ll otherwise rely on her class training
+to protect her. This makes her total AC 14.
 
-Varia begins her adventures with all the equipment tied to
-     her berserker class, or may instead decide to have 120 gold
-     to spend on equipment. She can choose to either use her
-     Battle Defense class feature for her AC calculation (10 +
-     Dexterity Modifier + Constitution Modifier ) or equip
-     armor (which she’d need to buy using her starting gold),
-     and rather than “waste” gold on armor, Varia decides
-     to use her money to buy a simple medium shield. While
-     her shield is donned it increases her AC by 2, and she’ll
-     otherwise rely on her class training to protect her. This
-     makes her total AC 14.
+She keeps her old battleaxe for emergencies, but decides to mainly rely on her
+handaxes due to being able to throw them if need be.
 
-She keeps her old battleaxe for emergencies, but decides
-     to mainly rely on her handaxes due to being able to throw
-     them if need be.
+For melee attacks her Strength modifier (+3) and proficiency bonus (+2) give her
+a total attack bonus of +5 while her melee and thrown weapon attacks deal an
+extra +3 damage.
 
-For melee attacks her Strength modifier (+3) and
-     proficiency bonus (+2) give her a total attack bonus of
-     +5 while her melee and thrown weapon attacks deal an
-     extra +3 damage.
-
-This leaves her with some gold in her pocket as the game
-     starts, so if she sees something she wants in the marketplace
-     or decides to have a wild night at the tavern she can afford it.
+This leaves her with some gold in her pocket as the game starts, so if she sees
+something she wants in the marketplace or decides to have a wild night at the
+tavern she can afford it.
 
 </aside>
 
 ### Bring Your Character to Life
 
-Now that the mechanics are worked out here comes
-the fun: what does your character look like? How
-do they act? What brought them to where they are?
-Be sure to take into account how their culture, back-
-ground, destiny, and ability scores may come into
-play in their approaches, attitudes, and appearance.
-   An orc wizard trained in an elite city academy
-will approach magic differently than a dragonborn
-wizard who taught himself using a spellbook he
-won in a rigged game.
-   Also don’t be afraid to get creative on how an
-ability score is represented for your character!
-Not every character with high Strength is built
-like a mountain and not every character with low
-Charisma is a quiet mouse.
+Now that the mechanics are worked out here comes the fun: what does your
+character look like? How do they act? What brought them to where they are? Be
+sure to take into account how their culture, background, destiny, and ability
+scores may come into play in their approaches, attitudes, and appearance.
+
+An orc wizard trained in an elite city academy will approach magic differently
+than a dragonborn wizard who taught himself using a spellbook he won in a rigged
+game.
+
+Also don’t be afraid to get creative on how an ability score is represented for
+your character! Not every character with high Strength is built like a mountain
+and not every character with low Charisma is a quiet mouse.
 
 <aside>
 
 <header>BUILDING VARIA</header>
 
+Varia is an elf with light brown skin, bright green eyes like emeralds, and
+medium length black hair slowly being overtaken by streaks of gray. While most
+people believe all elves are svelte and lithe, Varia’s muscular 6 foot frame
+smashes that misconception. Her body is covered in black and red orcish tattoos
+of her war clan, the group of warhordlings that she worked the most closely with
+during the war.
 
-Varia is an elf with light brown skin, bright green eyes
-  like emeralds, and medium length black hair slowly being
-  overtaken by streaks of gray. While most people believe
-  all elves are svelte and lithe, Varia’s muscular 6 foot frame
-  smashes that misconception. Her body is covered in black
-  and red orcish tattoos of her war clan, the group of warhord-
-  lings that she worked the most closely with during the war.
-
-She has a tendency to default to Orcish when speaking to
-  people instead of using the common tongue. Due to language
-  changes, she sometimes has to stop and process responses
-  in order to grasp their meaning. She’s also taken an avid
-  interest in maps since starting her adventuring career,
-  enjoying the hobby of comparing what are now “antiques”
-  to the more recent one to spot changes and learn not just
-  the what, but the how.
+She has a tendency to default to Orcish when speaking to people instead of using
+the common tongue. Due to language changes, she sometimes has to stop and
+process responses in order to grasp their meaning. She’s also taken an avid
+interest in maps since starting her adventuring career, enjoying the hobby of
+comparing what are now “antiques” to the more recent one to spot changes and
+learn not just the what, but the how.
 
 </aside>
 
 ### Why Fight Alone?
 
-The world is full of dangers and perils mundane and
-mystic. Most characters don’t try to brave it alone,
-especially adventurers heading directly towards those
-types of situations. Instead most of them form a
-party, a group of people working towards a shared
-goal. When starting a game be sure to work with
-other players and the Narrator to figure out not just
-how everyone came to know each other, but also how
-your similarities and differences work together so that
-the group can achieve the impossible and improbable.
+The world is full of dangers and perils mundane and mystic. Most characters
+don’t try to brave it alone, especially adventurers heading directly towards
+those types of situations. Instead most of them form a party, a group of people
+working towards a shared goal. When starting a game be sure to work with other
+players and the Narrator to figure out not just how everyone came to know each
+other, but also how your similarities and differences work together so that the
+group can achieve the impossible and improbable.
 
 </section>
 
@@ -1845,68 +1642,57 @@ the group can achieve the impossible and improbable.
 
 ### Beyond the First Steps
 
-From fighting on the frontlines to raiding royal
-repositories, the activities of your character and their
-party members gains them experience points. As these
-accumulate a character will eventually gain a level
-when they’ve acquired a certain number of experience
-points as seen on Table: Character Advancement.
-  At tier 0 (levels 1st–2nd) your characters are
-novices. They are taking their very first steps towards
-destiny, perhaps traveling further from their homes
-than ever before. The obstacles and foes they face are
-only slightly more perilous than what commoners
+From fighting on the frontlines to raiding royal repositories, the activities of
+your character and their party members gains them experience points. As these
+accumulate a character will eventually gain a level when they’ve acquired a
+certain number of experience points as seen on Table: Character Advancement.
 
-contend with, albeit more frequent.
-  When your character gains a level their class offers
-additional features, and at certain levels their profi-
+At tier 0 (levels 1st–2nd) your characters are novices. They are taking their
+very first steps towards destiny, perhaps traveling further from their homes
+than ever before. The obstacles and foes they face are only slightly more
+perilous than what commoners contend with, albeit more frequent.
 
-ciency bonus increases. Leveling up will eventually
-provide the opportunity to increase your ability
-scores; however no ability score can surpass 20.
-  As part of the process, each level provides your
-character with an additional Hit Die. You may either
-roll this die or take the average result of the die
-(rounded up), add your Constitution modifier, and
-increase your hit point maximum by that amount.
+When your character gains a level their class offers additional features, and at
+certain levels their proficiency bonus increases. Leveling up will eventually
+provide the opportunity to increase your ability scores; however no ability
+score can surpass 20.
+
+As part of the process, each level provides your character with an additional
+
+**Hit Die**. You may either roll this die or take the average result of the die
+(rounded up), add your Constitution modifier, and increase your hit point
+maximum by that amount.
 
 ### The World and You
 
-The challenges your characters face and the adven-
-tures they take can be classified into five main tiers
-of play. Tiers of play help give you an idea of what
-to expect involving the scale of the challenges you
-face and how the world generally reacts to you.
+The challenges your characters face and the adventures they take can be
+classified into five main tiers of play. Tiers of play help give you an idea of
+what to expect involving the scale of the challenges you face and how the world
+generally reacts to you.
 
-At tier 0 (levels 1st–2nd) your characters are
-entirely new to adventuring, just beginning to learn
-how dangerous the world around them can really be.
+At tier 0 (levels 1st–2nd) your characters are entirely new to adventuring, just
+beginning to learn how dangerous the world around them can really be.
 
-At tier 1 (levels 3rd–4th) your characters are
-local heroes. They are coming into their own as
-adventurers and learning the basic elements of their
-classes. Threats are small in scale and scope.
+At tier 1 (levels 3rd–4th) your characters are local heroes. They are coming
+into their own as adventurers and learning the basic elements of their classes.
+Threats are small in scale and scope.
 
-At tier 2 (levels 5th–10th) your characters are
-regional heroes. They are accessing new levels of
-martial or magical power and can use skills, features,
+At tier 2 (levels 5th–10th) your characters are regional heroes. They are
+accessing new levels of martial or magical power and can use skills, features,
 and magic that attract attention and acclaim.
 
-At tier 3 (levels 11th–16th) your characters are
-masters of their craft, well beyond the abilities of
-other people and even other adventurers. Spells can
-bend the definition of what’s possible while martial
-characters taking to the battlefield can and have
-turned the tides of massive battles.
+At tier 3 (levels 11th–16th) your characters are masters of their craft, well
+beyond the abilities of other people and even other adventurers. Spells can bend
+the definition of what’s possible while martial characters taking to the
+battlefield can and have turned the tides of massive battles.
 
-At tier 4 (levels 17th–20th) your characters have
-reached a point where the challenges they face are
-of world-changing size and proportion. At this tier,
-your character’s actions have the potential to funda-
-mentally alter the lives and wellbeing of those that
-rely on (or fear) them.
+At tier 4 (levels 17th–20th) your characters have reached a point where the
+challenges they face are of world-changing size and proportion. At this tier,
+your character’s actions have the potential to fundamentally alter the lives and
+wellbeing of those that rely on (or fear) them.
 
 TABLE: CHARACTER ADVANCEMENT
+
 | EXPERIENCE  |    LEVEL   | PROFICIENCY BONUS
 |-------------|:----------:|:-----------------:
 | 0           |     1st    |          +2
@@ -1936,149 +1722,214 @@ TABLE: CHARACTER ADVANCEMENT
 
 ## CHAPTER 2: Origins
 
-What makes your character who they are?
-What have they experienced? When building       Building Your Origin Story
-                                                The prevalence of each heritage and culture can vary
-your character, their upbringing — and by
-                                                between various settings and different campaigns.
-extension the culture they were raised in —
-                                                Only you know what story you are trying to tell with
-can have as much of an impact as their
-                                                your character, and only you know the best way to
-heritage. By splitting your adventurer’s        build that character’s origin. Anything is possible in
-origin into four parts — Heritage, Culture,     a magical world and all of the heritages, cultures, and
-Background, and Destiny — there is ample        backgrounds presented in this chapter — as well as
-opportunity to create wildly diverse            those you might build yourself — are viable options
-characters with skill sets that reflect their   for an adventurer of any class. However, to ensure
-lives in the most accurate way possible.        your character fits your specific game and setting,
-                                                you should always have a discussion with your
-                                                Narrator about the character options available to
-                                                you prior to character creation.
-                                                  Your heritage solely influences your character’s
-                                                physical appearance and traits, while your culture
-                                                influences those traits that would be learned or
-                                                developed over time. Your background reflects the
+What makes your character who they are? What have they experienced? When
+building your character, their upbringing — and by extension the culture they
+were raised in — can have as much of an impact as their heritage. By splitting
+your adventurer’s origin into four parts — Heritage, Culture, Background, and
+Destiny — there is ample opportunity to create wildly diverse characters with
+skill sets that reflect their lives in the most accurate way possible.
+
+### Building Your Origin Story
+
+The prevalence of each heritage and culture can vary between various settings
+and different campaigns. Only you know what story you are trying to tell with
+your character, and only you know the best way to build that character’s origin.
+Anything is possible in a magical world and all of the heritages, cultures, and
+backgrounds presented in this chapter — as well as those you might build
+yourself — are viable options for an adventurer of any class. However, to ensure
+your character fits your specific game and setting, you should always have a
+discussion with your Narrator about the character options available to you prior
+to character creation.
 
 </section>
 
 <section class="multi-col" id="pg_23">
 
-path you have chosen to take, or a path you have
-been pulled into, independent of your heritage or
-                                                                Age
-                                                                This section details the average age at which a
-culture. This grants you things like proficiencies
-                                                                character of this heritage is considered to have
-with skills, languages, and tools, and bonuses to
-                                                                reached adulthood, as well as their typical life span.
-certain ability scores to represent the areas of
-                                                                Your character can be of any age, which could also
-your life that have seen intentional improvement.
-                                                                be an opportunity to explain away significantly
-Finally, your destiny describes your character’s
-                                                                low or high ability scores.
-goals and motivations. The following sections are
-designed to walk you through the four-part origin
-story, and to help you build your ideal adventurer.             Size
-                                                                All creatures are assigned a size, ranging from Tiny
-                                                                to Gargantuan. Medium and Small are the most
-Heritage                                                        common sizes for adventurers.
-The first step in the origin creation process is
-deciding on a heritage such as a dwarf, elf, or
-                                                                Speed
-halfling. Each of the eight heritages listed in this
-                                                                While other factors may influence how fast you are,
-chapter include unique, biologically inherited traits
-                                                                each heritage has a base Speed. This determines how
-as well as details about their physical appearances.
-                                                                far you can move on your turn during combat and
-While this may seem like the most important step,
-                                                                while traveling.
-keep in mind that nurture plays as much of a role in
-development as nature; while you may be used to
-seeing fantasy media portraying pastoral, friendly              Heritage Gift
-halflings, the culture and background you choose                In addition to the traits granted to all characters
-can provide the stepping stones needed to create a              of the same heritage, some include multiple gifts
-competitive and secretive halfling wizard. While                for you to choose from to further diversify your
-it may affect how the world perceives them, an                  character. When multiple options are presented,
-adventurer should never be limited by their heritage.           you may choose only one heritage gift.
-   When building your character’s origin, you can
-choose only one heritage to gain traits from. The               Paragon Gift
-Mixed Heritages sidebar should be consulted for                 Later in their adventuring career, each heritage grants
-characters with multiple heritages.                             a paragon feature. This could be a completely new
-   The following sections appear in the descriptions            feature, or something that improves or offers a new
-for most heritages.                                             way to use a trait already granted by the heritage.
+Your heritage solely influences your character’s physical appearance and traits,
+while your culture influences those traits that would be learned or developed
+over time. Your background reflects the path you have chosen to take, or a path
+you have been pulled into, independent of your heritage or culture. This grants
+you things like proficiencies with skills, languages, and tools, and bonuses to
+certain ability scores to represent the areas of your life that have seen
+intentional improvement. Finally, your destiny describes your character’s goals
+and motivations. The following sections are designed to walk you through the
+four-part origin story, and to help you build your ideal adventurer.
 
-                  Any Culture                                                         Mixed Heritage
-You can choose any culture for your character, even if it is           With your Narrator’s approval, you can choose a heritage
-not listed alongside your character’s heritage. A dwarf can            gift from a heritage other than the one you originally chose;
-grow up in a wood elf culture, and a tiefling can hail from a          this allows for the easy creation of adventurers with parents
-cosmopolitan city.                                                     of two different heritages, or use of bases other than human
-  In addition to the cultures generally associated with                for heritages such as tieflings. For more flavor, you and your
-each heritage, there are also several general cultures you             Narrator may even decide that this affects things such as
-can choose from.                                                       physical appearance, life span, or size in a way that is unique
-                                                                       to your character.
+### Heritage
+
+The first step in the origin creation process is deciding on a heritage such as
+a dwarf, elf, or halfling. Each of the eight heritages listed in this chapter
+include unique, biologically inherited traits as well as details about their
+physical appearances.
+
+While this may seem like the most important step, keep in mind that nurture
+plays as much of a role in development as nature; while you may be used to
+seeing fantasy media portraying pastoral, friendly halflings, the culture and
+background you choose can provide the stepping stones needed to create a
+competitive and secretive halfling wizard. While it may affect how the world
+perceives them, an adventurer should never be limited by their heritage.
+
+When building your character’s origin, you can choose only one heritage to gain
+traits from. The Mixed Heritages sidebar should be consulted for characters with
+multiple heritages.
+
+The following sections appear in the descriptions for most heritages.
+
+Any Culture
+
+You can choose any culture for your character, even if it is
+not listed alongside your character’s heritage. A dwarf can
+grow up in a wood elf culture, and a tiefling can hail from a
+cosmopolitan city.
+
+In addition to the cultures generally associated with
+each heritage, there are also several general cultures you
+can choose from.
+
+Age
+
+This section details the average age at which a
+character of this heritage is considered to have
+reached adulthood, as well as their typical life span.
+Your character can be of any age, which could also
+be an opportunity to explain away significantly
+low or high ability scores.
+
+Size
+
+All creatures are assigned a size, ranging from Tiny
+to Gargantuan. Medium and Small are the most
+common sizes for adventurers.
+
+Speed
+
+While other factors may influence how fast you are,
+each heritage has a base Speed. This determines how
+far you can move on your turn during combat and
+while traveling.
+
+Heritage Gift
+
+In addition to the traits granted to all characters
+of the same heritage, some include multiple gifts
+for you to choose from to further diversify your
+character. When multiple options are presented,
+you may choose only one heritage gift.
+
+Paragon Gift
+
+Later in their adventuring career, each heritage grants
+a paragon feature. This could be a completely new
+feature, or something that improves or offers a new
+way to use a trait already granted by the heritage.
+
+<aside>
+
+<header>Mixed Heritage</header>
+
+With your Narrator’s approval, you can choose a heritage
+gift from a heritage other than the one you originally chose;
+this allows for the easy creation of adventurers with parents
+of two different heritages, or use of bases other than human
+for heritages such as tieflings. For more flavor, you and your
+Narrator may even decide that this affects things such as
+physical appearance, life span, or size in a way that is unique
+to your character.
+
+</aside>
 
 </section>
 
 <section class="multi-col" id="pg_24">
 
-       Culture                                                    choosing one from the Languages sidebar that further
-                                                                  brings your character to life—this decision could
-       The second step in the origin creation process is          be impacted by their family, previous occupations,
-       choosing your character’s culture. This is the culture     or even a special interest.
-       they were raised in, or that of their parents, and does       Signing. You must have at least one hand free
-       not need to be related to their heritage; a character’s    to communicate by sign, and the creature you are
-       culture can be used to represent their past as a           communicating with must be able to see you. When
-       refugee, adoption into a new family, or being raised       attempting to make subtle signs, to remain unno-
-       outside of their heritage for any other reason. The        ticed you must succeed on a Sleight of Hand check
-       culture you choose provides your character with a          against the passive Perception scores of observers.
+Culture
+
+The second step in the origin creation process is
+       choosing your character’s culture. This is the culture
+       they were raised in, or that of their parents, and does
+       not need to be related to their heritage; a character’s
+       culture can be used to represent their past as a
+       refugee, adoption into a new family, or being raised
+       outside of their heritage for any other reason. The
+       culture you choose provides your character with a
        number of proficiencies and traits that they would
        have learned through living amongst that culture, or
        that members of that culture are often trained in.
-                                                                  Background
-         For each heritage option presented, there are a          The next step in creating your character’s origin
-       handful of suggested cultural options. When building       story is choosing their background. A character’s
-       your character’s origin, you can choose only one           background tells a story about the life they have
-       culture to gain traits from. Each culture listed in this   chosen to lead, separate from the culture they were
-       chapter includes a description of what sort of life a      raised in. This step can be used to tell nearly any
-       character from that culture would experience — this        story; how your character became an adventurer,
-       description can range from the morals and traditions       why they claim a culture other than the one asso-
-       instilled in them to how they found themself a part of     ciated with their heritage, or how they began their
-       that culture to begin with. The following sections         journey towards finding their place in the world.
-       appear in the description for most cultures.                  While picking a background does not have to
-                                                                  complete your character’s story, it provides a sturdy
-                                                                  base for developing that story. A character’s back-
-       Cultural Traits                                            ground typically reflects the individual training
-       Each culture contains a range of traits. You gain all
-                                                                  they have sought out or been given, rather than the
+
+For each heritage option presented, there are a
+       handful of suggested cultural options. When building
+       your character’s origin, you can choose only one
+       culture to gain traits from. Each culture listed in this
+       chapter includes a description of what sort of life a
+       character from that culture would experience — this
+       description can range from the morals and traditions
+       instilled in them to how they found themself a part of
+       that culture to begin with. The following sections
+       appear in the description for most cultures.
+
+Cultural Traits
+
+Each culture contains a range of traits. You gain all
        of the traits associated with your chosen culture,
-                                                                  common heritage and culture which they shared with
        unless the text says otherwise.
-                                                                  their first community. One of the most important
-                                                                  questions you can ask when choosing your back-
-       Languages                                                  ground is how does this relate to your character’s
-       This section details the languages that a character        current adventuring status? Did they leave a job
-       can read, speak, write, and sign, provided there is        they loved to adventure out of a sense of duty, or
-       no disability or condition that prevents them from         were they forced out of their home? Did they spend
-       doing so. When given a choice of language, consider        their inheritance on adventuring gear in search of
-                                                                  excitement, or did they save their meager wages
-                                                                  until they could embark on a journey bigger than
-                                                                  any they’ve taken yet? After being dealt their cards
-                   Languages                                      in life, how did they make the most of it — or did
-                                                                  they set off in search of a new hand?
+
+Languages
+
+This section details the languages that a character
+       can read, speak, write, and sign, provided there is
+       no disability or condition that prevents them from
+       doing so. When given a choice of language, consider
+choosing one from the Languages sidebar that further
+brings your character to life—this decision could
+be impacted by their family, previous occupations,
+or even a special interest.
+
+**Signing**. You must have at least one hand free
+to communicate by sign, and the creature you are
+communicating with must be able to see you. When
+attempting to make subtle signs, to remain unnoticed you must succeed on a Sleight of Hand check
+against the passive Perception scores of observers.
+
+                   Languages
+
 The narrator may include additional languages based on
-                                                                     The backgrounds in this chapter provide mechan-
 the game’s setting, but the following languages are a default
-                                                                  ical benefits, such as ability score increases and profi-
 part of Level Up: Abyssal, Aquan, Auran, Celestial, Common,
-                                                                  ciencies, as well as more roleplay-oriented benefits.
 Deep Speech, Draconic, Dwarvish, Elvish, Giant, Gnoll,
-                                                                  As with the other origin sections, you gain the bene-
 Gnomish, Goblin, Halfling, Ignan, Infernal, Orc, Primordial,
-                                                                  fits of only one background. The following sections
 Sylvan, Terran, Undercommon.
-                                                                  appear in the descriptions for most backgrounds.
+
+Background
+
+The next step in creating your character’s origin
+story is choosing their background. A character’s
+background tells a story about the life they have
+chosen to lead, separate from the culture they were
+raised in. This step can be used to tell nearly any
+story; how your character became an adventurer,
+why they claim a culture other than the one associated with their heritage, or how they began their
+journey towards finding their place in the world.
+
+While picking a background does not have to
+complete your character’s story, it provides a sturdy
+base for developing that story. A character’s background typically reflects the individual training
+they have sought out or been given, rather than the
+common heritage and culture which they shared with
+their first community. One of the most important
+questions you can ask when choosing your background is how does this relate to your character’s
+current adventuring status? Did they leave a job
+they loved to adventure out of a sense of duty, or
+were they forced out of their home? Did they spend
+their inheritance on adventuring gear in search of
+excitement, or did they save their meager wages
+until they could embark on a journey bigger than
+any they’ve taken yet? After being dealt their cards
+in life, how did they make the most of it — or did
+they set off in search of a new hand?
+
+The backgrounds in this chapter provide mechanical benefits, such as ability score increases and proficiencies, as well as more roleplay-oriented benefits.
+As with the other origin sections, you gain the benefits of only one background. The following sections
+appear in the descriptions for most backgrounds.
 
 </section>
 
@@ -2087,33 +1938,100 @@ Sylvan, Terran, Undercommon.
 Chart: Character Origins
 TABLE: ORIGINS
 
-  HERITAGES           CULTURES                                       BACKGROUNDS           DESTINIES
+  HERITAGES
 
-  Who were                                                           What was your         What is your
-                      Where did you grow up?
-  your parents?                                                      occupation?           personal story?
+  Who were
 
-  Dragonborn          Caravanner             Deep Dwarf              Acolyte               Chaos
-  Dwarf               Circusfolk             Deep Gnome              Artisan               Coming of Age
-  Elf                 Collegiate             Eladrin                 Charlatan             Devotion
-  Gnome               Cosmopolitan           Forest Gnome            Criminal              Dominion
-  Halfling            Dragonbound            Forgotten Folx          Cultist               Excellence
-  Human               Dragoncult             High Elf                Entertainer           Knowledge
-  Orc                 Forsaken               Hill Dwarf              Exile                 Metamorphosis
-  Planetouched        Godbound               Kithbáin Halfling       Farmer                Revenge
-  Mixed Heritage      Imperial               Mountain Dwarf          Folk Hero             Underdog
-                      Itinerant              Mustbairn Halfling      Gambler               Wealth
-                      Lone Wanderer          Shadow Elf              Guard
-                      Nomad                  Stoic Orc               Guildmember
-                      Settler                Stout Halfling          Hermit
-                      Steamforged            Tinker Gnome            Marauder
-                      Stoneworthy            Tunnel Halfling         Noble
-                      Tyrannized             Wood Elf                Outlander
-                      Villager                                       Sage
-                      Warhordling                                    Sailor
-                      Wildling                                       Soldier
-                                                                     Trader
-                                                                     Urchin
+  your parents?
+
+  Dragonborn
+  Dwarf
+  Elf
+  Gnome
+  Halfling
+  Human
+  Orc
+  Planetouched
+  Mixed Heritage
+
+CULTURES
+
+Where did you grow up?
+
+Caravanner
+Circusfolk
+Collegiate
+Cosmopolitan
+Dragonbound
+Dragoncult
+Forsaken
+Godbound
+Imperial
+Itinerant
+Lone Wanderer
+Nomad
+Settler
+Steamforged
+Stoneworthy
+Tyrannized
+Villager
+Warhordling
+Wildling
+Deep Dwarf
+Deep Gnome
+Eladrin
+Forest Gnome
+Forgotten Folx
+High Elf
+Hill Dwarf
+Kithbáin Halfling
+Mountain Dwarf
+Mustbairn Halfling
+Shadow Elf
+Stoic Orc
+Stout Halfling
+Tinker Gnome
+Tunnel Halfling
+Wood Elf
+
+BACKGROUNDS
+What was your
+occupation?
+Acolyte
+Artisan
+Charlatan
+Criminal
+Cultist
+Entertainer
+Exile
+Farmer
+Folk Hero
+Gambler
+Guard
+Guildmember
+Hermit
+Marauder
+Noble
+Outlander
+Sage
+Sailor
+Soldier
+Trader
+Urchin
+
+DESTINIES
+What is your
+personal story?
+Chaos
+Coming of Age
+Devotion
+Dominion
+Excellence
+Knowledge
+Metamorphosis
+Revenge
+Underdog
+Wealth
 
 Ability Score Increase
 Each background increases one of a character’s              If your character would gain the same proficiency
@@ -2125,7 +2043,8 @@ background.
 Proficiencies                                             Like cultures, your background can also allow you
 Most backgrounds grant proficiency with two               to learn additional languages. Provided there is
 skills, which are explained more in Chapter 6:            no disability or condition that prevents them from
-Ability Scores.                                           doing so, characters are considered to be able to
+
+**Ability Scores**.                                           doing so, characters are considered to be able to
   Additionally, many backgrounds grant proficiency        speak, read, write, and sign the languages granted
 with an appropriate tool set (or multiple sets). These    by their background.
 tools and proficiencies are explained more in
@@ -2135,344 +2054,489 @@ Chapter 4: Equipment.
 
 <section class="multi-col" id="pg_26">
 
-Connections                                             Destiny
-Each background provides examples of one acquain-
-                                                        The final part of your character’s origin is their
-tance, ally, or enemy that has had an effect on your
-                                                        destiny. Your destiny represents your character’s
+Connections
+Each background provides examples of one acquaintance, ally, or enemy that has had an effect on your
+
 character’s life. This could be a childhood friend,
-                                                        overall personal story arc. It provides your char-
+
 a sparring partner, or even a business competitor.
-                                                        acter with motivation, roleplaying hooks, and
+
 Make sure to include your Narrator when choosing
-                                                        special features, including a bonus feature when
+
 your connection; you never know when they’ll show
-                                                        your character eventually fulfills their destiny.
+
 back up.
 
-Equipment                                               Source of Inspiration
-                                                        Your source of inspiration describes certain acts
+Equipment
+
 Suggested equipment sets are included with each
-                                                        which grant you bonuses in play.
+
 background, along with an associated gold cost.
 
-Memento                                                 Inspiration Feature
-                                                        When you gain a bonus from your source of inspi-
+Memento
+
 Each background includes options for a memento.
-                                                        ration, you can use it to fuel a special feature.
-This is a sentimental item reflective of your back-
-ground and the occurrences that have built you into
-who you are, typically worth less than 30 gold.         Fulfillment
-                                                        Each destiny tells you what you must do to fulfill
-                                                        that destiny, and what special feature you gain as
-Background Feature                                      a consequence of doing so.
+
+This is a sentimental item reflective of your background and the occurrences that have built you into
+who you are, typically worth less than 30 gold.
+
+Background Feature
 Every background comes with a feature that helps
 determine how your character interacts with the
 world and people around them. While they rarely
 provide a set mechanical benefit, they can provide
-                                                                      Step 1: Heritage
+
 you with a reliable way to find information, shelter,
-                                                        Presented in this section are eight heritages from
+
 or even financial support.
-                                                        which to choose when building your character.
-                                                        Your character’s physical appearance is determined
-                                                        by their heritage, as well as physical aspects like size
-                                                        and Speed. All traits gained from your heritage are
-                                                        considered to be biological in nature.
-                                                          While these traits are primarily mechanical, your
-                                                        heritage can still play a large part in shaping your
-                                                        adventurer’s story. When choosing your heritage,
-                                                        ask first who your character’s parents are. Do they
-                                                        still have a relationship with them, or did some-
-                                                        thing happen? If so, what? If your character was
-                                                        adopted and raised in a culture other than their
-                                                        parents’, you can think about how that has affected
-                                                        them. If your character still has a relationship with
-                                                        their family, think about how that has affected
-                                                        their decision to adventure. Are they doing it out
-                                                        of necessity, to help support their family? Are they
-                                                        adventuring to escape overbearing parents?
+
+Destiny
+The final part of your character’s origin is their
+destiny. Your destiny represents your character’s
+overall personal story arc. It provides your character with motivation, roleplaying hooks, and
+special features, including a bonus feature when
+your character eventually fulfills their destiny.
+Source of Inspiration
+Your source of inspiration describes certain acts
+which grant you bonuses in play.
+Inspiration Feature
+When you gain a bonus from your source of inspiration, you can use it to fuel a special feature.
+Fulfillment
+Each destiny tells you what you must do to fulfill
+that destiny, and what special feature you gain as
+a consequence of doing so.
+
+### Step 1: Heritage
+
+Presented in this section are eight heritages from
+which to choose when building your character.
+Your character’s physical appearance is determined
+by their heritage, as well as physical aspects like size
+and Speed. All traits gained from your heritage are
+considered to be biological in nature.
+  While these traits are primarily mechanical, your
+heritage can still play a large part in shaping your
+adventurer’s story. When choosing your heritage,
+ask first who your character’s parents are. Do they
+still have a relationship with them, or did something happen? If so, what? If your character was
+adopted and raised in a culture other than their
+parents’, you can think about how that has affected
+them. If your character still has a relationship with
+their family, think about how that has affected
+their decision to adventure. Are they doing it out
+of necessity, to help support their family? Are they
+adventuring to escape overbearing parents?
 
 </section>
 
 <section class="multi-col" id="pg_27">
 
-Dragonborn
-The dragonborn were created by ancient dragons
-as servants, soldiers, and perhaps even as cherished
-children. Dragonborn are humanoid creatures instilled
-with the power and adorned with the scales of their
-draconic progenitors. Countless ancient wyrms
-have sired dragonborn clans, and no two are alike.
-The dragonborn banner flies over the ferocity of
-the chromatic dragonborn, the noble cunning of
-the metallic dragonborn, the mystery of the gem
-dragonborn, and even the ancient wisdom of the
-essence dragonborn.
-  Scales, tails, horns, fangs, claws, wings, and
-any feature found within dragonkind may emerge
-randomly for a generation, only to fall back into
-remission for the next. Despite this, some draconic
-features remain constant. Whether it be the color
-of the scales or the shape of the horns, some trace
-of a dragonborn’s original draconic ancestry always
-shows through.
+#### Dragonborn
 
-Dragonborn Traits
-Characters with the dragonborn heritage share
-a variety of traits in common with one another.
-     Age. Young dragonborn are largely indepen-
-   dent within hours of hatching. They develop
-   quickly, reaching the equivalent development of
-   an adolescent human by the age of 3, and then
-   fully maturing into adults by the age of 15. Their
-   maximum life span is about 80 years.                               Draconic Ancestry
-     Size. Dragonborn have imposing statures.
-                                                           There are many types of dragon in the multiverse.
-   Most stand well over 6 feet tall and weigh
-                                                             Chromatic dragons include red, green, blue, white, and
-   between 250 and 300 pounds. Your size is
-                                                           black wyrms. These dragons are typically evil in nature.
-   Medium.
-                                                             Metallic dragons include brass, bronze, copper, gold,
-     Speed. Your base walking speed is 30 feet.
-                                                           and silver. Metallic dragons are generally known for
-     Dragon Breath. Drawing upon great reservoirs
-                                                           their goodness.
-   of draconic power, you can unleash magical
-                                                             Less common are essence dragons, such as the celestial,
-   destruction upon your foes. You can use your
-                                                           chaos, earth, river, sea, shadow, spirit, and underworld
-   dragon breath as an action.
-                                                           dragons (and the dragon turtle).
-     Choose the type of damage dealt by your breath
-                                                             The gem dragons shimmer with amethyst, crystal, emerald,
-   weapon from the following list: acid, cold, fire,
-                                                           or sapphire.
-   force, lightning, necrotic, poison, psychic, radiant,
-                                                             You should decide on your draconic ancestry, whether it
-   or thunder.
-                                                           be one of these options or a combination.
-     Additionally, choose between a 30-foot line
-   that is 5 feet wide or a 15-foot cone for the area
-   that your breath weapon affects. Each creature
+The dragonborn were created by ancient dragons as servants, soldiers, and
+perhaps even as cherished children. Dragonborn are humanoid creatures instilled
+with the power and adorned with the scales of their draconic progenitors.
+Countless ancient wyrms have sired dragonborn clans, and no two are alike. The
+dragonborn banner flies over the ferocity of the chromatic dragonborn, the noble
+cunning of the metallic dragonborn, the mystery of the gem dragonborn, and even
+the ancient wisdom of the essence dragonborn.
+
+Scales, tails, horns, fangs, claws, wings, and any feature found within
+dragonkind may emerge randomly for a generation, only to fall back into
+remission for the next. Despite this, some draconic features remain constant.
+Whether it be the color of the scales or the shape of the horns, some trace of a
+dragonborn’s original draconic ancestry always shows through.
+
+##### Dragonborn Traits
+
+Characters with the dragonborn heritage share a variety of traits in common with
+one another.
+
+**Age**. Young dragonborn are largely independent within hours of hatching. They
+develop quickly, reaching the equivalent development of an adolescent human by
+the age of 3, and then fully maturing into adults by the age of 15. Their
+maximum life span is about 80 years.
+
+**Size**. Dragonborn have imposing statures. Most stand well over 6 feet tall
+and weigh between 250 and 300 pounds. Your size is Medium.
+
+**Speed**. Your base walking speed is 30 feet.
+
+**Dragon Breath**. Drawing upon great reservoirs of draconic power, you can
+unleash magical destruction upon your foes. You can use your dragon breath as an
+action.
+
+Choose the type of damage dealt by your breath weapon from the following list:
+acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, or
+thunder.
+
+Additionally, choose between a 30-foot line that is 5 feet wide or a 15-foot
+cone for the area that your breath weapon affects. Each creature in the breath’s
+area makes a Dexterity saving throw. If your breath weapon deals psychic damage,
+a Wisdom saving throw is made instead of Dexterity; if cold, necrotic, poison,
+radiant, or thunder, a Constitution saving throw. The DC for this saving throw
+equals 8 + your Constitution modifier + your proficiency bonus.
+
+A creature takes 2d6 damage on a failed saving throw, or half damage on a
+success. The damage increases to 3d6 at 4th level, 4d6 at 9th level, 5d6 at 14th
+level, and 6d6 at 19th level.
+
+After you use your dragon breath, you can’t use it again until you finish a
+short or long rest.
+
+<aside>
+
+<header>Draconic Ancestry</header>
+
+There are many types of dragon in the multiverse.
+
+Chromatic dragons include red, green, blue, white, and black wyrms. These
+dragons are typically evil in nature.
+
+Metallic dragons include brass, bronze, copper, gold, and silver. Metallic
+dragons are generally known for their goodness.
+
+Less common are essence dragons, such as the celestial, chaos, earth, river,
+sea, shadow, spirit, and underworld dragons (and the dragon turtle).
+
+The gem dragons shimmer with amethyst, crystal, emerald, or sapphire.
+
+You should decide on your draconic ancestry, whether it be one of these options
+or a combination.
+
+</aside>
 
 </section>
 
 <section class="multi-col" id="pg_28">
 
-     in the breath’s area makes a Dexterity saving              Resistance. You have resistance to the damage
-     throw. If your breath weapon deals psychic               type dealt by your Dragon Breath.
-     damage, a Wisdom saving throw is made instead              Scales. You have tough interlocked draconic
-     of Dexterity; if cold, necrotic, poison, radiant,        scales. While you aren’t wearing armor, your
-     or thunder, a Constitution saving throw. The DC          AC equals 13 + your Dexterity modifier. You
-     for this saving throw equals 8 + your Constitu-          can use a shield and still gain this benefit.
-     tion modifier + your proficiency bonus.
-        A creature takes 2d6 damage on a failed saving     Draconic Fins
-     throw, or half damage on a success. The damage
-                                                           Some dragonborn seem naturally adapted to aquatic
-     increases to 3d6 at 4th level, 4d6 at 9th level,
-                                                           environments with sleek, hydrodynamic, and often
-     5d6 at 14th level, and 6d6 at 19th level.
-                                                           reflective scales. These dragonborn tend to have
-        After you use your dragon breath, you can’t
-                                                           webbed hands and feet, and long serpentine tails.
-     use it again until you finish a short or long rest.
-                                                           They also tend to grow soft fin-like scales along their
+##### Dragonborn Gifts
 
-Dragonborn Gifts                                           legs and forearms. You have the following traits:
-                                                                 Swimmer. You have a swimming speed of 30
-Dragonborn are diverse and highly varied even within           feet and you can hold your breath for up to 15
-a single draconic progenitor’s bloodline. In addition          minutes at a time.
-to the traits found in your dragonborn heritage,                 Deep Darkvision. You can see in dim light
-select one of the following dragonborn gifts.                  within 60 feet of you as if it were bright light,
-                                                               and in darkness as if it were dim light. You can’t
-Draconic Armor                                                 discern color in darkness, only shades of gray.
-Some dragonborn grow tougher scales and sharper                In addition, your eyes are perfectly adapted for
-claws. These dragonborn tend to have short tails,              spotting movement at depth, and the radius of your
-wide faces, and broad shoulders, all of which are              darkvision increases to 120 feet while underwater.
-usually ridged with hardened scales or tipped with               Hard to Hit. You either have a tough shell or
-spikes. You have the following traits:                         your quick movements and reflective scales make
-     Claws. You grow retractable claws from the                you difficult to strike. While you aren’t wearing
-   tips of your fingers. Extending or retracting the           armor, your AC equals 12 + your Dexterity
-   claws requires no action. The claws are natural             modifier. You can use a shield and still gain
-   weapons, which you can use to make unarmed                  this benefit.
-   strikes that deal slashing damage equal to 1d4 +
-   your Strength modifier.                                        Draconic Wings
-                                                                   Some dragonborn are born with draconic
-                                                                   wings. They tend to have slender frames
-                                                                    and smooth scale patterns, along with a
-                                                                     long rudder-like tail to help them fly with
-                                                                      their stocky wings. They’re far too heavy
-                                                                       and lack the strength to really soar like
-                                                                        true dragons, but their wings still allow
-                                                                          them to lift off and fly a considerable
-                                                                            distance before tiring.
+Dragonborn are diverse and highly varied even within a single draconic
+progenitor’s bloodline. In addition to the traits found in your dragonborn
+heritage, select one of the following dragonborn gifts.
+
+###### Draconic Armor
+
+Some dragonborn grow tougher scales and sharper claws. These dragonborn tend to
+have short tails, wide faces, and broad shoulders, all of which are usually
+ridged with hardened scales or tipped with spikes. You have the following
+traits:
+
+**Claws**. You grow retractable claws from the tips of your fingers. Extending
+or retracting the claws requires no action. The claws are natural weapons, which
+you can use to make unarmed strikes that deal slashing damage equal to 1d4 +
+your Strength modifier.
+
+**Resistance**. You have resistance to the damage type dealt by your Dragon
+
+**Breath**. Scales. You have tough interlocked draconic scales. While you aren’t
+wearing armor, your AC equals 13 + your Dexterity modifier. You can use a shield
+and still gain this benefit.
+
+ ###### Draconic Fins
+
+ Some dragonborn seem naturally adapted to aquatic environments with sleek,
+ hydrodynamic, and often reflective scales. These dragonborn tend to have webbed
+ hands and feet, and long serpentine tails. They also tend to grow soft fin-like
+ scales along their legs and forearms. You have the following traits:
+
+**Swimmer**. You have a swimming speed of 30 feet and you can hold your breath
+for up to 15 minutes at a time.
+
+**Deep Darkvision**. You can see in dim light within 60 feet of you as if it
+were bright light, and in darkness as if it were dim light. You can’t discern
+color in darkness, only shades of gray. In addition, your eyes are perfectly
+adapted for spotting movement at depth, and the radius of your darkvision
+increases to 120 feet while underwater.
+
+**Hard to Hit**. You either have a tough shell or your quick movements and
+reflective scales make you difficult to strike. While you aren’t wearing armor,
+your AC equals 12 + your Dexterity modifier. You can use a shield and still gain
+this benefit.
+
+###### Draconic Wings
+
+Some dragonborn are born with draconic wings. They tend to have slender frames
+and smooth scale patterns, along with a long rudder-like tail to help them fly
+with their stocky wings. They’re far too heavy and lack the strength to really
+soar like true dragons, but their wings still allow them to lift off and fly a
+considerable distance before tiring.
 
 </section>
 
 <section class="multi-col" id="pg_29">
 
-      Flight. You have a fly speed of 30 feet. To          Chromatic dragons usually see dragonborn as
-   use this speed, you can’t be wearing medium or       soldiers, cannon fodder to be created and spent for
-   heavy armor. Whenever you spend 3 full consec-       power and territory. Such militarized dragonborn
-   utive rounds airborne without landing, you gain      clans tend to see their progenitor as a mighty general
-   a level of fatigue. Any fatigue gained in this way   and inspiring leader who will guide them to glorious
-   is removed upon finishing a short or long rest.      victory, often against dragonborn created by rival
-                                                        dragons. Such dragonborn clans are usually brutal,
-Draconic Paragon                                        fearless, and blindly obedient to their progenitor.
-                                                           Essence dragons fly wingless over distant shores,
-With enough time and training any dragonborn can
-unlock their draconic potential. When you reach 10th    their serpentine pennant-like bodies snapping back
-level, your dragonborn gift dramatically improves.      and forth magically as they soar. Their spirits are
-  In addition, you gain resistance to the damage        intertwined with the magic of the land and are
-type dealt by your Dragon Breath. If you already        usually tied to a specific sea, river, or mountain, or
-have resistance to that type of damage, you gain        to a separate plane entirely. Essence dragons see their
-immunity to it instead.                                 dragonborn as trusted guardians and custodians,
-                                                        charging them with the safety and protection of
-                                                        the place from which they draw their power. Such
-Impenetrable Draconic Armor                             dragonborn clans are often highly attuned to nature,
-Your claws and scales harden to the deadly consis-      and guard their progenitor’s home at all costs.
-tency of a true dragon. Your claws deal slashing           Gem dragons are rarely seen by surface dwellers
-damage equal to 1d8 + your Strength modifier,           and the same is true about their dragonborn. These
-and your AC increases by 1.                             wyrms live deep within the earth, sometimes for
-                                                        isolation and escape but often pursuing their own
-Mighty Draconic Wings                                   esoteric games and schemes millennia in the making.
-                                                        They see their dragonborn as agents, spies, and
-Your fly speed increases to 40 feet and you can fly
-                                                        confidants. Their dragonborn are afforded an
-while wearing medium or heavy armor. When you
-                                                        unusual level of respect, as they’re often the only
-would suffer fatigue from using your fly speed, you
-                                                        creatures a gem dragon trusts enough to include
-make a Constitution saving throw (DC 10 + 1 per
-                                                        wholly into its schemes. Such dragonborn clans are
-previous save in the last minute). On a success, you
-                                                        tight-knit but widely dispersed, often spending years
-do not suffer fatigue from flying that round.
-                                                        in isolation only to reconvene when the time is right.
-                                                           Metallic dragons tend to see their dragonborn
-Sleek Draconic Fins                                     as children, regardless of their age. To the outside
-Your swim speed increases to 45 feet, you can breathe   observer, they often seem like the dragon’s servants,
-underwater, and your darkvision increases to 120 feet   and functionally they often are, but the relationship
-(or 240 feet while underwater).                         is more parental than feudal — for some, a more
-   Additionally, while underwater you gain an exper-    intolerable condition since their unquestioning service
-tise die on saving throws and weapon attack rolls.      is rewarded with condescension and infantilization.
-                                                        Despite all this, such dragonborn clans are typically
-Dragonborn Culture                                      academic, studious, and often a voice of calm and
-                                                        reason when conflicts arise.
-There are many circumstances in which a great wyrm
-might choose to sire a clutch of dragonborn, and
-the resulting dragonborn clans are as varied as their   Suggested Cultures
-progenitors. Ultimately though, the life and society    While you can choose any culture for your dragon-
-of each dragonborn clan is inexorably linked to the     born character, the dragonbound and dragoncult
-dragon that created it.                                 cultures are linked closely with this heritage.
+**Flight**. You have a fly speed of 30 feet. To use this speed, you can’t be wearing
+medium or heavy armor. Whenever you spend 3 full consecutive rounds airborne
+without landing, you gain a level of fatigue. Any fatigue gained in this way is
+removed upon finishing a short or long rest.
+
+##### Draconic Paragon
+
+With enough time and training any dragonborn can unlock their draconic
+potential. When you reach 10th level, your dragonborn gift dramatically
+improves.
+
+In addition, you gain resistance to the damage type dealt by your Dragon Breath.
+If you already have resistance to that type of damage, you gain immunity to it
+instead.
+
+###### Impenetrable Draconic Armor
+
+Your claws and scales harden to the deadly consistency of a true dragon. Your
+claws deal slashing damage equal to 1d8 + your Strength modifier, and your AC
+increases by 1.
+
+###### Mighty Draconic Wings
+
+Your fly speed increases to 40 feet and you can fly while wearing medium or
+heavy armor. When you would suffer fatigue from using your fly speed, you make a
+Constitution saving throw (DC 10 + 1 per previous save in the last minute). On a
+success, you do not suffer fatigue from flying that round.
+
+###### Sleek Draconic Fins
+
+Your swim speed increases to 45 feet, you can breathe underwater, and your
+darkvision increases to 120 feet (or 240 feet while underwater).
+
+Additionally, while underwater you gain an expertise die on saving throws and weapon attack rolls.
+
+##### Dragonborn Culture
+
+There are many circumstances in which a great wyrm might choose to sire a clutch
+of dragonborn, and the resulting dragonborn clans are as varied as their
+progenitors. Ultimately though, the life and society of each dragonborn clan is
+inexorably linked to the dragon that created it.
+
+Chromatic dragons usually see dragonborn as soldiers, cannon fodder to be
+created and spent for power and territory. Such militarized dragonborn clans
+tend to see their progenitor as a mighty general and inspiring leader who will
+guide them to glorious victory, often against dragonborn created by rival
+dragons. Such dragonborn clans are usually brutal, fearless, and blindly
+obedient to their progenitor.
+
+Essence dragons fly wingless over distant shores, their serpentine pennant-like
+bodies snapping back and forth magically as they soar. Their spirits are
+intertwined with the magic of the land and are usually tied to a specific sea,
+river, or mountain, or to a separate plane entirely. Essence dragons see their
+dragonborn as trusted guardians and custodians, charging them with the safety
+and protection of the place from which they draw their power. Such dragonborn
+clans are often highly attuned to nature, and guard their progenitor’s home at
+all costs.
+
+Gem dragons are rarely seen by surface dwellers and the same is true about their
+dragonborn. These wyrms live deep within the earth, sometimes for isolation and
+escape but often pursuing their own esoteric games and schemes millennia in the
+making. They see their dragonborn as agents, spies, and confidants. Their
+dragonborn are afforded an unusual level of respect, as they’re often the only
+creatures a gem dragon trusts enough to include wholly into its schemes. Such
+dragonborn clans are tight-knit but widely dispersed, often spending years in
+isolation only to reconvene when the time is right.
+
+Metallic dragons tend to see their dragonborn as children, regardless of their
+age. To the outside observer, they often seem like the dragon’s servants, and
+functionally they often are, but the relationship is more parental than feudal —
+for some, a more intolerable condition since their unquestioning service is
+rewarded with condescension and infantilization. Despite all this, such
+dragonborn clans are typically academic, studious, and often a voice of calm and
+reason when conflicts arise.
+
+###### Suggested Cultures
+
+While you can choose any culture for your dragonborn character, the dragonbound
+and dragoncult cultures are linked closely with this heritage.
 
 </section>
 
 <section class="multi-col" id="pg_30">
 
-Dwarf                                                    Dwarf Traits
-                                                         Characters with the dwarf heritage share a variety
+#### Dwarf
+
 Many dwarf legends say that dwarves were not born,
-they were forged: the Forge God created them from        of traits.
-earth and iron, hammering their spirit into mortal              Age. Dwarves age as fast as humans, but most
-flesh and setting them forth onto the world. Unto            cultures only consider them adults at 50. They
-each of his creations he set a mark, a divine gift,          have extremely long lives; some dwarves live to
-making them creators in turn. Whether or not that            be over 400 years old and their average life span
-is true, it is certainly true that dwarves possess an        is 350 years.
-innate ability to build and create which reaches                Size. Dwarves are short and stout. They stand
-beyond their cultural upbringing.                            around 4 or 5 feet tall and average 150 pounds
-   Dwarves can carve themselves a niche almost               of weight. Your size is Medium.
-anywhere — their keen sight and their endurance                 Speed. Your base walking speed is 25 feet. Your
-allow them to create and thrive where others dare            Speed is not reduced by wearing heavy armor or
-not tread. Caves become halls, mountains become              wielding tower shields.
-castles. As their hammers fall, as their kettles boil,          Darkvision. You have superior vision in dark
-unspeakable beauties are unleashed upon their world.         and dim conditions. You can see in dim light
-   Although they are often strong and muscular,              within 60 feet of you as if it were bright light,
-dwarves are not tall. Their broad, compact frames            and in darkness as if it were dim light. You can’t
-make them hardy and stout. They can be twice as              discern color in darkness, only shades of gray.
-heavy as a human a few feet taller. Their skin ranges           Creator’s Blessing. You were born with the
-from fair and pale to dark and brown, even gray,             gift of creation. You gain proficiency with one
-with a healthy bronze color being especially common.         set of artisan’s tools (either brewer’s supplies or
-Under the correct light, dwarven eyes seem like              mason’s tools) or smith’s tools. During a long
-polished black, brown, blue, or green gemstones.             rest, you can use these tools for crafting instead
-Dwarven hair is most often black, but red, brown,            of sleeping and still receive the full benefits of
-and blonde are not uncommon colors. Their beards             the long rest.
-grow full and long—sometimes it’s hard to say                   Tough. Your hit point maximum increases by 1,
-where a dwarf’s hair ends and beard begins.                  and it increases by 1 every time you gain a level.
+they were forged: the Forge God created them from
+earth and iron, hammering their spirit into mortal
+flesh and setting them forth onto the world. Unto
+each of his creations he set a mark, a divine gift,
+making them creators in turn. Whether or not that
+is true, it is certainly true that dwarves possess an
+innate ability to build and create which reaches
+beyond their cultural upbringing.
 
-                                                         Dwarf Gifts
-                                                         The Forge God bestows all kinds of divine gifts upon
-                                                         his children. In addition to the traits found in your
-                                                         dwarven heritage, select one of the following
-                                                         dwarven gifts.
+Dwarves can carve themselves a niche almost
+anywhere — their keen sight and their endurance
+allow them to create and thrive where others dare
+not tread. Caves become halls, mountains become
+castles. As their hammers fall, as their kettles boil,
+unspeakable beauties are unleashed upon their world.
 
-                                                         Dwarven Stability
-                                                         You gain an expertise die on saving throws
-                                                         against effects that would knock you prone, and on
-                                                         saving throws made to resist being shoved.
+Although they are often strong and muscular,
+dwarves are not tall. Their broad, compact frames
+make them hardy and stout. They can be twice as
+heavy as a human a few feet taller. Their skin ranges
+from fair and pale to dark and brown, even gray,
+with a healthy bronze color being especially common.
+Under the correct light, dwarven eyes seem like
+polished black, brown, blue, or green gemstones.
+Dwarven hair is most often black, but red, brown,
+and blonde are not uncommon colors. Their beards
+grow full and long—sometimes it’s hard to say
+where a dwarf’s hair ends and beard begins.
+
+##### Dwarf Traits
+
+Characters with the dwarf heritage share a variety
+of traits.
+
+**Age**. Dwarves age as fast as humans, but most
+    cultures only consider them adults at 50. They
+    have extremely long lives; some dwarves live to
+    be over 400 years old and their average life span
+    is 350 years.
+
+**Size**. Dwarves are short and stout. They stand
+    around 4 or 5 feet tall and average 150 pounds
+    of weight. Your size is Medium.
+
+**Speed**. Your base walking speed is 25 feet. Your
+    Speed is not reduced by wearing heavy armor or
+    wielding tower shields.
+
+**Darkvision**. You have superior vision in dark
+    and dim conditions. You can see in dim light
+    within 60 feet of you as if it were bright light,
+    and in darkness as if it were dim light. You can’t
+    discern color in darkness, only shades of gray.
+
+**Creator’s Blessing**. You were born with the
+    gift of creation. You gain proficiency with one
+    set of artisan’s tools (either brewer’s supplies or
+    mason’s tools) or smith’s tools. During a long
+    rest, you can use these tools for crafting instead
+    of sleeping and still receive the full benefits of
+    the long rest.
+
+**Tough**. Your hit point maximum increases by 1,
+    and it increases by 1 every time you gain a level.
+
+##### Dwarf Gifts
+
+The Forge God bestows all kinds of divine gifts upon
+his children. In addition to the traits found in your
+dwarven heritage, select one of the following
+dwarven gifts.
+
+###### Dwarven Stability
+
+You gain an expertise die on saving throws
+against effects that would knock you prone, and on
+saving throws made to resist being shoved.
 
 </section>
 
 <section class="multi-col" id="pg_31">
 
-Dwarven Toughness                                         contact with the outside world. Others travel from
-                                                          place to place, never putting down roots. Most,
-As a bonus action, you gain a number of temporary         however, fight. Dwarven warriors are as feared
-hit points equal to 1d10 plus your level. These tempo-    as their well-crafted weapons are admired.
-rary hit points last for 1 minute. You can’t use this        Another important factor in dwarven culture is
-trait again until after you finish a long rest.           their relationship with the Forge God. For some
-  You gain an expertise die on saving throws              cultures the creator god is all-important and the
-against poison, and you have resistance against           priesthood attains immense power. However,
-poison damage.                                            dwarves do not reflect their love for the creator
-                                                          by building innumerable cathedrals and churches.
-Dwarven Paragon                                           For most dwarves labor itself is holy and crafting
-As a dwarf accumulates deeds and glory, the Forge         is a kind of prayer. There is no better offering to
-God bestows upon them even greater gifts. When            the Forge God than a sharp sword, a sturdy shield,
-you reach 10th level, you gain one of the following       or a foaming cup of beer. More cosmopolitan
-paragon gifts.                                            communities might embrace different gods, but
-                                                          it’s very rare that a dwarven community doesn’t
-Fury of the Earth                                         at least pay lip service to the god of the forge.
-                                                             Dwarven communities frequently establish trading
-As an action, you can strike the ground with a melee      relations and friendly rivalries with each other. It is
-weapon you’re proficient with. The ground in a            not uncommon for a clan of mountain dwarves to
-30-foot radius around you becomes difficult terrain.      send their young to spend a few decades with hill
-Each creature on the ground in the area makes a           dwarves or for devoted dwarves to visit other dwarven
-Dexterity saving throw (DC 8 + your proficiency           communities to spread the Forge God’s gospel.
-bonus + your Strength modifier) or is knocked prone.      Sometimes this cultural exchange causes loosely-con-
-A creature concentrating on a spell makes a Consti-       nected communities to become full-fledged empires,
-tution saving throw or its concentration is broken.       bursting with creativity, commerce, and innovation.
-You can’t use this feature again until after you finish   Just as commonly though these empires fall victim to
-a long rest.                                              greedy monsters and bitter feuds. There are as many
-                                                          dwarven songs about lost kingdoms as there are
-Unbreakable                                               human songs about broken hearts.
-When you succeed on a death saving throw, you                Dwarves can be found in the most unexpected
-can expend one Hit Die to regain 1 hit point as if        places in the world. If there is enough room to
-your check result was a natural 20. You can’t use         swing a hammer, you can bet some dwarf has already
-this feature again until after you finish a short or      considered living there. Though dwarves are slow to
-long rest.                                                trust, they respect talent and innovation. It is not
-                                                          rare for them to offer training for particularly skilled
+###### Dwarven Toughness
 
-Dwarf Culture                                             smiths or brewers they meet in their travels, regard-
-                                                          less of their heritage. However your character was
+As a bonus action, you gain a number of temporary
+hit points equal to 1d10 plus your level. These temporary hit points last for 1 minute. You can’t use this
+trait again until after you finish a long rest.
+
+You gain an expertise die on saving throws
+against poison, and you have resistance against
+poison damage.
+
+##### Dwarven Paragon
+
+As a dwarf accumulates deeds and glory, the Forge
+God bestows upon them even greater gifts. When
+you reach 10th level, you gain one of the following
+paragon gifts.
+
+###### Fury of the Earth
+
+As an action, you can strike the ground with a melee
+weapon you’re proficient with. The ground in a
+30-foot radius around you becomes difficult terrain.
+Each creature on the ground in the area makes a
+Dexterity saving throw (DC 8 + your proficiency
+bonus + your Strength modifier) or is knocked prone.
+A creature concentrating on a spell makes a Constitution saving throw or its concentration is broken.
+You can’t use this feature again until after you finish
+a long rest.
+
+###### Unbreakable
+
+When you succeed on a death saving throw, you
+can expend one Hit Die to regain 1 hit point as if
+your check result was a natural 20. You can’t use
+this feature again until after you finish a short or
+long rest.
+
+##### Dwarf Culture
+
 No other people can craft as well as dwarves do — or
-                                                          raised, they were moulded and influenced by the
 at least that’s what most dwarves believe. Considering
-                                                          dwarven culture around them.
-how frequently envious invaders attack their commu-
-nities, there must be some truth to that. In response
-to these raids some dwarves make their homes in           Suggested Cultures
-inhospitable places where thieves are unable to           While you can choose any culture for your dwarf
-follow. The struggle of survival in such environ-         character, the following cultures are linked closely
-ments shapes dwarven culture to this day. Some            with this heritage: deep dwarf, forsaken, godbound,
-dwarves hide deep in the mountains, avoiding              hill dwarf, mountain dwarf.
+how frequently envious invaders attack their communities, there must be some truth to that. In response
+to these raids some dwarves make their homes in
+inhospitable places where thieves are unable to
+follow. The struggle of survival in such environments shapes dwarven culture to this day. Some
+dwarves hide deep in the mountains, avoiding
+contact with the outside world. Others travel from
+place to place, never putting down roots. Most,
+however, fight. Dwarven warriors are as feared
+as their well-crafted weapons are admired.
+
+Another important factor in dwarven culture is
+their relationship with the Forge God. For some
+cultures the creator god is all-important and the
+priesthood attains immense power. However,
+dwarves do not reflect their love for the creator
+by building innumerable cathedrals and churches.
+For most dwarves labor itself is holy and crafting
+is a kind of prayer. There is no better offering to
+the Forge God than a sharp sword, a sturdy shield,
+or a foaming cup of beer. More cosmopolitan
+communities might embrace different gods, but
+it’s very rare that a dwarven community doesn’t
+at least pay lip service to the god of the forge.
+
+Dwarven communities frequently establish trading
+relations and friendly rivalries with each other. It is
+not uncommon for a clan of mountain dwarves to
+send their young to spend a few decades with hill
+dwarves or for devoted dwarves to visit other dwarven
+communities to spread the Forge God’s gospel.
+Sometimes this cultural exchange causes loosely-connected communities to become full-fledged empires,
+bursting with creativity, commerce, and innovation.
+Just as commonly though these empires fall victim to
+greedy monsters and bitter feuds. There are as many
+dwarven songs about lost kingdoms as there are
+human songs about broken hearts.
+
+Dwarves can be found in the most unexpected
+places in the world. If there is enough room to
+swing a hammer, you can bet some dwarf has already
+considered living there. Though dwarves are slow to
+trust, they respect talent and innovation. It is not
+rare for them to offer training for particularly skilled
+smiths or brewers they meet in their travels, regardless of their heritage. However your character was
+raised, they were moulded and influenced by the
+dwarven culture around them.
+
+###### Suggested Cultures
+
+While you can choose any culture for your dwarf
+character, the following cultures are linked closely
+with this heritage: deep dwarf, forsaken, godbound,
+hill dwarf, mountain dwarf.
 
 </section>
 
 <section class="multi-col" id="pg_32">
 
-Elf
+#### Elf
+
 Elves are a people with supernatural grace and
 beauty. They have a slight build and stand at a
 height somewhere between humans and dwarves.
@@ -2485,7 +2549,8 @@ their pointed, leaf-shaped ears, which can grow in
 a variety of lengths — some up to 6 inches. Elvish
 eyes can be of almost any color, and their pupils
 can be round, vertical, or not visible at all.
-  The origin of elves is highly debated but one
+
+The origin of elves is highly debated but one
 thing is for certain: they are not entirely of this
 world. Elves are sometimes called the “firstborn”
 of the gods, with some reckoning them to be the
@@ -2496,247 +2561,394 @@ common ancestor and that the elvish ancestor
 traveled to the The Dreaming (also called Alfheim,
 the Plane of Faerie, or the Feywild) where they
 became suffused with its magic. In some worlds,
-elves arrive from a distant land; in other worlds,         Size. Elves have a slender and graceful build.
-they arrive from a distant star. In all these cases      Some stand as tall as average humans, although
-what is undisputed is the profound legacy of             most are a head or so shorter. Your size is Medium.
-these long-lived peoples.                                  Speed. Your base walking speed is 30 feet.
-  Elves do not merely survive in the world — they are      Darkvision. Having your ancestral origins in
-among its ancient masters. Elvish culture predates       the twilight realms, you have superior vision in
-that of other cultures, except perhaps those of          dark and dim conditions. You can see in dim light
-dragons and giants. How elves respond to their           within 60 feet of you as if it were bright light, and
-near immortality is one of the most defining             in darkness as if it were dim light. You can’t
-aspects of an elf’s personality.                         discern color in darkness, only shades of gray.
-                                                           Fey Ancestry. You gain an expertise die on
-Elf Traits                                               saving throws against being charmed, and
-Characters with the elf heritage share a variety of      magic can’t put you to sleep.
-traits in common with one another.                         Trance. Elves don’t need to sleep. Instead,
-      Age. Elf children mature at the same rate as       they meditate deeply, remaining conscious (the
-   human children, but elvish cultures do not consider   Common word for such meditation is “trance.”)
-   them to be fully mentally developed (nor matured)     While meditating, you can dream after a fashion;
-   until they acquire a century of life experience.      such dreams are actually mental exercises that
-   Elves today can live to be 700 or older, and          became reflexive through years of practice. When
-   legends speak of elves who simply never die.          you take a long rest, you spend 4 hours in your
-                                                         trance state (instead of sleeping for 6 hours).
-                                                         During the trance you suffer no penalty to passive
+elves arrive from a distant land; in other worlds,
+they arrive from a distant star. In all these cases
+what is undisputed is the profound legacy of
+these long-lived peoples.
+
+Elves do not merely survive in the world — they are
+among its ancient masters. Elvish culture predates
+that of other cultures, except perhaps those of
+dragons and giants. How elves respond to their
+near immortality is one of the most defining
+aspects of an elf’s personality.
+
+##### Elf Traits
+
+Characters with the elf heritage share a variety of
+traits in common with one another.
+
+**Age**. Elf children mature at the same rate as
+   human children, but elvish cultures do not consider
+   them to be fully mentally developed (nor matured)
+   until they acquire a century of life experience.
+   Elves today can live to be 700 or older, and
+   legends speak of elves who simply never die.
+
+**Size**. Elves have a slender and graceful build.
+Some stand as tall as average humans, although
+most are a head or so shorter. Your size is Medium.
+
+**Speed**. Your base walking speed is 30 feet.
+  Darkvision. Having your ancestral origins in
+the twilight realms, you have superior vision in
+dark and dim conditions. You can see in dim light
+within 60 feet of you as if it were bright light, and
+in darkness as if it were dim light. You can’t
+discern color in darkness, only shades of gray.
+
+**Fey Ancestry**. You gain an expertise die on
+saving throws against being charmed, and
+magic can’t put you to sleep.
+
+**Trance**. Elves don’t need to sleep. Instead,
+they meditate deeply, remaining conscious (the
+Common word for such meditation is “trance.”)
+While meditating, you can dream after a fashion;
+such dreams are actually mental exercises that
+became reflexive through years of practice. When
+you take a long rest, you spend 4 hours in your
+trance state (instead of sleeping for 6 hours).
+During the trance you suffer no penalty to passive
 
 </section>
 
 <section class="multi-col" id="pg_33">
 
-   Perception. A long rest remains 8 hours for you            their roll with your recorded result. When the
-   as normal, and the remainder of the time must              creature is also rolling an expertise die, only the
-   be filled only with light activity.                        d20 roll is replaced. When the creature is rolling
-                                                              more than one d20, such as when it has advan-
-Elf Gifts                                                     tage or when a halfling is using their Lucky trait,
-                                                              the replacement applies to the creature’s final roll.
+**Perception**. A long rest remains 8 hours for you
+   as normal, and the remainder of the time must
+   be filled only with light activity.
+
+##### Elf Gifts
+
 Elves are known for their uncanny perceptiveness,
-which according to some can even extend to the                  Once you use this feature, you cannot use it
-power to read minds and see the future — although             again until you finish a short or long rest.
+which according to some can even extend to the
+power to read minds and see the future — although
 such powers are very rare. In addition to the traits
-found in your elf heritage, select one of the              Preternatural Awareness
-following gifts.                                           The conventional senses of elves are thought to
-                                                           be more finely tuned than those of other mortals.
-Mystic Rapport                                             Some scholars debate whether it is merely a matter of
-Some elves are so attuned to the arcane that they          sensitivity, or if the elvish trance meditation heightens
-can see magical energy with their eyes, sense the          their awareness in a way other mortals simply are
-presence of nearby elves, and communicate mentally.        unable to rival.
-  Elves with the gift of Mystic Rapport have the             Elves with the gift of Preternatural Awareness
-following traits:                                          have the following traits:
-      Arcane Sensitivity. You gain proficiency                   Keen Senses. You gain proficiency in Perception.
-    in Arcana.                                                   Prophetic Instincts. Your ability to detect
-      Arcane Empathy. Your sensitivity to the flow            danger is nearly supernatural. You gain a bonus
-    of magic lets you speak to the hearts of others.          to initiative rolls equal to your Wisdom modi-
-    You have a limited ability to communicate telepath-       fier, and you can’t be surprised while conscious
-    ically with those within 30 feet of you. Though           (including during your Trance).
-    this grants the target no ability to respond tele-
-    pathically, they can understand you as long as
+found in your elf heritage, select one of the
+following gifts.
+
+###### Mystic Rapport
+
+Some elves are so attuned to the arcane that they
+can see magical energy with their eyes, sense the
+presence of nearby elves, and communicate mentally.
+
+Elves with the gift of Mystic Rapport have the
+following traits:
+
+**Arcane Sensitivity**. You gain proficiency
+    in Arcana.
+
+**Arcane Empathy**. Your sensitivity to the flow
+    of magic lets you speak to the hearts of others.
+    You have a limited ability to communicate telepathically with those within 30 feet of you. Though
+    this grants the target no ability to respond telepathically, they can understand you as long as
     you share a language with them.
 
-Prescient Vision
+###### Prescient Vision
+
 Some elves don’t live in the present moment, their
 spirits shifting back and forth in the currents of
 time. Although mainly used for contemplation, this
 mystical experience is also useful for predicting
 what may yet come to pass — though like sand in
 the waves, the future is always churning.
-  Elves with the gift of Prescient Vision have the
+
+Elves with the gift of Prescient Vision have the
 following trait:
-      Glance the Future. Your eyes can see a few
-    moments into the future, and your mind appre-
-    hends the divergent possibilities. Once between
+
+**Glance the Future**. Your eyes can see a few
+    moments into the future, and your mind apprehends the divergent possibilities. Once between
     rests you can use a bonus action to roll a d20 and
     record the result. Before the end of your next short
     or long rest, when a creature you can see within
     60 feet makes an ability check, attack roll, or
     saving throw, you can use your reaction to replace
+    their roll with your recorded result. When the
+    creature is also rolling an expertise die, only the
+    d20 roll is replaced. When the creature is rolling
+    more than one d20, such as when it has advantage or when a halfling is using their Lucky trait,
+    the replacement applies to the creature’s final roll.
+
+Once you use this feature, you cannot use it
+    again until you finish a short or long rest.
+
+###### Preternatural Awareness
+
+The conventional senses of elves are thought to
+ be more finely tuned than those of other mortals.
+ Some scholars debate whether it is merely a matter of
+ sensitivity, or if the elvish trance meditation heightens
+ their awareness in a way other mortals simply are
+ unable to rival.
+
+Elves with the gift of Preternatural Awareness
+ have the following traits:
+
+**Keen Senses**. You gain proficiency in Perception.
+
+**Prophetic Instincts**. Your ability to detect
+    danger is nearly supernatural. You gain a bonus
+    to initiative rolls equal to your Wisdom modifier, and you can’t be surprised while conscious
+    (including during your Trance).
 
 </section>
 
 <section class="multi-col" id="pg_34">
 
-Elven Paragon                                                Whatever an elf does, they commit decades to
-                                                          mastering that art. Whereas a human mage must
-When you reach 10th level, you are an exemplar            learn all they can about the arcane in short years,
-of elfkind, and you gain one paragon gift from the        elves have the luxury and cultural mandate to
-following list.                                           interrogate every detail of their discipline. For elvish
-                                                          priests no doctrine or ritual goes unquestioned, and
-Elfsight                                                  an elvish soldier learns multiple theories of warfare
-                                                          and can recount their historical evolution in detail.
+##### Elven Paragon
+
+When you reach 10th level, you are an exemplar
+of elfkind, and you gain one paragon gift from the
+following list.
+
+###### Elfsight
+
 Nature cannot block the legendary accuracy of
-                                                             Although centuries of wisdom often produces
+
 your people. Your attack rolls ignore half cover,
-                                                          kindness, an unending experience of suffering can
+
 and an area being lightly obscured does not impose
-                                                          likewise produce bitter cruelty. Since ancient times
+
 disadvantage on your ability checks. You do not
-                                                          human myths about elves often portray them as
+
 have disadvantage from making ranged attacks at
-                                                          magically inflicting disease or lurking in the dark
+
 long range.
-                                                          to commit mischief against an unsuspecting victim.
-                                                          These accounts are often merely tall tales but the
-Inexorable Darkvision                                     notions are nonetheless plausible. Some of the most
-There is no range limit for your darkvision.              vicious tyrants in the multiverse are elves who
-                                                          believe they are better than other beings, or those
-Spiritual Awareness                                       whose hatred is blood-red enough to stain history
-                                                          forever. Even so, elves contemplate the “long view”
+
+###### Inexorable Darkvision
+
+There is no range limit for your darkvision.
+
+###### Spiritual Awareness
+
 You are able to cast detect thoughts a number of
-                                                          when planning their perfect victory. Human generals
+
 times equal to your proficiency bonus between
-                                                          might authorize poisoning wells, salting the earth,
+
 each long rest. Your spellcasting ability for this
-                                                          or ravaging the land with an arcane menace — but
+
 spell is Intelligence, Wisdom, or Charisma
-                                                          only the most ruthless and crazed elves would deploy
+
 (whichever is highest).
-                                                          tactics whose harm would curse future generations.
-                                                             Elves make their homes all across the world and
-Elf Culture                                               the multiverse. Living in the shadow of their ancient
-Humans are likely to make superficial claims about        empires, elves can’t help but reflect on their culture
-elves (“everything they do is beautiful and magical.”)    as living through its twilight years. Although it is
-Although the claim is simplistic, it is true that elves   hard to call a culture “flourishing” when it is slowly
-value beauty and mystery. Elvish goods are renowned       withdrawing from existence, elves nonetheless
-for their ingenious design and painstaking craftsman-     enjoy many stable communities built on millenia
-ship. Besides their elegant beauty, elvish specialty      of intricate traditions.
+
+##### Elf Culture
+
+Humans are likely to make superficial claims about
+elves (“everything they do is beautiful and magical.”)
+Although the claim is simplistic, it is true that elves
+value beauty and mystery. Elvish goods are renowned
+for their ingenious design and painstaking craftsmanship. Besides their elegant beauty, elvish specialty
 crafts are lightweight, easy to use, and often subtly
 enchanted. Being people who live multiple centuries,
 elves often seek comfort in the reliability of nature’s
-                                                          Suggested Cultures
-cycle, finding nostalgia and hope in the emergence        While you can choose any culture for your elf char-
-and reemergence of familiar plants and beasts.            acter, the following cultures are linked closely with
-The one constant in the world is change, and yet it       this heritage: eladrin, high elf, shadow elf, wood elf.
+cycle, finding nostalgia and hope in the emergence
+and reemergence of familiar plants and beasts.
+The one constant in the world is change, and yet it
 moves ever onward in the shape of a wheel — this
 and many other mysteries captivate the hearts of
 elves, provoking a distinctive artistic genius. Even
 elvish despots and cynics find it difficult to remove
 themselves from these entrenched values.
 
+   Whatever an elf does, they commit decades to
+mastering that art. Whereas a human mage must
+learn all they can about the arcane in short years,
+elves have the luxury and cultural mandate to
+interrogate every detail of their discipline. For elvish
+priests no doctrine or ritual goes unquestioned, and
+an elvish soldier learns multiple theories of warfare
+and can recount their historical evolution in detail.
+
+Although centuries of wisdom often produces
+kindness, an unending experience of suffering can
+likewise produce bitter cruelty. Since ancient times
+human myths about elves often portray them as
+magically inflicting disease or lurking in the dark
+to commit mischief against an unsuspecting victim.
+These accounts are often merely tall tales but the
+notions are nonetheless plausible. Some of the most
+vicious tyrants in the multiverse are elves who
+believe they are better than other beings, or those
+whose hatred is blood-red enough to stain history
+forever. Even so, elves contemplate the “long view”
+when planning their perfect victory. Human generals
+might authorize poisoning wells, salting the earth,
+or ravaging the land with an arcane menace — but
+only the most ruthless and crazed elves would deploy
+tactics whose harm would curse future generations.
+
+Elves make their homes all across the world and
+the multiverse. Living in the shadow of their ancient
+empires, elves can’t help but reflect on their culture
+as living through its twilight years. Although it is
+hard to call a culture “flourishing” when it is slowly
+withdrawing from existence, elves nonetheless
+enjoy many stable communities built on millenia
+of intricate traditions.
+
+###### Suggested Cultures
+
+While you can choose any culture for your elf character, the following cultures are linked closely with
+this heritage: eladrin, high elf, shadow elf, wood elf.
+
 </section>
 
 <section class="multi-col" id="pg_35">
 
-Gnome                                                        Similarly there is little consensus on how it is
-                                                          the first gnomes came to be. Their magical aptitude
-While gnomes might seem meek, their skill with            and pointed ears lead some to believe that elves are
-illusion magic is unrivaled. Each and every gnome,        the closest ancestral kin of gnomes, but they share
-no matter how small, has some sort of innate magic.       many innate talents similar to dwarves, and their
-As such, it is not uncommon for gnomes to grow            stature is more like those of halflings than anyone
-into skilled mages or tinkerers regardless of their       else. This uncertainty of their origins does not bother
-connection to gnomish culture.                            gnomes in the slightest of course, and they tend to
-   In appearance gnomes are nearly as varied as           enjoy hearing the many varied myths and legends
-humans though they all share a few identifying            shared about their people. Some of the most trea-
-traits: pointed ears, eyes that seem to glitter regard-   sured gnome historians and poets have devoted
-less of color, and unruly hair. Their skin is most        their entire lives to studying such tales, and despite
-commonly an earthy brown or reddish tan, though           their centuries of scholarship none yet have managed
-it can be any color which falls in the range of the       to finish a comprehensive archive.
-human skin tone spectrum. Unusual hair and eye               Gnomes have impressive life spans rivaling that
-colors are not uncommon in gnomes, with any color         of elves, but they mature at a much faster pace.
-being a possibility; whether this is what nature          Gnomes begin graying and sporting wrinkles by 100.
-intended or a result of their affinity for illusion       However, they often live multiple centuries, so you
-magic, one may never know.                                can never judge a gnome by their appearance; even
-                                                          the oldest gnomes maintain a level of spryness and
-                                                          vitality that is unheard of among the other heritages.
+#### Gnome
 
-                                                          Gnome Traits
-                                                          Characters with gnome heritage share the
-                                                          following traits:
-                                                                 Age. Gnomes mature at about the same rate
-                                                              as humans, and are expected to settle down
-                                                              into adult life by the age of 40. They can live
-                                                              anywhere from 350 to nearly 500 years.
-                                                                 Size. Gnomes range from 3 to 4 feet tall, and
-                                                              weigh around 40 pounds on average. Your size
-                                                              is Small.
-                                                                 Speed. Your base walking speed is 25 feet.
-                                                                 Darkvision. Gnomes have adapted to see easily
-                                                              in darkened conditions. You can see in dim light
-                                                              within 60 feet of you as if it were bright light, and
-                                                              in darkness as if it were dim light. You cannot
-                                                              discern color in darkness, only shades of gray.
-                                                                 Gnome Cunning. You gain an expertise die
-                                                              on Intelligence, Wisdom, and Charisma saving
-                                                              throws against magic.
-                                                                 Gnomish Magic. You know the minor illusion
-                                                              cantrip. Your spellcasting ability for this spell is
-                                                              Intelligence, Wisdom, or Charisma (whichever
-                                                              is highest).
+While gnomes might seem meek, their skill with
+illusion magic is unrivaled. Each and every gnome,
+no matter how small, has some sort of innate magic.
+As such, it is not uncommon for gnomes to grow
+into skilled mages or tinkerers regardless of their
+connection to gnomish culture.
+
+In appearance gnomes are nearly as varied as
+humans though they all share a few identifying
+traits: pointed ears, eyes that seem to glitter regardless of color, and unruly hair. Their skin is most
+commonly an earthy brown or reddish tan, though
+it can be any color which falls in the range of the
+human skin tone spectrum. Unusual hair and eye
+colors are not uncommon in gnomes, with any color
+being a possibility; whether this is what nature
+intended or a result of their affinity for illusion
+magic, one may never know.
+
+Similarly there is little consensus on how it is
+the first gnomes came to be. Their magical aptitude
+and pointed ears lead some to believe that elves are
+the closest ancestral kin of gnomes, but they share
+many innate talents similar to dwarves, and their
+stature is more like those of halflings than anyone
+else. This uncertainty of their origins does not bother
+gnomes in the slightest of course, and they tend to
+enjoy hearing the many varied myths and legends
+shared about their people. Some of the most treasured gnome historians and poets have devoted
+their entire lives to studying such tales, and despite
+their centuries of scholarship none yet have managed
+to finish a comprehensive archive.
+
+Gnomes have impressive life spans rivaling that
+of elves, but they mature at a much faster pace.
+Gnomes begin graying and sporting wrinkles by 100.
+However, they often live multiple centuries, so you
+can never judge a gnome by their appearance; even
+the oldest gnomes maintain a level of spryness and
+vitality that is unheard of among the other heritages.
+
+##### Gnome Traits
+
+Characters with gnome heritage share the
+following traits:
+
+**Age**. Gnomes mature at about the same rate
+    as humans, and are expected to settle down
+    into adult life by the age of 40. They can live
+    anywhere from 350 to nearly 500 years.
+
+**Size**. Gnomes range from 3 to 4 feet tall, and
+    weigh around 40 pounds on average. Your size
+    is Small.
+
+**Speed**. Your base walking speed is 25 feet.
+       Darkvision. Gnomes have adapted to see easily
+    in darkened conditions. You can see in dim light
+    within 60 feet of you as if it were bright light, and
+    in darkness as if it were dim light. You cannot
+    discern color in darkness, only shades of gray.
+
+**Gnome Cunning**. You gain an expertise die
+    on Intelligence, Wisdom, and Charisma saving
+    throws against magic.
+
+**Gnomish Magic**. You know the minor illusion
+    cantrip. Your spellcasting ability for this spell is
+    Intelligence, Wisdom, or Charisma (whichever
+    is highest).
 
 </section>
 
 <section class="multi-col" id="pg_36">
 
-Gnome Gifts                                               Gnomish Paragon
-Gnomes are often overlooked, due in part to living        When you reach 10th level, you are an exemplar of
-under the veil of their illusion magic. Diverse gnome     gnomekind, and you gain the following paragon gift.
-populations live in almost any territory imagin-
-able — even in cities. Choose one of the following        Cunning Reflexes
+##### Gnome Gifts
+
+Gnomes are often overlooked, due in part to living
+under the veil of their illusion magic. Diverse gnome
+populations live in almost any territory imaginable — even in cities. Choose one of the following
 heritage gifts.
-                                                          Choose one of the following saving throws: Strength,
-                                                          Dexterity, or Constitution. You gain an expertise die
-Gnomish Agility                                           when using the chosen saving throw to resist magic.
+
+###### Gnomish Agility
+
 Adept at avoiding the attacks of the “Big Folk”,
 you gain +1 to your Armor Class against creatures
 of a size category larger than your own.
-                                                          Gnome Culture
-                                                          Gnomish culture is often accompanied by a constant
-                                                          hum of activity and merriment. These gnomes are
-Into Mist                                                 known for having eccentric senses of humor, an
-As a bonus action, or as a reaction immediately after     inquisitive streak, and a knack for creative and
-taking damage, you can turn invisible. The invisibility   technological ventures. While they are often
-lasts until the end of your next turn, and it ends        overlooked, their cultures can have major impacts
-early if you attack, deal damage, cast a spell, or        on the areas they inhabit—trees along common
-force a creature to make a saving throw. Once you         roads nearby feature signs advertising bright,
-use this feature, you must finish a short or long rest    exciting parties, and town criers in settlements
-before doing so again.                                    within walking distance spread word of the annual
-                                                          Artisan’s Fair or the next social occasion of note.
-                                                          Over the course of centuries, gnomish cultures
-                                                          enrich the communities around them.
-                                                             Gnomes can thrive in bustling cities or in fey
-                                                          forests — though their location will likely influence
-                                                          the culture exhibited. Rarely will you find an isolated
-                                                          community of gnomes that rejects outside influence,
-                                                          as they are often eager to learn about and experience
-                                                          other cultures. While illusion magic is something
-                                                          most all gnomes are gifted with, it isn’t because they
-                                                          wish to hide themselves away from the rest of the
-                                                          world; they simply want to present themselves to
-                                                          the world when they are good and ready to do so.
-                                                          In gnomish culture it is expected that “getting
-                                                          ready” can entail multiple hours of preening and
-                                                          preparation, with the end result often looking as
-                                                          disheveled as the beginning.
 
-                                                          Suggested Cultures
-                                                          While you can choose any culture for your gnome
-                                                          character, the following cultures are linked closely
-                                                          with this heritage: deep gnome, forest gnome,
-                                                          forgotten folx, tinker gnome.
+###### Into Mist
+
+As a bonus action, or as a reaction immediately after
+taking damage, you can turn invisible. The invisibility
+lasts until the end of your next turn, and it ends
+early if you attack, deal damage, cast a spell, or
+force a creature to make a saving throw. Once you
+use this feature, you must finish a short or long rest
+before doing so again.
+
+##### Gnomish Paragon
+
+When you reach 10th level, you are an exemplar of
+gnomekind, and you gain the following paragon gift.
+Cunning Reflexes
+Choose one of the following saving throws: Strength,
+Dexterity, or Constitution. You gain an expertise die
+when using the chosen saving throw to resist magic.
+
+##### Gnome Culture
+
+Gnomish culture is often accompanied by a constant
+hum of activity and merriment. These gnomes are
+known for having eccentric senses of humor, an
+inquisitive streak, and a knack for creative and
+technological ventures. While they are often
+overlooked, their cultures can have major impacts
+on the areas they inhabit—trees along common
+roads nearby feature signs advertising bright,
+exciting parties, and town criers in settlements
+within walking distance spread word of the annual
+Artisan’s Fair or the next social occasion of note.
+Over the course of centuries, gnomish cultures
+enrich the communities around them.
+
+Gnomes can thrive in bustling cities or in fey
+forests — though their location will likely influence
+the culture exhibited. Rarely will you find an isolated
+community of gnomes that rejects outside influence,
+as they are often eager to learn about and experience
+other cultures. While illusion magic is something
+most all gnomes are gifted with, it isn’t because they
+wish to hide themselves away from the rest of the
+world; they simply want to present themselves to
+the world when they are good and ready to do so.
+In gnomish culture it is expected that “getting
+ready” can entail multiple hours of preening and
+preparation, with the end result often looking as
+disheveled as the beginning.
+
+###### Suggested Cultures
+
+While you can choose any culture for your gnome
+character, the following cultures are linked closely
+with this heritage: deep gnome, forest gnome,
+forgotten folx, tinker gnome.
 
 </section>
 
 <section class="multi-col" id="pg_37">
 
-Halfling
+#### Halfling
+
 All the exuberance and joy of life in a package
 half the size. While the term “halfling” may seem
 somewhat, well, belittling, the term is still apt. In
@@ -2745,7 +2957,8 @@ at half scale, measuring only about 3 feet tall.
 Underfoot and out of mind, to halflings the world
 is filled with giants, and it’s often best not to draw
 undue attention.
-   Despite their stature halflings tend to be on the
+
+Despite their stature halflings tend to be on the
 stout and full-bodied side, weighing more than
 might be expected. They usually have tan or pale
 ruddy skin but might have anywhere from pale
@@ -2754,203 +2967,278 @@ for long and curly brown or auburn hair. Male
 halflings often grow thick bushy sideburns but
 other facial hair is usually relegated to the
 occasional scruffy whiskers.
-   Their non-threatening stature and generally
-pleasant demeanor has served them well throughout              Halfling Nimbleness. You can move through
-the generations, and while an individual may have a          the space of any creature that is of a size larger
-grudge with one halfling or another, the halflings as        than yours.
-a people have stayed well away from most wars and              Lucky. When you roll a 1 on the d20 for an
-conflicts. Halflings are lucky that way— and it often        ability check, attack roll, or saving throw, you
-feels like luck is integral to who they are. Somehow         can reroll the die and must use the new roll.
+
+Their non-threatening stature and generally
+pleasant demeanor has served them well throughout
+the generations, and while an individual may have a
+grudge with one halfling or another, the halflings as
+a people have stayed well away from most wars and
+conflicts. Halflings are lucky that way— and it often
+feels like luck is integral to who they are. Somehow
 when the chips are down and everything has gone
 wrong, it’s always the little halfling that walks away
 without a scratch.
-                                                          Halfling Gifts
-                                                          Halflings are widespread and the halflings from
-                                                          one borough may bear little resemblance to those
-Halfling Traits                                           from the other end of the world. There are a few
-Characters with the halfling heritage share a variety     prominent trends in halflings though. In addition
-of traits in common with one another.                     to the traits found in your halfling heritage, select
-      Age. Halflings mature into adults around the        one of the following halfling gifts.
+
+##### Halfling Traits
+
+Characters with the halfling heritage share a variety
+of traits in common with one another.
+
+**Age**. Halflings mature into adults around the
     age of 20 and usually live for about 150 years,
-    with some venerable halflings living up into          Burrowing Claws
+    with some venerable halflings living up into
     their 180s or 190s.
-                                                          If their creation myth is to be believed, halflings
-      Size. Halflings average about 3 feet tall and
-                                                          have a primordial form still represented by a trait
+
+**Size**. Halflings average about 3 feet tall and
     weigh only around 40 pounds. Your size is Small.
-                                                          sometimes seen today. You are significantly more
-      Speed. Your base walking speed is 25 feet.
-                                                          hirsute than most halflings, and prone to patches
-      Fearless. You are immune to the effects of the
-                                                          of scruffy hair along your forearms and back. Your
+
+**Speed**. Your base walking speed is 25 feet.
+
+**Fearless**. You are immune to the effects of the
     frightened condition, whether caused by magic
-                                                          irises are often quite wide and deeply black, and
     or by natural phenomena. You might still feel fear,
-                                                          your rocklike fingernails tend to grow with flattened
     but you are able to ignore it; alternatively you
-                                                          edges. In halfling communities, these traits often
     might be unable to even experience that emotion,
-                                                          come with insulting nicknames like “shovel-claws”
     and are unable to understand it in others.
-                                                          or “scruffs”. You have the following traits:
+
+**Halfling Nimbleness**. You can move through
+    the space of any creature that is of a size larger
+    than yours.
+
+**Lucky**. When you roll a 1 on the d20 for an
+    ability check, attack roll, or saving throw, you
+    can reroll the die and must use the new roll.
+
+##### Halfling Gifts
+
+ Halflings are widespread and the halflings from
+ one borough may bear little resemblance to those
+ from the other end of the world. There are a few
+ prominent trends in halflings though. In addition
+ to the traits found in your halfling heritage, select
+ one of the following halfling gifts.
+
+###### Burrowing Claws
+
+If their creation myth is to be believed, halflings
+ have a primordial form still represented by a trait
+ sometimes seen today. You are significantly more
+ hirsute than most halflings, and prone to patches
+ of scruffy hair along your forearms and back. Your
+ irises are often quite wide and deeply black, and
+ your rocklike fingernails tend to grow with flattened
+ edges. In halfling communities, these traits often
+ come with insulting nicknames like “shovel-claws”
+ or “scruffs”. You have the following traits:
 
 </section>
 
 <section class="multi-col" id="pg_38">
 
-       Burrow. You have a burrowing speed of 10              The creature understands you only if the two of
-     feet. You can use your burrowing speed to move          you share a language. You can speak telepathi-
-     through nonmagical sand, loose earth, loamy             cally in this way to one creature at a time.
+**Burrow**. You have a burrowing speed of 10
+     feet. You can use your burrowing speed to move
+     through nonmagical sand, loose earth, loamy
      soil, mud, or snow, but not solid rock. You do
      not naturally leave any sort of tunnel behind but
      you can attempt to create a 5-foot by 5-foot wide
-                                                          Halfling Paragon
-                                                          When you reach 10th level, you are an exemplar of
-     tunnel in earth, soil, or snow by spending extra     halflingkind, and you gain the following paragon gift.
+     tunnel in earth, soil, or snow by spending extra
      time and effort shoring it up and adding support.
      This reduces your burrowing speed to 5 feet every
      15 minutes.
-                                                          Increased Luck
-       Claws. Your nails grow into strong shovel-like     When you use your Lucky trait, you may reroll
-     claws. The claws are natural weapons, which you      results of 2 or 3.
+
+**Claws**. Your nails grow into strong shovel-like
+     claws. The claws are natural weapons, which you
      can use to make unarmed strikes that deal slashing
-     damage equal to 1d4 + your Strength modifier.        Halfling Culture
-                                                          The “Poem of Kin” is the oldest document recounting
-Tuft Feet                                                 the halfling creation myth, and the origins for many
-                                                          other peoples for that matter. Even from the text’s
+     damage equal to 1d4 + your Strength modifier.
+
+###### Tuft Feet
+
 You have thick patches of bushy hair that grow atop
-                                                          own accounts the halfling creator, the Shaper, is
 your proportionally large feet. You don’t need to wear
-                                                          deceased, which may partly explain why almost all
 shoes, or any sort of foot covering, as your big hairy
-                                                          of them have a strong sense of community. Halflings
 feet are usually calloused and tough enough to tread
-                                                          believe that they must look out for each other, and
 on most anything. You have the following traits:
-                                                          that a great gift was imparted to them — a gift that
-      Big Feet. You gain an expertise die on checks
-                                                          must be passed forward.
+
+**Big Feet**. You gain an expertise die on checks
    and saving throws made to resist being
-                                                            Wherever halflings live they form neighborhoods,
    knocked prone.
-                                                          and to a halfling a neighbor is practically a family
-      Thick Soles. You are immune to damage from
-                                                          member. Families may squabble sometimes but a
+
+**Thick Soles**. You are immune to damage from
    sharp terrain hazards (such as caltrops, broken
-                                                          deeply-ingrained trait of halfling culture is that a
    glass, or the spike growth spell) and ignore
-                                                          halfling is expected to take on the problems of a
    difficult terrain caused by them. Additionally,
-                                                          sibling as if they were their own.
    other kinds of difficult terrain reduces your
-                                                            Halfling communities tend to be insular and
    movement speed by 5 feet instead of halving it.
-                                                          are often cut off from the rest of the world. While
-                                                          quick to help someone on their doorstep, halflings
-Twilight-Touched                                          in some regions can often be indifferent to far-off
-You are blanched of both emotion and color with           plights, unaware or unconcerned with danger or
-wide, alarmingly pure white eyes, and skin that is        injustice just a few townships over. However,
-either starkly pallid or disquietingly sallow. There’s    halflings historically have little tolerance for
-no hair at all atop your head or you have only a          bullies of any size.
-few bedraggled locks of hair. You form stronger             Halflings do not build empires, but their safe
-communal bonds than other halflings, and can              and hospitable communities dot landscapes across
-speak without the need for words. You have the            the world, and the world is better for them. Most
-following traits:                                         halflings are cheerful, friendly, and genuinely caring
-      Darkvision. You can see in dim light within         and kind in a fashion rare in a tumultuous world.
+
+###### Twilight-Touched
+
+You are blanched of both emotion and color with
+wide, alarmingly pure white eyes, and skin that is
+either starkly pallid or disquietingly sallow. There’s
+no hair at all atop your head or you have only a
+few bedraggled locks of hair. You form stronger
+communal bonds than other halflings, and can
+speak without the need for words. You have the
+following traits:
+
+**Darkvision**. You can see in dim light within
     30 feet of you as if it were bright light, and in
-    darkness as if it were dim light. You can’t discern   Suggested Cultures
+    darkness as if it were dim light. You can’t discern
     color in darkness, only shades of gray.
-                                                          While you can choose any culture for your halfling
-      Telepathy. You can speak telepathically to any
-                                                          character, the following cultures are linked closely
+
+**Telepathy**. You can speak telepathically to any
     creature within 30 feet of you that you can see.
-                                                          with this heritage: kithbáin halfling, mustbairn
-                                                          halfling, stout halfling, tunnel halfling.
+
+   The creature understands you only if the two of
+   you share a language. You can speak telepathically in this way to one creature at a time.
+
+##### Halfling Paragon
+
+When you reach 10th level, you are an exemplar of
+halflingkind, and you gain the following paragon gift.
+
+###### Increased Luck
+
+When you use your Lucky trait, you may reroll
+results of 2 or 3.
+
+##### Halfling Culture
+
+The “Poem of Kin” is the oldest document recounting
+the halfling creation myth, and the origins for many
+other peoples for that matter. Even from the text’s
+own accounts the halfling creator, the Shaper, is
+deceased, which may partly explain why almost all
+of them have a strong sense of community. Halflings
+believe that they must look out for each other, and
+that a great gift was imparted to them — a gift that
+must be passed forward.
+
+Wherever halflings live they form neighborhoods,
+and to a halfling a neighbor is practically a family
+member. Families may squabble sometimes but a
+deeply-ingrained trait of halfling culture is that a
+halfling is expected to take on the problems of a
+sibling as if they were their own.
+
+Halfling communities tend to be insular and
+are often cut off from the rest of the world. While
+quick to help someone on their doorstep, halflings
+in some regions can often be indifferent to far-off
+plights, unaware or unconcerned with danger or
+injustice just a few townships over. However,
+halflings historically have little tolerance for
+bullies of any size.
+
+Halflings do not build empires, but their safe
+and hospitable communities dot landscapes across
+the world, and the world is better for them. Most
+halflings are cheerful, friendly, and genuinely caring
+and kind in a fashion rare in a tumultuous world.
+
+###### Suggested Cultures
+
+While you can choose any culture for your halfling
+character, the following cultures are linked closely
+with this heritage: kithbáin halfling, mustbairn
+halfling, stout halfling, tunnel halfling.
 
 </section>
 
 <section class="multi-col" id="pg_39">
 
-Human
+#### Human
+
 Human beings are remarkable creatures who, despite
 their short life span and limited inherent supernatural
 abilities, produce the noblest heroes and the most
-vile villains. Human build (and body hair) is some-
-where between that of elves and dwarves, yet humans
+vile villains. Human build (and body hair) is somewhere between that of elves and dwarves, yet humans
 stand taller than either. Their skin and hair color
 can be dark as jet or light as alabaster. Human hair
 can also be bright red and pale yellow — other hair
 colors may be the result of dye, magic, or a distant
 non-human ancestor like an elf, dragon, or giant.
-  The origin of human beings is contentious.
+
+The origin of human beings is contentious.
 Many human cultures believe that their god
 created humanity. The question of which story
 and which god is the most true is a source of
 endless strife.
-  When looking at how short-lived, nonmagical,
+
+When looking at how short-lived, nonmagical,
 and vulnerable humans are, one may be hard-pressed
 to say what exactly makes humans so successful.
 Some creatures even look down on humans as vermin.
 The human instinct to survive by the most expedient
-means available does not help this stereotype —
-although it helps one to see how such unremark-
-able creatures persist in mysterious and unfor-
-giving worlds.
+means available does not help this stereotype — although it helps one to see how such unremarkable creatures persist in mysterious and unforgiving worlds.
 
-Human Traits
+##### Human Traits
+
 Characters with human heritage share a variety of
 traits in common.
-      Age. Humans reach basic maturity around age
+
+**Age**. Humans reach basic maturity around age
    18, although many continue to grow in body
    and mind through their twenties. Only the most
    exceptional human elders live past 100 years.
-      Size. Most adult humans are in the 5 to 6 foot
-   range, although taller and shorter statures do         In addition, you require half as much time as
-   occur. Your size is Medium (with your Narra-           normal to train yourself in the use of a suit of
-   tor’s permission, your size can instead be Small.)     armor, tool, or weapon during downtime.
-      Speed. Your base walking speed is 30 feet.            Intrepid. Your survival instinct is remarkably
-      Fast Learner. With their shorter life spans,        strong. When you make an ability check, attack
-   humans can acquire knowledge at a higher rate          roll, or saving throw, you can choose to gain an
-   than more long-lived heritages (although not all       expertise die on that roll. Once you use this trait,
-   acquire the wisdom to use it). You gain profi-         you cannot use it again until you finish a short or
-   ciency in one additional skill of your choice.         long rest.
+
+**Size**. Most adult humans are in the 5 to 6 foot
+   range, although taller and shorter statures do
+   occur. Your size is Medium (with your Narrator’s permission, your size can instead be Small.)
+
+**Speed**. Your base walking speed is 30 feet.
+      Fast Learner. With their shorter life spans,
+   humans can acquire knowledge at a higher rate
+   than more long-lived heritages (although not all
+   acquire the wisdom to use it). You gain proficiency in one additional skill of your choice.
+
+In addition, you require half as much time as
+normal to train yourself in the use of a suit of
+armor, tool, or weapon during downtime.
+
+**Intrepid**. Your survival instinct is remarkably
+strong. When you make an ability check, attack
+roll, or saving throw, you can choose to gain an
+expertise die on that roll. Once you use this trait,
+you cannot use it again until you finish a short or
+long rest.
 
 </section>
 
 <section class="multi-col" id="pg_40">
 
-Human Gifts                                                  you make a check with that tool or skill and the
-                                                             d20 shows a natural result of less than 10, you
-Humanity’s most overlooked trait is their physical           can count the d20 result as being 10.
+##### Human Gifts
+
+Humanity’s most overlooked trait is their physical
 and spiritual endurance. How a human exhibits
 this hereditary resilience varies on their personal
 disposition. In addition to the traits found in your
-                                                          Spirited Traveler
-human heritage, select one of the following gifts.        The power of movement is one of humanity’s
-                                                          evolutionary advantages. An ancient human hunting
+human heritage, select one of the following gifts.
 
-Diehard Survivor                                          strategy for killing fast game is persistence hunting —
-                                                          following prey relentlessly, shifting between walking
-Foes of humanity may see them as ants, but humans         and running endlessly until a beast became too
-are equally difficult to eliminate. The ancestors of      exhausted to defend itself. Many humans maintain
-human beings learned to survive through the harshest      their health through running, and foot races are a
-conditions, including drought, winter, and famine.        universal favorite game. In a word, humans gifted
-Humans, in their stubbornness, can even pull them-        at running will go far. You have the following traits:
-selves back from the brink of death to fulfill their            Desperate Dash. When you take the Dash
-dreams. You have the following traits:                        action, your movement this turn does not provoke
-     Feast and Famine. You can tighten your belt              opportunity attacks. During this movement, you
-   during hard times. You can go a number of days             gain an expertise die on Acrobatics checks made
-   equal to your Constitution modifier without                to avoid hazards and Dexterity saving throws.
-   suffering any fatigue from lack of Supply. After-          Once you use this trait, you cannot use it again
-   wards you require twice as much Supply for as              until you finish a short rest.
-   many days as you went without.                               Marathon Runner. The first time between each
-     Radical Perseverance. Through your sheer stub-           long rest you would gain a level of fatigue, you
-   bornness and will to live, you sometimes manage            do not gain that level of fatigue. You still suffer a
-   to wriggle out of death’s grasp. You only die after        level of fatigue from finishing a long rest without
-   failing 4 death saving throws instead of 3.                any Supply.
-                                                                Sojourner’s Fortitude. You gain an expertise
-Ingenious Focus                                               die on saving throws made to resist fatigue for
-                                                              marching longer than 8 hours.
+###### Diehard Survivor
+
+Foes of humanity may see them as ants, but humans
+are equally difficult to eliminate. The ancestors of
+human beings learned to survive through the harshest
+conditions, including drought, winter, and famine.
+Humans, in their stubbornness, can even pull them-
+selves back from the brink of death to fulfill their
+dreams. You have the following traits:
+
+**Feast and Famine**. You can tighten your belt
+   during hard times. You can go a number of days
+   equal to your Constitution modifier without
+   suffering any fatigue from lack of Supply. After-
+   wards you require twice as much Supply for as
+   many days as you went without.
+
+**Radical Perseverance**. Through your sheer stub-
+   bornness and will to live, you sometimes manage
+   to wriggle out of death’s grasp. You only die after
+   failing 4 death saving throws instead of 3.
+
+###### Ingenious Focus
+
 Not all human minds work the same — some have
 a nearly miraculous level of focus. People with this
 intellectual mode often bring a surprising level of
@@ -2958,147 +3246,217 @@ insight and passion to almost any topic they engage.
 In spite of their brilliance, they typically have
 difficulty with more general awareness. You have
 the following traits:
-       Inexorable Concentration. When you fail a
+
+**Inexorable Concentration**. When you fail a
     Constitution saving throw to maintain concentra-
     tion, you can immediately reroll it, taking the new
     result. You may use this trait a number of times
     equal to your Intelligence modifier (minimum 1),
     and regain all expended uses after a long rest.
-       Resident Expert. You have a reputation for
+
+**Resident Expert**. You have a reputation for
     painstaking detail on certain tasks and subjects.
     Choose two tools with which you are proficient,
     or a skill with which you are proficient from
     Animal Handling, Arcana, Culture, Engineering,
     History, Medicine, Nature, or Religion. When
+    you make a check with that tool or skill and the
+    d20 shows a natural result of less than 10, you
+    can count the d20 result as being 10.
+
+###### Spirited Traveler
+
+ The power of movement is one of humanity’s
+ evolutionary advantages. An ancient human hunting
+ strategy for killing fast game is persistence hunting —
+ following prey relentlessly, shifting between walking
+ and running endlessly until a beast became too
+ exhausted to defend itself. Many humans maintain
+ their health through running, and foot races are a
+ universal favorite game. In a word, humans gifted
+ at running will go far. You have the following traits:
+
+**Desperate Dash**. When you take the Dash
+     action, your movement this turn does not provoke
+     opportunity attacks. During this movement, you
+     gain an expertise die on Acrobatics checks made
+     to avoid hazards and Dexterity saving throws.
+     Once you use this trait, you cannot use it again
+     until you finish a short rest.
+
+**Marathon Runner**. The first time between each
+     long rest you would gain a level of fatigue, you
+     do not gain that level of fatigue. You still suffer a
+     level of fatigue from finishing a long rest without
+     any Supply.
+
+**Sojourner’s Fortitude**. You gain an expertise
+     die on saving throws made to resist fatigue for
+     marching longer than 8 hours.
 
 </section>
 
 <section class="multi-col" id="pg_41">
 
-Human Paragon                                            Human Culture
-When you reach 10th level, you are an exemplar of        With life spans considerably shorter than elves and
-humankind, and you gain one paragon gift from the        dwarves, the pace of human culture is rapid. Even
-following list.                                          in cultures which value stability, one hundred years
-                                                         is long enough for human society to change radically,
-Determined                                               and a millennium enough to lose entire human
-                                                         civilizations to the ravages of time. Some human
-When you are bloodied and make an attack roll or
-                                                         cultures are more innovative or fast-paced than
-saving throw, you can use this feature to treat the
-                                                         others, although the hunger for progress is not a
-result of the d20 roll as a natural 20. Once you use
-                                                         value shared by all human societies.
-this feature, you cannot use it again until you finish
-                                                            Due to the high birth rate of humans compared
-a short or long rest.
-                                                         to other heritages they often find themselves
-                                                         exploring and settling new lands. Humans are
-Wind at Your Back                                        adaptable and can grow into almost every living
-Your Speed increases by 10 feet. You ignore difficult    situation imaginable, and while they tend to popu-
-terrain when you Dash. When you make a melee             late the land rapidly, they’re rarely alone. Human
-weapon attack against a creature, until the end of       cultures can span entire continents, and their cities
-your turn you do not provoke opportunity attacks         house countless people of every shape, size, and
-from it.                                                 heritage. However your character was raised, they
-                                                         were moulded and influenced by the human culture
+##### Human Paragon
 
-Voracious Learner                                        around them.
+When you reach 10th level, you are an exemplar of
+humankind, and you gain one paragon gift from the
+following list.
+
+###### Determined
+
+When you are bloodied and make an attack roll or
+saving throw, you can use this feature to treat the
+result of the d20 roll as a natural 20. Once you use
+this feature, you cannot use it again until you finish
+a short or long rest.
+
+###### Wind at Your Back
+
+Your Speed increases by 10 feet. You ignore difficult
+terrain when you Dash. When you make a melee
+weapon attack against a creature, until the end of
+your turn you do not provoke opportunity attacks
+from it.
+
+###### Voracious Learner
 
 You gain an expertise die in each of three different
 skill or tool proficiencies.
-                                                         Suggested Cultures
-                                                         While you can choose any culture for your human
-                                                         character, the following cultures are linked
-                                                         closely with this heritage: cosmopolitan, imperial,
-                                                         settler, villager.
+
+##### Human Culture
+
+With life spans considerably shorter than elves and
+dwarves, the pace of human culture is rapid. Even
+in cultures which value stability, one hundred years
+is long enough for human society to change radically,
+and a millennium enough to lose entire human
+civilizations to the ravages of time. Some human
+cultures are more innovative or fast-paced than
+others, although the hunger for progress is not a
+value shared by all human societies.
+
+Due to the high birth rate of humans compared
+to other heritages they often find themselves
+exploring and settling new lands. Humans are
+adaptable and can grow into almost every living
+situation imaginable, and while they tend to popu-
+late the land rapidly, they’re rarely alone. Human
+cultures can span entire continents, and their cities
+house countless people of every shape, size, and
+heritage. However your character was raised, they
+were moulded and influenced by the human culture
+around them.
+
+###### Suggested Cultures
+
+While you can choose any culture for your human
+character, the following cultures are linked
+closely with this heritage: cosmopolitan, imperial,
+settler, villager.
 
 </section>
 
 <section class="multi-col" id="pg_42">
 
-        Orc
-        Orcs are passionate and fearless above all else. When
+#### Orc
+
+Orcs are passionate and fearless above all else. When
         their passion is allowed to flourish, an orc can easily
         become widely renowned for their skills in the arts
         or whatever area catches their interest.
-          All orcs share similar physical features, such as
+
+All orcs share similar physical features, such as
         skin that comes in shades of gray or green, large
         boarish tusks, dark hair, large muscular figures,
         and pointed ears.
-          Due to the frequent conflicts of some tribes, orcs
+
+Due to the frequent conflicts of some tribes, orcs
         are considered to have particularly short life spans,
         though this isn’t entirely true. Outside of combat-
         oriented tribes, an orc can live quite a while—though
         not quite as long as humans, this is a far cry from
         the life span of decades many assume they have.
 
-        Orc Traits
-        Characters with orc heritage share the following traits:
-             Age. Orcs mature faster than humans, reaching
+##### Orc Traits
+
+Characters with orc heritage share the following traits:
+
+**Age**. Orcs mature faster than humans, reaching
           adulthood around age 14. They age noticeably
           faster, usually only living to be 60–75 years old.
-             Size. Orcs are rarely under 6 feet tall, and
+
+**Size**. Orcs are rarely under 6 feet tall, and
           weigh somewhere over 200 pounds. Your size
           is Medium.
-             Speed. Your base walking speed is 30 feet.
+
+**Speed**. Your base walking speed is 30 feet.
              Darkvision. Your orcish blood grants you
-                                                                   Orcish Gifts
-                                                                   While most orcs are all lumped into the same
           superior vision in dark or dim conditions. You
-                                                                   category, there are actually multiple orcish heri-
           can see in dim light within 60 feet of you as if
-                                                                   tages that hail from different regions and environs.
           it were bright light, and in darkness as if it were
-                                                                   Those whose ancestors are from barren deserts
           dim light. You cannot discern color in darkness,
-                                                                   have adapted in different ways from those who
           only shades of gray.
-                                                                   historically dwelled in the forests or plains. Addi-
-             Heavy Lifter. When determining your carrying
-                                                                   tionally, those few tribes that revel in battle have
+
+**Heavy Lifter**. When determining your carrying
           capacity and the weight that you can push, drag,
-                                                                   grown to have different traits than those that value
           or lift, your size is considered to be Large.
-                                                                   family or their ancestors above all else. In addition
-             Mighty Attacks. When you score a critical hit
-                                                                   to the traits granted by your orcish heritage,
+
+**Mighty Attacks**. When you score a critical hit
           with a melee weapon attack, you can roll one of
-                                                                   choose one of the following heritage gifts.
           the weapon’s damage dice an additional time and
           add it to the extra damage of the critical hit.
-                                                                   Acclimatized
-                                                                   Your family hails from an area known for its
-                                                                   extreme conditions, such as the arctic, desert, or
+
 A creature can only be considered a maximum of one size
-                                                                   even a particularly treacherous swamp. Even if you
 larger or smaller when determining how much Supply and
-                                                                   have not spent much time there, the ability of your
 weight it can carry.
-                                                                   family to adapt to their living conditions has been
-                                                                   passed down to you. Orcs with this gift can vary
+
+##### Orcish Gifts
+
+While most orcs are all lumped into the same
+category, there are actually multiple orcish heri-
+tages that hail from different regions and environs.
+Those whose ancestors are from barren deserts
+have adapted in different ways from those who
+historically dwelled in the forests or plains. Addi-
+tionally, those few tribes that revel in battle have
+grown to have different traits than those that value
+family or their ancestors above all else. In addition
+to the traits granted by your orcish heritage,
+choose one of the following heritage gifts.
+
+###### Acclimatized
+
+Your family hails from an area known for its
+extreme conditions, such as the arctic, desert, or
+even a particularly treacherous swamp. Even if you
+have not spent much time there, the ability of your
+family to adapt to their living conditions has been
+passed down to you. Orcs with this gift can vary
 
 </section>
 
 <section class="multi-col" id="pg_43">
 
-wildly in appearance due to the area which they are        as the ability score used in the spellcasting class in
-from; those from the desert may have taken on a            which you have the highest level, or Charisma if
-paler, dusky skin tone in order to survive the heat,       you have no levels in a spellcasting class.
+wildly in appearance due to the area which they are
+from; those from the desert may have taken on a
+paler, dusky skin tone in order to survive the heat,
 while those from the arctic may have a coating of fine
 hairs and darker skin tones in order to retain heat.
-      Just Like Home. Choose one type of terrain,
-                                                           Orc Paragon
-                                                           Starting at 10th level, you become a paragon of
-   reflecting the area from which your family hails:       orcishness. You gain the following feature.
+
+**Just Like Home**. Choose one type of terrain,
+   reflecting the area from which your family hails:
    arctic, desert, mountain, or swamp. You ignore
    all naturally created difficult terrain of that type.
    Additionally, you gain an expertise die on Survival
-                                                           Relentless Resilience
-   checks made within this terrain type, and gain a        When you are reduced to 0 hit points but not killed
-   type of damage resistance related to your chosen        outright, you can drop to 1 hit point instead. Once
-   terrain: arctic — cold, desert — fire, mountain —       you have used this trait, you cannot do so again until
-   lightning, swamp — poison.                              you finish a long rest.
+   checks made within this terrain type, and gain a
+   type of damage resistance related to your chosen
+   terrain: arctic — cold, desert — fire, mountain —
+   lightning, swamp — poison.
 
-Ancestral Blessing
+###### Ancestral Blessing
+
 Orcs with this gift are believed to have been blessed
 by their ancestors. Every family has their own beliefs
 for why this occurs; it could be to honor the good
@@ -3107,18 +3465,21 @@ battle or the arts, or even to take pity on a child in
 a desperate situation. Orcs with this heritage often
 seem to have a sort of divine aura that sets them
 apart. You have the following traits:
+
      Divine Protection. You have resistance to
    radiant damage.
      Touch of Divinity. You know the resistance
    cantrip. In addition, you can cast the shield spell
    once per long rest.
 
-Magic Adept
+###### Magic Adept
+
 The true origin of the magic adepts — the odanti —
 has been lost to time, but the elders tell tales of
 fey-touched ancestors and the tribe’s proclivity
 for magic.
-  You are born with magic coursing through your
+
+You are born with magic coursing through your
 veins, and are able to utilize it in a number of ways.
 You learn one cantrip of your choice from the wizard
 spell list. At 3rd level, choose one 1st- or 2nd-level
@@ -3128,59 +3489,98 @@ per long rest. A 1st-level spell chosen this way can be
 cast at 2nd-level using this trait, if the spell allows.
 Your spellcasting ability for this trait is the same
 
+as the ability score used in the spellcasting class in
+which you have the highest level, or Charisma if
+you have no levels in a spellcasting class.
+
+##### Orc Paragon
+
+Starting at 10th level, you become a paragon of
+orcishness. You gain the following feature.
+
+###### Relentless Resilience
+
+When you are reduced to 0 hit points but not killed
+outright, you can drop to 1 hit point instead. Once
+you have used this trait, you cannot do so again until
+you finish a long rest.
+
 </section>
 
 <section class="multi-col" id="pg_44">
 
-  Additionally, the many struggles of your ancestors       bors. An orc in love burns with unbridled passion,
-has given you a thick skin, and the ability to shrug       a terrified orc experiences the primordial horror of
-off less powerful blows. Your Armor Class increases        the end of days, and an enraged orc can see a minor
-by 1.                                                      slight as an insult and challenge to their very being.
-                                                           Any and all of these emotions can get them into
-Orc Culture                                                trouble, but it’s the rage that’s most remembered.
-                                                              Easily rallied to a cause, many tyrants over the
-The simple name “orc” often has the prejudice of
-thousands of years of conflict bearing down upon           millenia have roused orcs into fearsome war hordes.
-it. Many orcs are shackled to a simplistic portrayal       Once a rallying cry goes out it can keep building
-of war and blood, and are used to hearing the title        momentum and growing in number until dozens of
-“orc” spat with the same venom as the titles of            orcish tribes work themselves into a frenzy. A war
-“demon” or “invader.” Orcs often either live with          horde is less of an army and more of a solid wall of
-these accusations, or distance themselves from             passionate orcish anger. When the object of their
-anyone that would spout them.                              rage has been obliterated and their instigator reaps
-   Orcs are not inherently evil but tend to follow their   the rewards, most simply lay their weapons down
-impulses and instincts — which often gets them into        and return home.
-trouble. They are passionate and tend to pity the             Sadly, war hordes are the first and last impression
-comparatively demure, tame emotions of their neigh-        in many minds of what encompasses an orc tribe.
-                                                           Those who venture to orcish homelands are often
-                                                           surprised at the artistic havens they find instead of
-                                                           war camps. Orcish hunters and gatherers provide
-                                                           enough surplus food to support ample leisure time,
-                                                           and most orcs spend the majority of their time
-                                                           pursuing their passions. Orc territory is often filled
-                                                           with countless friendly brawls, gorgeous tapestries
-                                                           and carvings, and orcish chants and throat songs
-                                                           that recount the history of generations.
-                                                              Depending on what passion has won the day, life
-                                                           within an orc tribe can be carefree or filled with
-                                                           violence. While orcish tribe members are usually
-                                                           orc or half-orcs themselves, most tribes welcome all
-                                                           comers. Whether the tribe spends its time singing
-                                                           chants or demolishing armies, it’s not uncommon
-                                                           to see other humanoids covered in orcish brands
-                                                           right alongside them. However your character was
-                                                           raised, they were moulded and influenced by the
-                                                           orcish tribe around them.
+Additionally, the many struggles of your ancestors
+has given you a thick skin, and the ability to shrug
+off less powerful blows. Your Armor Class increases
+by 1.
 
-                                                           Suggested Cultures
-                                                           While you can choose any culture for your orc
-                                                           character, the following cultures are linked closely
-                                                           with this heritage: caravanner, stoic orc, wildling.
+##### Orc Culture
+
+The simple name “orc” often has the prejudice of
+thousands of years of conflict bearing down upon
+it. Many orcs are shackled to a simplistic portrayal
+of war and blood, and are used to hearing the title
+“orc” spat with the same venom as the titles of
+“demon” or “invader.” Orcs often either live with
+these accusations, or distance themselves from
+anyone that would spout them.
+
+Orcs are not inherently evil but tend to follow their
+impulses and instincts — which often gets them into
+trouble. They are passionate and tend to pity the
+comparatively demure, tame emotions of their neighbors. An orc in love burns with unbridled passion,
+a terrified orc experiences the primordial horror of
+the end of days, and an enraged orc can see a minor
+slight as an insult and challenge to their very being.
+Any and all of these emotions can get them into
+trouble, but it’s the rage that’s most remembered.
+
+Easily rallied to a cause, many tyrants over the
+millenia have roused orcs into fearsome war hordes.
+Once a rallying cry goes out it can keep building
+momentum and growing in number until dozens of
+orcish tribes work themselves into a frenzy. A war
+horde is less of an army and more of a solid wall of
+passionate orcish anger. When the object of their
+rage has been obliterated and their instigator reaps
+the rewards, most simply lay their weapons down
+and return home.
+
+Sadly, war hordes are the first and last impression
+in many minds of what encompasses an orc tribe.
+Those who venture to orcish homelands are often
+surprised at the artistic havens they find instead of
+war camps. Orcish hunters and gatherers provide
+enough surplus food to support ample leisure time,
+and most orcs spend the majority of their time
+pursuing their passions. Orc territory is often filled
+with countless friendly brawls, gorgeous tapestries
+and carvings, and orcish chants and throat songs
+that recount the history of generations.
+
+Depending on what passion has won the day, life
+within an orc tribe can be carefree or filled with
+violence. While orcish tribe members are usually
+orc or half-orcs themselves, most tribes welcome all
+comers. Whether the tribe spends its time singing
+chants or demolishing armies, it’s not uncommon
+to see other humanoids covered in orcish brands
+right alongside them. However your character was
+raised, they were moulded and influenced by the
+orcish tribe around them.
+
+###### Suggested Cultures
+
+While you can choose any culture for your orc
+character, the following cultures are linked closely
+with this heritage: caravanner, stoic orc, wildling.
 
 </section>
 
 <section class="multi-col" id="pg_45">
 
-Planetouched
+#### Planetouched
+
 Planetouched characters are mortal beings whose
 bloodlines include immortal ancestry. This might be
 the direct result of those with mortal heritage mating
@@ -3188,562 +3588,899 @@ with fiends or angels, or it can be the consequence of
 a long buried secret — some people have archdevils
 lurking in their family trees, while others have been
 blessed by those they have helped.
-  Regardless of their cause however, most plane-
-touched share a few physical traits with the source
+
+Regardless of their cause however, most planetouched share a few physical traits with the source
 of their supernatural bloodline.
 
-Planetouched Traits
+##### Planetouched Traits
+
 Characters with planetouched heritage share the
 following traits.
-       Age. Planetouched typically mature at the
+
+**Age**. Planetouched typically mature at the
     same rate as humans but have slightly longer
-    life spans. Planetouched born to non-plane-
-    touched parents’ life spans tend to mirror that
+    life spans. Planetouched born to non-planetouched parents’ life spans tend to mirror that
     of their parents’ heritage.
-       Size. Planetouched are usually of similar
+
+**Size**. Planetouched are usually of similar
     build and size to humans, though those born to
     non-human parents more closely resemble the
     heritage of their parents. Your size is Medium, but
     can be Small with approval from your Narrator.
-       Speed. Your base walking speed is 30 feet.
+
+**Speed**. Your base walking speed is 30 feet.
        Darkvision. Thanks to your supernatural
-    ancestors, your vision is not impeded by dark-        Planetouched Gifts
-    ened conditions. You can see in dim light within      Planetouched can vary wildly from each other
-    60 feet of you as if it were bright light, and in     depending on their bloodline. In addition to the traits
-    darkness as if it were dim light. You cannot          granted by your planetouched heritage, select one of
-    discern color in darkness, only shades of gray.       the following heritage gifts to determine the nature
-       Immortal Blessing. Your connection with the        of your ancestor.
+    ancestors, your vision is not impeded by darkened conditions. You can see in dim light within
+    60 feet of you as if it were bright light, and in
+    darkness as if it were dim light. You cannot
+    discern color in darkness, only shades of gray.
+
+**Immortal Blessing**. Your connection with the
     source of your bloodline allows you to cheat
     death. When you would ordinarily be reduced
     to 0 hit points, you are instead reduced to 1 hit
-                                                          Aasimar
-    point. You cannot use this trait again until you      This heritage of planetouched is created through
-    have finished a long rest.                            some sort of divine intervention, or when a blood-
-                                                          line contains celestial blood. These planetouched
-                                                          often have a color scheme that is brighter than those
-                                                          of other heritages, with lots of golds and warm hues
-                                                          being found among them. Their divine blood also
-                                                          twists their features into something frighteningly
-                                                          angelic, resulting in horns that resemble halos or
-                                                          headdresses, and occasionally even planetouched
-                                                          with extra sets of eyes. You have the following traits:
+
+    point. You cannot use this trait again until you
+    have finished a long rest.
+
+##### Planetouched Gifts
+
+Planetouched can vary wildly from each other
+depending on their bloodline. In addition to the traits
+granted by your planetouched heritage, select one of
+the following heritage gifts to determine the nature
+of your ancestor.
+
+###### Aasimar
+
+This heritage of planetouched is created through
+some sort of divine intervention, or when a blood-
+line contains celestial blood. These planetouched
+often have a color scheme that is brighter than those
+of other heritages, with lots of golds and warm hues
+being found among them. Their divine blood also
+twists their features into something frighteningly
+angelic, resulting in horns that resemble halos or
+headdresses, and occasionally even planetouched
+with extra sets of eyes. You have the following traits:
 
 </section>
 
 <section class="multi-col" id="pg_46">
 
-       Celestial Legacy. You know the
+**Celestial Legacy**. You know the
      guidance cantrip. In addition, you
      can use an action to touch a willing
      creature and restore a number of
      hit points equal to your level. Once
      you use this trait, you must finish a
      long rest before doing so again.
-       Divine Protection. You have
+
+**Divine Protection**. You have
      resistance to radiant damage.
-       Language. You have an innate
+
+**Language**. You have an innate
      ability to recognize Celestial, and
      are able to speak, read, write, and
      sign it.
 
-Tiefling                                                 Hellish Assault
-The most common reason for planetouched born             All fire damage you deal ignores resistance. If
-to nonmagical parents is having an archdevil some-       a creature is immune to fire damage, it instead
-where in the family tree. Tieflings can be spotted by    takes half damage.
+###### Tiefling
+
+The most common reason for planetouched born
+to nonmagical parents is having an archdevil some-
+where in the family tree. Tieflings can be spotted by
 the horns growing from their skulls and they often
-have skin colored like their fiendish ancestors, some    Radiant Assault
+have skin colored like their fiendish ancestors, some
 also smelling faintly of sulfur or brimstone. You
-                                                         All radiant damage you deal ignores resistance. If
 have the following traits:
-                                                         a creature is immune to radiant damage, it instead
-      Hellish Resistance. You have resistance to
-                                                         takes half damage.
+
+**Hellish Resistance**. You have resistance to
    fire damage.
 
-                                                         Planetouched Culture
-      Infernal Legacy. You know the produce flame
+**Infernal Legacy**. You know the produce flame
    cantrip. Once you reach 3rd level, you can cast
-   arcane riposte (fire damage only) once per long       Planetouched are a rare heritage and many of their
-   rest. At 5th level, you can cast heat metal without   kind find themselves in a culture with very few people
-   material components once per long rest. Charisma      quite like them. This is particularly the case for plan-
-   is your spellcasting ability for these spells.        etouched with infernal bloodlines. Still, planetouched
-                                                         have organized to form cultures of their own — in
-Paragon Gift                                             fact on some worlds there are entire human cultures
-                                                         that became planetouched en masse.
+   arcane riposte (fire damage only) once per long
+   rest. At 5th level, you can cast heat metal without
+   material components once per long rest. Charisma
+   is your spellcasting ability for these spells.
+
+##### Planetouched Paragon
+
 When you reach 10th level, you are an exemplar
-                                                           As the origins of planetouched are diverse so too
 of the planetouched, and you gain one of the
-                                                         are their lifestyles. Planetouched are much more likely
 following features.
-                                                         than any other heritage to adopt another culture,
-                                                         since planetouched are often diaspora communities.
-Ancestral Resistance                                     Integration and assimilation into another culture is
-Your bloodline makes you immune to a single              not always easy for planetouched, and they typically
-damage type.                                             opt to form enclaves so they can define themselves
-  Aasimar: You gain immunity to radiant damage.          on their own terms.
-  Tiefling: You gain immunity to fire damage.
-                                                         Suggested Cultures
-                                                         While you can choose any culture for your plane-
-                                                         touched character, the following cultures are linked
-                                                         closely with this heritage: circusfolk, forsaken, lone
-                                                         wanderer, steamforged.
+
+###### Ancestral Resistance
+
+Your bloodline makes you immune to a single
+damage type.
+
+- **Aasimar**: You gain immunity to radiant damage.
+- **Tiefling**: You gain immunity to fire damage.
+
+###### Hellish Assault
+
+All fire damage you deal ignores resistance. If
+a creature is immune to fire damage, it instead
+takes half damage.
+
+###### Radiant Assault
+
+All radiant damage you deal ignores resistance. If
+a creature is immune to radiant damage, it instead
+takes half damage.
+
+##### Planetouched Culture
+
+Planetouched are a rare heritage and many of their
+kind find themselves in a culture with very few people
+quite like them. This is particularly the case for plan-
+etouched with infernal bloodlines. Still, planetouched
+have organized to form cultures of their own — in
+fact on some worlds there are entire human cultures
+that became planetouched en masse.
+
+As the origins of planetouched are diverse so too
+are their lifestyles. Planetouched are much more likely
+than any other heritage to adopt another culture,
+since planetouched are often diaspora communities.
+Integration and assimilation into another culture is
+not always easy for planetouched, and they typically
+opt to form enclaves so they can define themselves
+on their own terms.
+
+###### Suggested Cultures
+
+While you can choose any culture for your plane-
+touched character, the following cultures are linked
+closely with this heritage: circusfolk, forsaken, lone
+wanderer, steamforged.
 
 </section>
 
 <section class="multi-col" id="pg_47">
 
-                                                              Caravanner. Long hauls require steady
-              Step 2: Culture                              handling of a wagon and a good rapport with
-                                                           the pack animals. You are proficient in Animal
-                                                           Handling and with land vehicles.
-The culture you are raised in is as important to your         Long Hauler. Sometimes riding in a caravan
-development as the family you are born into. While         means enduring long hours and harsh weather.
-your chosen culture usually describes how your             You have proficiency in Survival. In addition,
-character grew up, the culture you choose could            you have advantage on checks made to avoid
-also represent the environment in which they spent         fatigue from a forced march.
-a number of their formative years.                            Mobile Living. You can create a ramshackle
-   In this section, a wide range of cultures is provided   version of a cart or wagon with 30 minutes of work
-for you to choose from when building your character.       if you have access to raw or reclaimed materials.
-The culture you choose grants traits that have been        Ramshackle vehicles created in this way function
-learned, trained, or otherwise developed over time.        identically to their normal counterparts, except
-  Each heritage from the previous section has              their gold piece value is always 0, they have half
-multiple common culture options. For example,              as many hit points as their normal counterparts,
-shadow elves lead very different lives from high           and they break and become useless if they are hit
-elves, who live different lives from their wood elf        by any attack roll with a result of natural 20.
-counterparts.
-  You can choose any culture, even one usually
-associated with another heritage. When choosing
-a culture that is dramatically different from your
-heritage, you should always ask why, in order to                       Cultures & Worlds
-further develop your character’s origin story.              Not every culture is a good fit for every campaign setting.
-  You can choose only one culture during this step.         The Narrator is the final arbiter of whether a culture is
-                                                            present in their world. In some worlds there may be no
-Caravanner                                                  great civilizations so there are no adventurers with the
-                                                            imperial culture, and in others dragons may not exist so
+### Step 2: Culture
+
+The culture you are raised in is as important to your development as the family
+you are born into. While your chosen culture usually describes how your
+character grew up, the culture you choose could also represent the environment
+in which they spent a number of their formative years.
+
+In this section, a wide range of cultures is provided for you to choose from
+when building your character. The culture you choose grants traits that have
+been learned, trained, or otherwise developed over time.
+
+Each heritage from the previous section has multiple common culture options. For
+example, shadow elves lead very different lives from high elves, who live
+different lives from their wood elf counterparts.
+
+You can choose any culture, even one usually associated with another heritage.
+When choosing a culture that is dramatically different from your heritage, you
+should always ask why, in order to further develop your character’s origin
+story.
+
+You can choose only one culture during this step.
+
+#### Caravanner
+
 Sometimes societies are overturned by war and
-conflict, and there isn’t always a homeland to return       there are no dragonbound.
+conflict, and there isn’t always a homeland to return
 to once the war is over. Refugees with nowhere to go
 often go nowhere together, forming great roaming
 caravans. They travel along the migratory routes of
-                                                                     Similar But Different
-wild animal herds, or from city to city as travelling       Some cultures are commonly associated with certain heri-
-merchants, or to cities unafraid of a few hundred           tages. There are forest gnome and wood elf communities
-or a few thousand travelers suddenly arriving on            which may share a geographical root, but are manifestly
-their doorsteps.                                            different in social structure, custom, or tradition. Similarly,
-   With no land to call their own the caravans make         deep dwarf and deep gnome communities are very different.
-the roads their home. Wagons and carts are loaded              A human who grew up in a forest might come from a wild-
-up with everything that made their homeland theirs,         ling village, or have been brought up in a wood elf tree-town
-songs herald their arrival, and colorful pennants wave      or a secretive forest gnome enclave. Dwarves can be adopted
-behind them as they go. It can be an appealing              by elvish communities, and gnomes can live their entire lives
-lifestyle, and quite often runaways escape on caravans.     in grand cosmopolitan cities.
-Caravan life can be harsh, but it is still a life of           While heritages have suggested cultures, this should not
-adventure on the open road.                                 be viewed as a rule or limitation, but merely as an indication
-    Characters raised in the caravanner culture share       that particular combinations are common.
-a variety of traits in common with one another.
+wild animal herds, or from city to city as travelling
+merchants, or to cities unafraid of a few hundred
+or a few thousand travelers suddenly arriving on
+their doorsteps.
+
+With no land to call their own the caravans make the roads their home. Wagons
+and carts are loaded up with everything that made their homeland theirs, songs
+herald their arrival, and colorful pennants wave behind them as they go. It can
+be an appealing lifestyle, and quite often runaways escape on caravans. Caravan
+life can be harsh, but it is still a life of adventure on the open road.
+
+Characters raised in the caravanner culture share a variety of traits in common
+with one another.
+
+**Caravanner**. Long hauls require steady
+handling of a wagon and a good rapport with
+the pack animals. You are proficient in Animal
+Handling and with land vehicles.
+
+**Long Hauler**. Sometimes riding in a caravan
+means enduring long hours and harsh weather.
+You have proficiency in Survival. In addition,
+you have advantage on checks made to avoid
+fatigue from a forced march.
+
+**Mobile Living**. You can create a ramshackle
+version of a cart or wagon with 30 minutes of work
+if you have access to raw or reclaimed materials.
+Ramshackle vehicles created in this way function
+identically to their normal counterparts, except
+their gold piece value is always 0, they have half
+as many hit points as their normal counterparts,
+and they break and become useless if they are hit
+by any attack roll with a result of natural 20.
+
+**Trampling Charge**. Caravanners have learned
+     to bowl down obstacles in their way. When you
+     or a mount you’re riding uses the Dash action
+     or a vehicle you’re driving uses the Ahead Full
+     action, you can move through spaces occupied
+     by creatures with a size category smaller than
+     you, or your mount, or the vehicle. Creatures
+     moved through in this way make a Dexterity
+     saving throw (DC equal to 8 + your Dexterity
+     modifier + your proficiency bonus). On a failed
+     save, creatures are knocked prone and take an
+     amount of bludgeoning damage equal to your
+     level. Creatures cannot be damaged twice from
+     the same trampling charge. Once you use this
+     trait, you cannot do so again until you finish a
+     short or long rest.
+
+**Languages**. You can speak, read, write, and
+     sign Common and one other language.
+
+            Cultures & Worlds
+ Not every culture is a good fit for every campaign setting.
+ The Narrator is the final arbiter of whether a culture is
+ present in their world. In some worlds there may be no
+ great civilizations so there are no adventurers with the
+ imperial culture, and in others dragons may not exist so
+ there are no dragonbound.
+
+          Similar But Different
+ Some cultures are commonly associated with certain heritages. There are forest gnome and wood elf communities
+ which may share a geographical root, but are manifestly
+ different in social structure, custom, or tradition. Similarly,
+ deep dwarf and deep gnome communities are very different.
+
+    A human who grew up in a forest might come from a wildling village, or have been brought up in a wood elf tree-town
+ or a secretive forest gnome enclave. Dwarves can be adopted
+ by elvish communities, and gnomes can live their entire lives
+ in grand cosmopolitan cities.
+
+    While heritages have suggested cultures, this should not
+ be viewed as a rule or limitation, but merely as an indication
+ that particular combinations are common.
 
 </section>
 
 <section class="multi-col" id="pg_48">
 
-       Trampling Charge. Caravanners have learned
-     to bowl down obstacles in their way. When you      Circusfolk
-     or a mount you’re riding uses the Dash action      Circusfolk value wit, surprise, and daring which
-     or a vehicle you’re driving uses the Ahead Full    they display in both their lifestyle and their folk-
-     action, you can move through spaces occupied       tales. While some communities are found in villages
-     by creatures with a size category smaller than     and insular neighborhoods, they are most famous
-     you, or your mount, or the vehicle. Creatures      for their traveling carnivals. These troupes often
-     moved through in this way make a Dexterity         began as just a handful of entrepreneuring enter-
-     saving throw (DC equal to 8 + your Dexterity       tainers but blossomed into big top circuses with
-     modifier + your proficiency bonus). On a failed    caravans complete with support staff, spouses,
-     save, creatures are knocked prone and take an      and new family members. Orphans, runaways,
-     amount of bludgeoning damage equal to your         and misfits of all heritages find a new family
-     level. Creatures cannot be damaged twice from      among circusfolk.
-     the same trampling charge. Once you use this         The circusfolk oral tradition is exceedingly rich
-     trait, you cannot do so again until you finish a   and best known for its trickster characters. These
-     short or long rest.                                mythological trickster-heroes are numerous and
-       Languages. You can speak, read, write, and       diverse — some never fail, others undermine their
-     sign Common and one other language.                successes through their own folly. They all turn
-                                                        the world upside down. A circusfolk storyteller’s
-                                                        excellence is judged not by their perfect recall but
-                                                        by their improvisation and engagement with the
-                                                        audience. All this reveals the unspoken message
-                                                        of circusfolk stories: anything can change.
-                                                          Characters raised in the circusfolk culture share
-                                                        a variety of traits in common with one another.
-                                                              Rapid Escape. You can use the Disengage
-                                                            action as a bonus action.
-                                                              Slapstick. You are proficient with improvised
-                                                            weapons, and improvised weapons you use can
-                                                            deal 1d6 damage rather than the damage they
-                                                            normally deal. You can use Dexterity instead
-                                                            of Strength for the attack and damage rolls of
-                                                            your improvised weapons.
-                                                              Trickster’s Veil. You can cast disguise self
-                                                            once per long rest. Your spellcasting ability for
-                                                            this spell is Intelligence, Wisdom, or Charisma
-                                                            (whichever is highest).
-                                                              Languages. You can speak, read, write, and
-                                                            sign Common.
+#### Circusfolk
+
+Circusfolk value wit, surprise, and daring which
+they display in both their lifestyle and their folktales. While some communities are found in villages
+and insular neighborhoods, they are most famous
+for their traveling carnivals. These troupes often
+began as just a handful of entrepreneuring entertainers but blossomed into big top circuses with
+caravans complete with support staff, spouses,
+and new family members. Orphans, runaways,
+and misfits of all heritages find a new family
+among circusfolk.
+
+The circusfolk oral tradition is exceedingly rich
+and best known for its trickster characters. These
+mythological trickster-heroes are numerous and
+diverse — some never fail, others undermine their
+successes through their own folly. They all turn
+the world upside down. A circusfolk storyteller’s
+excellence is judged not by their perfect recall but
+by their improvisation and engagement with the
+audience. All this reveals the unspoken message
+of circusfolk stories: anything can change.
+
+Characters raised in the circusfolk culture share
+a variety of traits in common with one another.
+
+**Rapid Escape**. You can use the Disengage
+    action as a bonus action.
+
+**Slapstick**. You are proficient with improvised
+    weapons, and improvised weapons you use can
+    deal 1d6 damage rather than the damage they
+    normally deal. You can use Dexterity instead
+    of Strength for the attack and damage rolls of
+    your improvised weapons.
+
+**Trickster’s Veil**. You can cast disguise self
+    once per long rest. Your spellcasting ability for
+    this spell is Intelligence, Wisdom, or Charisma
+    (whichever is highest).
+
+**Languages**. You can speak, read, write, and
+    sign Common.
 
 </section>
 
 <section class="multi-col" id="pg_49">
 
-Collegiate                                                       Mathematics: You gain proficiency in
-                                                               Engineering. In addition, once between rests,
-Sometimes a village, farm, or city becomes a hub               you can spend a full uninterrupted minute
-of new ideas and innovations in knowledge and                  observing an environment, at the end of which
-technology. Other times, great institutes of learning          you can use the Ricochet combat maneuver
-arise, universities and colleges where one can spend           (page 468) without spending exertion.
-their entire life in study. Those from these learned             Medicine: You gain proficiency in Medicine.
-communities are renowned for their ability to                  You gain an expertise die when identifying
-apply their intellect to their field of expertise.             disease and poison, or doing small field
-  Characters raised in the collegiate culture share a          surgeries and triage.
-variety of traits in common with one another.                    Sciences: Pick two skills from Arcana,
-      Philosophic Mind. Your rationale shields your            History, Nature, and Religion. You gain
-   psyche occasionally. Once between long rests,               proficiency with the two skills.
-   at the start of your turn you can suppress the             Languages. You can speak, read, write, and
-   effects of an enchantment spell you are under            sign Common and three additional languages.
+#### Collegiate
+
+Sometimes a village, farm, or city becomes a hub
+of new ideas and innovations in knowledge and
+technology. Other times, great institutes of learning
+arise, universities and colleges where one can spend
+their entire life in study. Those from these learned
+communities are renowned for their ability to
+apply their intellect to their field of expertise.
+
+Characters raised in the collegiate culture share a
+variety of traits in common with one another.
+
+**Philosophic Mind**. Your rationale shields your
+   psyche occasionally. Once between long rests,
+   at the start of your turn you can suppress the
+   effects of an enchantment spell you are under
    for 1 round as your logic overrides it.
-      Practiced Artisan. You are proficient with
+
+**Practiced Artisan**. You are proficient with
    calligrapher’s supplies and two other artisan’s tools.
-      Studied Discipline. You have extensive knowl-          In the Burning Skies setting, the Lyceum Arcane
-   edge in certain fields. For all skill proficiencies       Academy has become a seed of resistance in a magical war
-   gained through this trait, you always choose              among many nations. On a remote swampy peninsula, the
-   which ability score to use for these rolls (Intelli-      coastal town of Seaquen had always been a destination for
-   gence, Wisdom, or Charisma). Choose one of                aspiring mages with lesser talents or poorer families, the
-   the following:                                            sorts who wouldn’t be drafted into the ranks of the Ragesia
-         Architecture: You gain proficiency in               Empire’s inquisitors, who couldn’t afford the tuition of Gabal’s
-       Engineering. You can use a bonus action to            School of War, and who lacked the prestige to garner private
-       intuitively identify the weight-bearing wall or       apprenticeships with a respected wizard.
-       pillars of a structure, dealing double damage           Indeed, Headmaster Simeon Gohanach always main-
-       against it with your next weapon attack.              tained a humble, easygoing approach to spellcraft. His
-       Alternatively, you can double the hit points          students engaged in spelldueling with playful ingenuity
-       a structure regains from the next action you          rather than cutthroat zeal, and each term he would invite
-       or an ally take to repair it.                         professors of obscure magical traditions, chosen more for
-         Engineering: You gain proficiency in                their novelty than practicality. The only particularly serious
-       Engineering, and you gain an expertise die on         department was the school of planar studies, led by dwarven
-       checks made to fix or take apart mechanical           abjurer Kiernan Stekart, tasked with keeping sealed a
-       mechanisms. You also gain an expertise die            long-dead pyromancer’s tomb said to be buried somewhere
-       on checks and saving throws made against              on the peninsula.
-       environmental damage from structural                    However, ever since the rumors began of Ragesia rounding
-       changes and collapse.                                 up mages, spellcasters from across the continent have trickled
-         Fine Arts: You gain proficiency in Perfor-          and then surged into Seaquen, a safe haven that is about
-       mance. In addition, choose one artisan’s tool         as far away from this scourge as possible. The Lyceum is
-       you are proficient with. You gain an expertise        now flooded with students who want to prepare for war, and
-       die on checks made using that tool.                   while Simeon’s attention is focused on keeping refugees from
-         Magic: You gain proficiency in Arcana.              a half-dozen cultures from falling to infighting, Kiernan is
-       In addition, at 3rd level, you can cast detect        calmly planning a syllabus for a new department of war.
+
+**Studied Discipline**. You have extensive knowledge in certain fields. For all skill proficiencies
+   gained through this trait, you always choose
+   which ability score to use for these rolls (Intelligence, Wisdom, or Charisma). Choose one of
+   the following:
+
+**Architecture**: You gain proficiency in
+       Engineering. You can use a bonus action to
+       intuitively identify the weight-bearing wall or
+       pillars of a structure, dealing double damage
+       against it with your next weapon attack.
+       Alternatively, you can double the hit points
+       a structure regains from the next action you
+       or an ally take to repair it.
+
+**Engineering**: You gain proficiency in
+       Engineering, and you gain an expertise die on
+       checks made to fix or take apart mechanical
+       mechanisms. You also gain an expertise die
+       on checks and saving throws made against
+       environmental damage from structural
+       changes and collapse.
+
+**Fine Arts**: You gain proficiency in Performance. In addition, choose one artisan’s tool
+       you are proficient with. You gain an expertise
+       die on checks made using that tool.
+
+**Magic**: You gain proficiency in Arcana.
+       In addition, at 3rd level, you can cast detect
        magic once per long rest. Your spellcasting
        ability for this spell is Intelligence, Wisdom,
        or Charisma (whichever is highest).
+
+**Mathematics**: You gain proficiency in
+   Engineering. In addition, once between rests,
+   you can spend a full uninterrupted minute
+   observing an environment, at the end of which
+   you can use the Ricochet combat maneuver
+   (page 468) without spending exertion.
+
+**Medicine**: You gain proficiency in Medicine.
+   You gain an expertise die when identifying
+   disease and poison, or doing small field
+   surgeries and triage.
+
+**Sciences**: Pick two skills from Arcana,
+   History, Nature, and Religion. You gain
+   proficiency with the two skills.
+
+**Languages**. You can speak, read, write, and
+sign Common and three additional languages.
+
+ In the Burning Skies setting, the Lyceum Arcane
+ Academy has become a seed of resistance in a magical war
+ among many nations. On a remote swampy peninsula, the
+ coastal town of Seaquen had always been a destination for
+ aspiring mages with lesser talents or poorer families, the
+ sorts who wouldn’t be drafted into the ranks of the Ragesia
+ Empire’s inquisitors, who couldn’t afford the tuition of Gabal’s
+ School of War, and who lacked the prestige to garner private
+ apprenticeships with a respected wizard.
+
+Indeed, Headmaster Simeon Gohanach always maintained a humble, easygoing approach to spellcraft. His
+ students engaged in spelldueling with playful ingenuity
+ rather than cutthroat zeal, and each term he would invite
+ professors of obscure magical traditions, chosen more for
+ their novelty than practicality. The only particularly serious
+ department was the school of planar studies, led by dwarven
+ abjurer Kiernan Stekart, tasked with keeping sealed a
+ long-dead pyromancer’s tomb said to be buried somewhere
+ on the peninsula.
+
+However, ever since the rumors began of Ragesia rounding
+ up mages, spellcasters from across the continent have trickled
+ and then surged into Seaquen, a safe haven that is about
+ as far away from this scourge as possible. The Lyceum is
+ now flooded with students who want to prepare for war, and
+ while Simeon’s attention is focused on keeping refugees from
+ a half-dozen cultures from falling to infighting, Kiernan is
+ calmly planning a syllabus for a new department of war.
 
 </section>
 
 <section class="multi-col" id="pg_50">
 
-Cosmopolitan                                                person by discreetly asking around in the right
-                                                            places. The difficulty of the check is DC 15 if
-Cosmopolitans grew up in one of the world’s largest,        the individual is not hiding, or DC 20 if they
-most diverse cities. People of every heritage and way       are trying to conceal their location.
-of life brush shoulders, speaking any tongue that              Well-Connected. You gain an extra connec-
-can be imagined. Any faith can find a place of              tion, selected from a background of your choice.
-worship — even if it is in a home and not a proper          This person is of a different heritage or national
-temple. The main roads are active all through the           origin than yourself.
-night, and there are shadowy alleys where any                  Languages. You can speak, read, write, and
-good might be procured no matter the hour.                  sign in Common and two additional languages.
-   Folks tend to have polarized opinions on the
+#### Cosmopolitan
+
+Cosmopolitans grew up in one of the world’s largest,
+most diverse cities. People of every heritage and way
+of life brush shoulders, speaking any tongue that
+can be imagined. Any faith can find a place of
+worship — even if it is in a home and not a proper
+temple. The main roads are active all through the
+night, and there are shadowy alleys where any
+good might be procured no matter the hour.
+
+Folks tend to have polarized opinions on the
 city—you either love it or hate it. For some people
 the big city is a cesspool of corruption and
-                                                         Deep Dwarf
-                                                         Deep dwarves make their homes underground, far
 debauchery, but for others the cosmopolitan
-                                                         from most other creatures and from the sun. Their
 lifestyle represents what could be: a peaceful
-                                                         communities are the most isolated of all dwarven
 global society. The ideal of creating a culture where
-                                                         cultures. Some of them refuse trade even with other
 everyone can fit in fills some folks with hope.
-                                                         dwarves. Those that do trade, however, quickly
-   Characters raised in the cosmopolitan culture share
-                                                         realize that some goods they grow underground
+
+Characters raised in the cosmopolitan culture share
 a variety of traits in common with one another.
-                                                         cannot live on the surface, and vice versa. Deep
-       Discreetly Armed. Even while armed, you
-                                                         dwarf beer is unique, prized across all other
+
+**Discreetly Armed**. Even while armed, you
     know how to be discreet and nonthreatening.
-                                                         dwarven cultures and many other peoples.
+
     You gain an expertise die on checks made to
-                                                            Living so isolated and surrounded by dangerous
+
     persuade others to let you remain armed or to
-                                                         monsters makes these people extremely cautious
+
     conceal weapons or items about your person.
-                                                         and calls for specialized training. While hammers
-       Fashion Sense. You know how to read people
-                                                         and axes are similar to tools dwarves use, they are
+
+**Fashion Sense**. You know how to read people
     through their clothes and bearing. After you spend
-                                                         not much use in the cramped environments deep
     at least 1 minute observing a creature within
-                                                         dwarves navigate.
     60 feet, you can use an action to make either
-                                                            Mountain dwarves are adapted to underground
     an Insight or History check against a DC equal
-                                                         living but the deep dwarves even more so, with the
     to the creature’s passive Deception check score.
-                                                         ability to see clearly in the darkest depths. They
-    On a success, you learn the following informa-
-                                                         are a pessimistic culture, distrustful and often
-    tion about that creature:
-                                                         cruel, with a society that emphasizes adversarial
-        • Whether the creature has a lower Charisma
-                                                         relationships even amongst kin. Most deep dwarf
-          score than yourself.
-                                                         adventurers are exiles, cast out for breaking a
-        • The creature’s culture and national origin
-                                                         cynical code of behavior.
-          (if any).
-                                                            Characters raised in the deep dwarf culture share
-        • The creature’s social standing in the local
-                                                         a variety of traits in common with one another.
-          majority culture.
-                                                               Superior Darkvision. You grew so used to
-       Skill Versatility. In the big city, you never
-                                                             being underground that you can see in the dark
+
+On a success, you learn the following information about that creature:
+
+- Whether the creature has a lower Charisma score than yourself.
+- The creature’s culture and national origin (if any).
+- The creature’s social standing in the local majority culture.
+
+**Skill Versatility**. In the big city, you never
     know what skills you’ll need to get by. You
-                                                             farther than other dwarves. The range of your
     gain proficiency in Culture and one other skill
-                                                             darkvision increases to 120 feet. If you didn’t
     of your choice.
-                                                             have darkvision already, you gain darkvision to
-       Urban Denizen. You know your way around
-                                                             a range of 60 feet.
+
+**Urban Denizen**. You know your way around
     big cities, and know how to find people in urban
-                                                               Deep Magic. You know the resistance cantrip.
     locations. You can make an Investigation check
-                                                             Once you reach 3rd level, you can cast jump
     to learn the location of (or at the Narrator’s
-                                                             once per long rest. At 5th level, you can cast
     discretion gain a helpful clue to the trail of) a
-                                                             enlarge/ reduce once per long rest. You don’t
-                                                             need material components for these spells, but
+     person by discreetly asking around in the right
+     places. The difficulty of the check is DC 15 if
+     the individual is not hiding, or DC 20 if they
+     are trying to conceal their location.
+
+**Well-Connected**. You gain an extra connection, selected from a background of your choice.
+     This person is of a different heritage or national
+     origin than yourself.
+
+**Languages**. You can speak, read, write, and
+     sign in Common and two additional languages.
+
+#### Deep Dwarf
+
+Deep dwarves make their homes underground, far
+  from most other creatures and from the sun. Their
+  communities are the most isolated of all dwarven
+  cultures. Some of them refuse trade even with other
+  dwarves. Those that do trade, however, quickly
+  realize that some goods they grow underground
+  cannot live on the surface, and vice versa. Deep
+  dwarf beer is unique, prized across all other
+  dwarven cultures and many other peoples.
+
+Living so isolated and surrounded by dangerous
+  monsters makes these people extremely cautious
+  and calls for specialized training. While hammers
+  and axes are similar to tools dwarves use, they are
+  not much use in the cramped environments deep
+  dwarves navigate.
+
+Mountain dwarves are adapted to underground
+  living but the deep dwarves even more so, with the
+  ability to see clearly in the darkest depths. They
+  are a pessimistic culture, distrustful and often
+  cruel, with a society that emphasizes adversarial
+  relationships even amongst kin. Most deep dwarf
+  adventurers are exiles, cast out for breaking a
+  cynical code of behavior.
+
+Characters raised in the deep dwarf culture share
+  a variety of traits in common with one another.
+
+**Superior Darkvision**. You grew so used to
+      being underground that you can see in the dark
+      farther than other dwarves. The range of your
+      darkvision increases to 120 feet. If you didn’t
+      have darkvision already, you gain darkvision to
+      a range of 60 feet.
+
+**Deep Magic**. You know the resistance cantrip.
+      Once you reach 3rd level, you can cast jump
+      once per long rest. At 5th level, you can cast
+      enlarge/ reduce once per long rest. You don’t
+      need material components for these spells, but
 
 </section>
 
 <section class="multi-col" id="pg_51">
 
-   you can’t cast them while you’re in direct sunlight       tion once per long rest. You don’t need material
-   (although sunlight has no effect on them once             components for these spells, and when casting
-   cast). Intelligence is your spellcasting ability for      them your spellcasting ability is Intelligence,
-   these spells.                                             Wisdom, or Charisma (whichever is highest).
-     Deep Suspicion. Your lack of trust protects                Subterranean Camouflage. You gain an
-   you from some magic. You have advantage on                expertise die on Stealth checks made to hide
-   saving throws against illusions and to resist             in rocky terrain.
-   being charmed or paralyzed.                                  Languages. You can speak, read, write, and
-     Underground Combat Training. You are                    sign Common, Gnomish, and Undercommon.
+   you can’t cast them while you’re in direct sunlight
+   (although sunlight has no effect on them once
+   cast). Intelligence is your spellcasting ability for
+   these spells.
+     Deep Suspicion. Your lack of trust protects
+   you from some magic. You have advantage on
+   saving throws against illusions and to resist
+   being charmed or paralyzed.
+     Underground Combat Training. You are
    proficient with hand crossbows, short swords,
    and war picks.
      Languages. You can speak, read, write, and
-                                                          Dragonbound
-                                                          Dragonbound clans live under the direct rule of a
-   sign Common, Dwarvish, and Undercommon.                dragon; in the case of dragonborn characters, that
-                                                          dragon will usually be their progenitor dragon.
-Deep Gnome                                                Whether that dragon is malevolent or benign, the
-Thriving in the darkest, most remote depths, deep         clan exists to serve it. Living under a kind and wise
-gnomes excel when working in darkened or stealth          dragon can be a safe and joyful upbringing, though
-conditions. In general deep gnomes tend to be thin        one of strict control. Life under a cruel dragon can
-and muscular, and typically bald. They have adapted       be fraught with the uncertainty of survival,
-to underground environments and are at home in            scrounging off what a dragonic overlord deems a
-the darkness, easily blending in against rocks and        servant worthy of. Dragonbound living can often
-stonework. This cultural predilection for stealth         be comfortable or even enjoyable, but it is not
-manifests itself in magical abilities, including the      living for oneself. Whether their chains are literal
-power to blind others, change appearance, and even        or metaphorical, dragonbound live at their master’s
-conceal themselves from divination magic.                 whims. Thankfully those whims often involve
-  With precious stones common in their commu-             directives and missions that range far and wide,
-nities, deep gnomes place great value on gems and         endeavors that expose dragonbound to countless
-many turn their hand to jewelcraft. Other than to         viewpoints and quite often plant the seeds of sedition.
-trade for their wares, their society does not welcome        Characters raised in the dragonbound culture share
-outsiders. As such, most find deep gnomes to be           a variety of traits in common with one another.
-unfriendly and humorless; within their own kind                  Draconic Diplomacy. You’ve been well
-however, they show kindness and compassion.                   trained in the sometimes difficult art of
-Hardworking, deep gnome settlements tend to                   draconic etiquette and protocols. You gain an
-revolve around mining and forging. Most of these              expertise die on Charisma checks made to
-towns and villages are carved out of great under-             influence dragon creatures.
-ground caverns, and many deep gnomes never leave                 Dragonbound Teachings. You know one
-them — several have grown to the size of cities.              cantrip of your choice from the cleric or wizard
-  Characters raised in the deep gnome culture share           spell lists. Your spellcasting ability for this cantrip
-a variety of traits in common with one another.               is Intelligence or Wisdom (whichever is highest).
-      Superior Darkvision. The range of your                     Progenitor’s Boon. Members of dragonbound
-    darkvision increases to 120 feet. If you didn’t           clans overseen by their progenitors usually enjoy
-    have darkvision already, you gain darkvision              the benefits of their progenitor’s boon. Choose
-    to a range of 60 feet.                                    one of the following:
-      Dark Gnome Magic. You can cast disguise self                  Chromatic Dragon’s Boon: Chromatic
-    once per long rest. Once you reach 3rd level, you             dragons raise their warriors to shock and
-    can cast blindness/deafness (blindness only) once             terrify their enemies. You can cast fear
-    per long rest. At 5th level, you can cast nondetec-           without the need for material components
+
+   sign Common, Dwarvish, and Undercommon.
+
+#### Deep Gnome
+
+Thriving in the darkest, most remote depths, deep
+gnomes excel when working in darkened or stealth
+conditions. In general deep gnomes tend to be thin
+and muscular, and typically bald. They have adapted
+to underground environments and are at home in
+the darkness, easily blending in against rocks and
+stonework. This cultural predilection for stealth
+manifests itself in magical abilities, including the
+power to blind others, change appearance, and even
+conceal themselves from divination magic.
+  With precious stones common in their communities, deep gnomes place great value on gems and
+many turn their hand to jewelcraft. Other than to
+trade for their wares, their society does not welcome
+outsiders. As such, most find deep gnomes to be
+unfriendly and humorless; within their own kind
+however, they show kindness and compassion.
+Hardworking, deep gnome settlements tend to
+revolve around mining and forging. Most of these
+towns and villages are carved out of great underground caverns, and many deep gnomes never leave
+them — several have grown to the size of cities.
+  Characters raised in the deep gnome culture share
+a variety of traits in common with one another.
+      Superior Darkvision. The range of your
+    darkvision increases to 120 feet. If you didn’t
+    have darkvision already, you gain darkvision
+    to a range of 60 feet.
+      Dark Gnome Magic. You can cast disguise self
+    once per long rest. Once you reach 3rd level, you
+    can cast blindness/deafness (blindness only) once
+    per long rest. At 5th level, you can cast nondetection once per long rest. You don’t need material
+   components for these spells, and when casting
+   them your spellcasting ability is Intelligence,
+   Wisdom, or Charisma (whichever is highest).
+      Subterranean Camouflage. You gain an
+   expertise die on Stealth checks made to hide
+   in rocky terrain.
+      Languages. You can speak, read, write, and
+   sign Common, Gnomish, and Undercommon.
+
+#### Dragonbound
+
+Dragonbound clans live under the direct rule of a
+dragon; in the case of dragonborn characters, that
+dragon will usually be their progenitor dragon.
+Whether that dragon is malevolent or benign, the
+clan exists to serve it. Living under a kind and wise
+dragon can be a safe and joyful upbringing, though
+one of strict control. Life under a cruel dragon can
+be fraught with the uncertainty of survival,
+scrounging off what a dragonic overlord deems a
+servant worthy of. Dragonbound living can often
+be comfortable or even enjoyable, but it is not
+living for oneself. Whether their chains are literal
+or metaphorical, dragonbound live at their master’s
+whims. Thankfully those whims often involve
+directives and missions that range far and wide,
+endeavors that expose dragonbound to countless
+viewpoints and quite often plant the seeds of sedition.
+   Characters raised in the dragonbound culture share
+a variety of traits in common with one another.
+       Draconic Diplomacy. You’ve been well
+    trained in the sometimes difficult art of
+    draconic etiquette and protocols. You gain an
+    expertise die on Charisma checks made to
+    influence dragon creatures.
+       Dragonbound Teachings. You know one
+    cantrip of your choice from the cleric or wizard
+    spell lists. Your spellcasting ability for this cantrip
+    is Intelligence or Wisdom (whichever is highest).
+       Progenitor’s Boon. Members of dragonbound
+    clans overseen by their progenitors usually enjoy
+    the benefits of their progenitor’s boon. Choose
+    one of the following:
+          Chromatic Dragon’s Boon: Chromatic
+        dragons raise their warriors to shock and
+        terrify their enemies. You can cast fear
+        without the need for material components
 
 </section>
 
 <section class="multi-col" id="pg_52">
 
-     once per long rest. Until you reach 5th level,             Metallic Dragon’s Boon: Metallic dragons
-     the area of this casting of the spell is limited         let their pupils study vast repositories of
-     to a 15-foot cone. Your spellcasting ability             knowledge. Choose a skill from among
-     for this spell is Charisma.                              Arcana, History, Medicine, Nature, or
-        Essence Dragon’s Boon: Essence Dragons                Religion. You have proficiency in the chosen
-     ensure that their guardians can easily                   skill and you gain an expertise die on ability
-     commune with the land and the spirits                    checks you make using it.
-     within. You know the druidcraft cantrip.                Languages. You can speak, read, write, and
-     In addition, your diplomatic understanding            sign Common and Draconic.
+     once per long rest. Until you reach 5th level,
+     the area of this casting of the spell is limited
+     to a 15-foot cone. Your spellcasting ability
+     for this spell is Charisma.
+        Essence Dragon’s Boon: Essence Dragons
+     ensure that their guardians can easily
+     commune with the land and the spirits
+     within. You know the druidcraft cantrip.
+     In addition, your diplomatic understanding
      extends towards the creatures of the land
-     and the spirits within it. You gain an exper-
-     tise die on Charisma checks made to influ-
-                                                        Dragoncult
-                                                        Dragon cults exist in most major cities, hidden deep
-     ence beast and celestial creatures.                within forgotten cellars or ancient crumbling ruins,
-        Gem Dragon’s Boon: Gem dragons                  plotting their draconic overlord’s return to power.
-     ensure their agents’ missions go undetected        The life of a dragon cultist is often filled with hushed
-     by bestowing upon them subterfuge magic.           conversations in darkened rooms, acquisitions of
-     You know the message cantrip. Once you             “sacrifices”, and the ever present tantalizing promise
-     reach 3rd level, you can cast illusory script      of a taste of their dragon god’s power. Dragon cultists
-     once per long rest. At 5th level, you can          often live entirely mundane lives by day, only to
-     cast invisibility once per long rest. You          shuffle down some darkened stair to their “true
-     don’t need material components for these           lives” down below.
-     spells, and when casting them your spell-             Characters raised in the dragon cultist culture share
-     casting ability is Intelligence or Charisma        a variety of traits in common with one another.
+     and the spirits within it. You gain an expertise die on Charisma checks made to influence beast and celestial creatures.
+        Gem Dragon’s Boon: Gem dragons
+     ensure their agents’ missions go undetected
+     by bestowing upon them subterfuge magic.
+     You know the message cantrip. Once you
+     reach 3rd level, you can cast illusory script
+     once per long rest. At 5th level, you can
+     cast invisibility once per long rest. You
+     don’t need material components for these
+     spells, and when casting them your spellcasting ability is Intelligence or Charisma
      (whichever is highest).
+
+         Metallic Dragon’s Boon: Metallic dragons
+       let their pupils study vast repositories of
+       knowledge. Choose a skill from among
+       Arcana, History, Medicine, Nature, or
+       Religion. You have proficiency in the chosen
+       skill and you gain an expertise die on ability
+       checks you make using it.
+      Languages. You can speak, read, write, and
+    sign Common and Draconic.
+
+#### Dragoncult
+
+ Dragon cults exist in most major cities, hidden deep
+ within forgotten cellars or ancient crumbling ruins,
+ plotting their draconic overlord’s return to power.
+ The life of a dragon cultist is often filled with hushed
+ conversations in darkened rooms, acquisitions of
+ “sacrifices”, and the ever present tantalizing promise
+ of a taste of their dragon god’s power. Dragon cultists
+ often live entirely mundane lives by day, only to
+ shuffle down some darkened stair to their “true
+ lives” down below.
+    Characters raised in the dragon cultist culture share
+ a variety of traits in common with one another.
 
 </section>
 
 <section class="multi-col" id="pg_53">
 
-  Draconic Umbra. Dragon cultists are often                    die on Wisdom or Intelligence checks. If you
-blessed with power from the object of their                    are not dragonborn, choose the damage type
-devotion so that they may spread their dragon’s                for your umbra from those available in the
-word or further its plans. As a bonus action,                  Dragon Breath trait (page 27).
-you can cause draconic power to course around                 Secrets of the Wyrm. Draconic cults require
-you in a draconic umbra. This draconic umbra                diverse skill sets and the utmost secrecy. Choose
-lasts for 1 minute or until you use a bonus action          two skills from among Arcana, Deception,
-to end it. Once you have used this trait, you               Persuasion, Religion, or Stealth. You have
-cannot use it again until after you finish a long           proficiency in the chosen skills.
-rest. Choose one of the following effects:                    Languages. You can speak, read, write, and
-       Damaging Umbra: Common amongst the                   sign Common and Draconic.
+  Draconic Umbra. Dragon cultists are often
+blessed with power from the object of their
+devotion so that they may spread their dragon’s
+word or further its plans. As a bonus action,
+you can cause draconic power to course around
+you in a draconic umbra. This draconic umbra
+lasts for 1 minute or until you use a bonus action
+to end it. Once you have used this trait, you
+cannot use it again until after you finish a long
+rest. Choose one of the following effects:
+       Damaging Umbra: Common amongst the
     chromatic dragons, this umbra burns with
     draconic power. Once on each of your turns
     while this umbra is active, you can deal extra
-                                                         Eladrin
-                                                         These elvish people are the most accustomed to life
-    damage of the type dealt by your Dragon              in the Dreaming (what some call the Feywild). It is
-    Breath to one target when you deal damage to         sometimes said that eladrin are the most ancient
-    it with an attack or a spell. The extra damage       lineage of elves with the closest blood link to other
-    equals half your level (minimum 1). If you are       faeries, or that the elves expanded into The Dreaming
-    not dragonborn, choose the damage type dealt         and were there transformed. Settlements of eladrin
-    by your umbra from those available in the            empires (and the ruins thereof) can be found scattered
-    Dragon Breath trait (page 27).                       all across the Faerie Realm, and some appear in the
-       Ethereal Umbra: Common amongst the                Material Plane where the boundary between
-    essence dragons, this umbra shimmers with            worlds is thin.
-    draconic will. While this umbra is active you           Life in eladrin cities and villages is lively, even
-    can move through nonmagical solid objects and        spectacular. Fey creatures of all stripes can find a
-    occupied spaces as if they were difficult terrain.   place in the eladrin capitals, from quickling couriers
-    Opportunity attacks made against you while           to fortune-telling hags lurking in dark alleys. Even
-    this umbra is active have disadvantage. You          non-fey mortals can be found in eladrin settlements,
-    cannot move further than 5 feet into walls or        such as foundlings, wanderers, and those stolen
-    other solid objects in this way. If you would        from their cribs as babies and replaced by change-
-    end your turn in an occupied space, you are          lings. In keeping with the kaleidoscopic politics of
-    shunted into the nearest unoccupied space            the Faerie Courts, eladrin settlements have feasts
-    and take 1d6 force damage.                           and celebrations many times a week, for ancient
-       Spiritual Umbra: Common amongst the               holidays, obscure political observances, and seem-
-    gem dragons, this umbra shifts with draconic         ingly random birthdays of innumerable villagers
-    cunning. While this umbra is active you gain         and enchanted creatures.
-    an expertise die on Stealth checks, and once            Eladrin and other folk in their midst learn a
-    on each of your turns you may alter your             handful of ways to traverse the gap between the
-    appearance (as the disguise self spell). When        visible world and the invisible world. There are
-    your umbra ends, so do any illusions                 certain “fey gates” in natural sites and ancient
-    conjured by it.                                      ruins which function as doors between the worlds,
-       Protective Umbra: Common amongst the              and with decades of exposure some eladrin learn
-    metallic dragons, this umbra sparks with             the unlikely geometry of the Faerie Realm and the
-    draconic ingenuity. While this umbra is active       boundaries between planes. After years of passing
-    you gain resistance to the damage type dealt         through the fey gates, eladrin folk master the sensing
-    by your Dragon Breath (if you already had            of planar ripples — even the most subtle ones caused
-    resistance to that damage type, you gain             by their own heartbeat. From there, hopping between
-    immunity instead), and you gain an expertise         worlds becomes as easy as skipping rope.
+
+
+    damage of the type dealt by your Dragon
+    Breath to one target when you deal damage to
+    it with an attack or a spell. The extra damage
+    equals half your level (minimum 1). If you are
+    not dragonborn, choose the damage type dealt
+    by your umbra from those available in the
+    Dragon Breath trait (page 27).
+       Ethereal Umbra: Common amongst the
+    essence dragons, this umbra shimmers with
+    draconic will. While this umbra is active you
+    can move through nonmagical solid objects and
+    occupied spaces as if they were difficult terrain.
+    Opportunity attacks made against you while
+    this umbra is active have disadvantage. You
+    cannot move further than 5 feet into walls or
+    other solid objects in this way. If you would
+    end your turn in an occupied space, you are
+    shunted into the nearest unoccupied space
+    and take 1d6 force damage.
+       Spiritual Umbra: Common amongst the
+    gem dragons, this umbra shifts with draconic
+    cunning. While this umbra is active you gain
+    an expertise die on Stealth checks, and once
+    on each of your turns you may alter your
+    appearance (as the disguise self spell). When
+    your umbra ends, so do any illusions
+    conjured by it.
+       Protective Umbra: Common amongst the
+    metallic dragons, this umbra sparks with
+    draconic ingenuity. While this umbra is active
+    you gain resistance to the damage type dealt
+    by your Dragon Breath (if you already had
+    resistance to that damage type, you gain
+    immunity instead), and you gain an expertise
+
+      die on Wisdom or Intelligence checks. If you
+      are not dragonborn, choose the damage type
+      for your umbra from those available in the
+      Dragon Breath trait (page 27).
+     Secrets of the Wyrm. Draconic cults require
+   diverse skill sets and the utmost secrecy. Choose
+   two skills from among Arcana, Deception,
+   Persuasion, Religion, or Stealth. You have
+   proficiency in the chosen skills.
+     Languages. You can speak, read, write, and
+   sign Common and Draconic.
+
+#### Eladrin
+
+These elvish people are the most accustomed to life
+in the Dreaming (what some call the Feywild). It is
+sometimes said that eladrin are the most ancient
+lineage of elves with the closest blood link to other
+faeries, or that the elves expanded into The Dreaming
+and were there transformed. Settlements of eladrin
+empires (and the ruins thereof) can be found scattered
+all across the Faerie Realm, and some appear in the
+Material Plane where the boundary between
+worlds is thin.
+   Life in eladrin cities and villages is lively, even
+spectacular. Fey creatures of all stripes can find a
+place in the eladrin capitals, from quickling couriers
+to fortune-telling hags lurking in dark alleys. Even
+non-fey mortals can be found in eladrin settlements,
+such as foundlings, wanderers, and those stolen
+from their cribs as babies and replaced by changelings. In keeping with the kaleidoscopic politics of
+the Faerie Courts, eladrin settlements have feasts
+and celebrations many times a week, for ancient
+holidays, obscure political observances, and seemingly random birthdays of innumerable villagers
+and enchanted creatures.
+   Eladrin and other folk in their midst learn a
+handful of ways to traverse the gap between the
+visible world and the invisible world. There are
+certain “fey gates” in natural sites and ancient
+ruins which function as doors between the worlds,
+and with decades of exposure some eladrin learn
+the unlikely geometry of the Faerie Realm and the
+boundaries between planes. After years of passing
+through the fey gates, eladrin folk master the sensing
+of planar ripples — even the most subtle ones caused
+by their own heartbeat. From there, hopping between
+worlds becomes as easy as skipping rope.
 
 </section>
 
 <section class="multi-col" id="pg_54">
 
-         Eladrin have a reputation for being arrogant and               Knowledge of the Faerie Courts. You are
-       capricious. Part of that is true: even kindly eladrin          proficient in one of the following skills: Arcana,
-       usually take pride in their high status, but the best          Culture, Deception, History, Insight, Persuasion,
-       eladrin can be just as benevolent and noble as the             Survival.
-       most pure-hearted fairy. Still, vindictive faeries and           Twilight Step. You have learned how to skip
-       their eladrin envoys are known to repay slights with           out of the Material Plane, fly through the Plane
-       cruel and unusual curses; wise mortals stay on their           of Faerie, and land back in your native realm.
-       guard until an eladrin’s motive is clear.                      You can forego your movement on your turn to
-         Characters raised in the eladrin culture share a             teleport 30 feet to an unoccupied space you can
-       variety of traits in common with one another.                  see. Once you have used this trait, you cannot
-             Eladrin Weapon Training. You have profi-                 do so again until you finish a short or long rest.
-          ciency with longswords and rapiers.                           Languages. You can speak, read, write, and
-             Fey Sublimation. Your time in the Faerie Realm           sign in Common, Elvish, and Sylvan.
-          has suffused your being with its very energy. In                  TABLE: ELADRIN INVOCATIONS
+         Eladrin have a reputation for being arrogant and
+       capricious. Part of that is true: even kindly eladrin
+       usually take pride in their high status, but the best
+       eladrin can be just as benevolent and noble as the
+       most pure-hearted fairy. Still, vindictive faeries and
+       their eladrin envoys are known to repay slights with
+       cruel and unusual curses; wise mortals stay on their
+       guard until an eladrin’s motive is clear.
+         Characters raised in the eladrin culture share a
+       variety of traits in common with one another.
+             Eladrin Weapon Training. You have proficiency with longswords and rapiers.
+             Fey Sublimation. Your time in the Faerie Realm
+          has suffused your being with its very energy. In
           addition to being humanoid, you also have the
-                                                                              ASPECT          CANTRIP
+
           fey creature type.
-             Invocation of the Eladrin Lords. Hierarchies                     Autumn          resistance
+             Invocation of the Eladrin Lords. Hierarchies
           among the fey often deploy pact magic and a
-                                                                              Hiding          minor illusion
+
           ripple of that power is available to all eladrin
-          subjects. You know one cantrip from Table:                          Respite         mending
+          subjects. You know one cantrip from Table:
           Eladrin Invocations, based on the aspect of nature
-          you wish to manifest or that of your liege. Your                    Rot             chill touch
-          spellcasting ability for this cantrip is Intelligence,              Spring          druidcraft
+          you wish to manifest or that of your liege. Your
+          spellcasting ability for this cantrip is Intelligence,
           Wisdom, or Charisma (whichever is highest).
-             Your selected aspect also imparts minor changes                  Stars           dancing lights
-          of your choice to your appearance, such as to                       Storm           shocking grasp
+             Your selected aspect also imparts minor changes
+          of your choice to your appearance, such as to
           your eye and hair color, skin tone, or even the
-          color of your clothing. At the end of a long rest,                  Summer          produce flame
+          color of your clothing. At the end of a long rest,
           you can change your selected aspect.
-                                                                              Toxicity        pestilence
 
-                                                                              Winter          ray of frost
 
-Some cultures do not place the same emphasis on differenti-
-ated genders as other cultures might. Gender differentiation in    Forest Gnome
-various languages can be limited, and outsiders can experience     Forest gnomes live close to nature. They are not
-culture shock at the gender equality and ambiguity in societies    often seen, for they dwell in small, hidden villages
-new to them. Most of these cultures draw from the same pool        in deep woodland. Most forest gnomes are shy and
-of names regardless of gender with some pronunciations of          feel more comfortable around animals than they
-each name occasionally belying a subtle, often unintentional       do humans, dwarves, and other peoples — indeed,
-gendered inflection. People raised in such a culture find it       many never leave their village.
-important not to get too upset with minor mispronunciations,         Forest gnome villages are comfortable and usually
-and in fact many accommodate foreigners by stating the most        house around a hundred members. These villages
-appropriate pronouns in the guests’ language and asking for        are very well-hidden with homes located within
-their pronouns in return.                                          trees, and many people walk close by forest gnome
-                                                                   communities without realizing it. Such settlements
-                                                                   are carefully built so as not to damage the local
-                                                                   environment, carved in ways which do as little
+
+
+Some cultures do not place the same emphasis on differentiated genders as other cultures might. Gender differentiation in
+various languages can be limited, and outsiders can experience
+culture shock at the gender equality and ambiguity in societies
+new to them. Most of these cultures draw from the same pool
+of names regardless of gender with some pronunciations of
+each name occasionally belying a subtle, often unintentional
+gendered inflection. People raised in such a culture find it
+important not to get too upset with minor mispronunciations,
+and in fact many accommodate foreigners by stating the most
+appropriate pronouns in the guests’ language and asking for
+their pronouns in return.
+
+     Knowledge of the Faerie Courts. You are
+   proficient in one of the following skills: Arcana,
+   Culture, Deception, History, Insight, Persuasion,
+   Survival.
+     Twilight Step. You have learned how to skip
+   out of the Material Plane, fly through the Plane
+   of Faerie, and land back in your native realm.
+   You can forego your movement on your turn to
+   teleport 30 feet to an unoccupied space you can
+   see. Once you have used this trait, you cannot
+   do so again until you finish a short or long rest.
+     Languages. You can speak, read, write, and
+   sign in Common, Elvish, and Sylvan.
+         TABLE: ELADRIN INVOCATIONS
+           ASPECT          CANTRIP
+           Autumn          resistance
+           Hiding          minor illusion
+           Respite         mending
+           Rot             chill touch
+           Spring          druidcraft
+           Stars           dancing lights
+           Storm           shocking grasp
+           Summer          produce flame
+           Toxicity        pestilence
+           Winter          ray of frost
+
+#### Forest Gnome
+
+Forest gnomes live close to nature. They are not
+often seen, for they dwell in small, hidden villages
+in deep woodland. Most forest gnomes are shy and
+feel more comfortable around animals than they
+do humans, dwarves, and other peoples — indeed,
+many never leave their village.
+  Forest gnome villages are comfortable and usually
+house around a hundred members. These villages
+are very well-hidden with homes located within
+trees, and many people walk close by forest gnome
+communities without realizing it. Such settlements
+are carefully built so as not to damage the local
+environment, carved in ways which do as little
+
 
 </section>
 
 <section class="multi-col" id="pg_55">
 
-harm as possible. These gnomes gather nuts and              Characters raised in the forgotten folx culture share
-berries, tend to the forest, and care for the wildlife    a variety of traits in common with one another.
-with which they live in harmony. Forest gnomes                  Eyes Everywhere. Thanks to your experience
-live an idyllic lifestyle, and often devote them-            supervising children, you have a knack for keeping
-selves to artistic pursuits and creative crafts.             track of your companions. As long as an ally
-   These diminutive folks enjoy illusions, and incor-        is within 60 feet of you, you always know their
-porate figments into their lives on a daily basis. They      general location even if you cannot see or other-
-enjoy changing their appearance, and use illusion            wise sense them. This effect is blocked by 1
-magic to do so frequently.                                   foot of lead or iron and magical effects like
-   Characters raised in the forest gnome culture share       the nondetection spell.
-a variety of traits in common with one another.                 It Takes a Village. You can use the Help action
-      Artistic Pursuits. You have proficiency with           as a bonus action. Additionally, when you do so,
-    one type of artisans’ tools of your choice.              the range at which you can Help an ally increases
-      Natural Illusionist. You can cast disguise self        to 15 feet. Once per long rest when you Help an
-    once per long rest. Once you reach 3rd level, you        ally, in addition to granting advantage you may
-    can cast blur once per long rest. At 5th level, you      also choose for your ally to gain an expertise die.
-    can cast major image once per long rest. You don’t          Languages. You can speak, read, write, and sign
-    need material components for these spells, and           Common, Gnomish, and one other language.
+harm as possible. These gnomes gather nuts and
+berries, tend to the forest, and care for the wildlife
+with which they live in harmony. Forest gnomes
+live an idyllic lifestyle, and often devote themselves to artistic pursuits and creative crafts.
+   These diminutive folks enjoy illusions, and incorporate figments into their lives on a daily basis. They
+enjoy changing their appearance, and use illusion
+magic to do so frequently.
+   Characters raised in the forest gnome culture share
+a variety of traits in common with one another.
+      Artistic Pursuits. You have proficiency with
+    one type of artisans’ tools of your choice.
+      Natural Illusionist. You can cast disguise self
+    once per long rest. Once you reach 3rd level, you
+    can cast blur once per long rest. At 5th level, you
+    can cast major image once per long rest. You don’t
+    need material components for these spells, and
     when casting them your spellcasting ability is
     Intelligence or Wisdom (whichever is higher).
       Small Beast Speech. You have an innate
@@ -3752,363 +4489,579 @@ a variety of traits in common with one another.                 It Takes a Villa
       Languages. You can speak, read, write, and
     sign Common and Gnomish.
 
-Forgotten Folx
+#### Forgotten Folx
+
 The forgotten folx are even more secretive than the
-notoriously reclusive forest gnomes. These commu-
-nities almost always share a strong, familial bond
+notoriously reclusive forest gnomes. These communities almost always share a strong, familial bond
 with each other, even those they aren’t related to.
 Entire villages raise children communally, provide for
 each other, and survive primarily by bartering craft
 goods. These settlements have a lot of love to give and
-are more than happy to take in wanderers or adven-
-turers who stumble across their homes. Because of
+are more than happy to take in wanderers or adventurers who stumble across their homes. Because of
 their open and caring nature, it is not uncommon
 for relationships among forgotten folx to include
 multiple partners — of all genders and heritages.
   Most who leave this culture do so to become
 merchants and provide their crafts and talents to
 more people, or out of a desire to see the “real”
-world. It is common for young adults to be encour-
-aged to go on a sort of sabbatical to experience life
+world. It is common for young adults to be encouraged to go on a sort of sabbatical to experience life
 outside of the community, bringing back new
 technologies and goods upon their return.
+
+Characters raised in the forgotten folx culture share
+a variety of traits in common with one another.
+    Eyes Everywhere. Thanks to your experience
+ supervising children, you have a knack for keeping
+ track of your companions. As long as an ally
+ is within 60 feet of you, you always know their
+ general location even if you cannot see or otherwise sense them. This effect is blocked by 1
+ foot of lead or iron and magical effects like
+ the nondetection spell.
+    It Takes a Village. You can use the Help action
+ as a bonus action. Additionally, when you do so,
+ the range at which you can Help an ally increases
+ to 15 feet. Once per long rest when you Help an
+ ally, in addition to granting advantage you may
+ also choose for your ally to gain an expertise die.
+    Languages. You can speak, read, write, and sign
+ Common, Gnomish, and one other language.
 
 </section>
 
 <section class="multi-col" id="pg_56">
 
-        Forsaken                                                    form big families —most of them are nonmonoga-
-                                                                    mous. However, they are still relatively suspicious of
-        In world-shaking catastrophes where magic,                  outsiders. After all, no matter how bright the future
-        disasters, and monsters ran rampant, there were             might be the bitter sting of grief lasts a lifetime.
-        those that gritted their teeth and adapted to survive         Characters raised in the forsaken culture share
-        rather than flee their homes. Such cataclysms are           a variety of traits in common with one another.
-        now stories of a distant past, and descendants of                 Eat Like a Bird. You grew used to eating very
-        the survivors continue to channel and embrace the              little. You can go a number of days equal to half
-        unpredictability of the magical energies surrounding           your Constitution modifier without suffering any
-        their ruined lands.                                            fatigue from lack of Supply.
-          Despite having lost most everything — sometimes                 Fleet of Foot. Your Speed increases by 5 feet.
-        more than once — these people remain optimistic.                  Improvised Tools. During a long rest, when you
-        They are not bound by tradition and are the                    have access to raw materials you can jury-rig an
-        culture least likely to be obsessed with the glory             improvised tool kit. If you roll a 1 while making
-        of past kingdoms.                                              a check using the improvised tools or the next
-          Forsaken characters are forced to grow up quickly.           time you take a long rest, they break.
-        They often get married after short courtships and                 Pack Rat. You can carry your whole house
-                                                                       on your back. You count as one size larger when
-                                                                       determining your carrying capacity.
-                                                                          Roll With the Punches. After you fail an ability
-According to legend, several centuries ago a great human               check, you have advantage on your next ability
-empire dominated the land with its arcane might. The ruling            check. You can’t use this trait again until you
-class were tyrants who, in their hubris, trafficked with fiends        finish a short or long rest.
-for even more power to subdue the land. For their sins they               Languages. You can speak, read, write, and
-met a humiliating end: the kingdom fell and the people became          sign Common, and two additional languages.
+#### Forsaken
+
+        In world-shaking catastrophes where magic,
+        disasters, and monsters ran rampant, there were
+        those that gritted their teeth and adapted to survive
+        rather than flee their homes. Such cataclysms are
+        now stories of a distant past, and descendants of
+        the survivors continue to channel and embrace the
+        unpredictability of the magical energies surrounding
+        their ruined lands.
+          Despite having lost most everything — sometimes
+        more than once — these people remain optimistic.
+        They are not bound by tradition and are the
+        culture least likely to be obsessed with the glory
+        of past kingdoms.
+          Forsaken characters are forced to grow up quickly.
+        They often get married after short courtships and
+
+According to legend, several centuries ago a great human
+empire dominated the land with its arcane might. The ruling
+class were tyrants who, in their hubris, trafficked with fiends
+for even more power to subdue the land. For their sins they
+met a humiliating end: the kingdom fell and the people became
 tieflings. Their descendants scattered to the winds, but even
 now they lurk in the shadows until it is time again to strike.
    There is some truth to the myth— at least as far as there
-                                                                    Godbound
-                                                                    The godbound were raised among the faithful. Such
+
 once being a tiefling society—and some of their descendants
-                                                                    communities vary from temples and monasteries to
+
 still live today. So-called “forsaken” tieflings are members of
-                                                                    massive theocracies that span entire continents, their
+
 collectives, villages, and fiefdoms who recall and celebrate
-                                                                    rulers either divine or the anointed representatives of
+
 their infernal heritage. Some such communities are even
-                                                                    greater entities.
+
 rumored to live in the The Bleak Gate and in the first layer
-                                                                      The nature of your faith community can vary by
+
 of Hell. A popular hypothesis (by tieflings and detractors
-                                                                    theology, structure, and goodwill, and the environ-
+
 alike) is that all tieflings can trace their lineage back to the
-                                                                    ment might be egalitarian or hierarchical. Most
+
 ancient families of the tiefling empire. Like so many other
-                                                                    religious peoples strive towards virtue, but even they
+
 claims about tieflings, this hypothesis is dubious. Family lines,
-                                                                    pose the risk of abuse, and at the heart of certain
+
 real or imagined, are frequently named after a mythical fiend
-                                                                    communities lies a dark secret or conspiracy the likes
+
 overlord who serves as family patron. The family patron
-                                                                    of which might shatter the faith of any follower.
+
 also adorns the family’s crest. Only the rarest few forsaken
-                                                                      One’s religion of birth need not always be their
+
 tieflings managed to pass down their family name and crest
-                                                                    religious identity. People leave their religious commu-
+
 through the generations; most became lost as they took refuge
-                                                                    nities for reasons both good and ill — some faiths
+
 in other lands. Tieflings who return to forsaken communities
-                                                                    send trusted envoys on missions, and others are
+
 must either rediscover their lost family name and crest, or
-                                                                    destroyed by stronger forces. Communities also
+
 make a new one themselves.
-                                                                    exile or punish members who commit sins, though
-                                                                    some are nurturing, caring cultures which empha-
-                                                                    size the wellbeing of all.
+
+form big families —most of them are nonmonogamous. However, they are still relatively suspicious of
+outsiders. After all, no matter how bright the future
+might be the bitter sting of grief lasts a lifetime.
+  Characters raised in the forsaken culture share
+a variety of traits in common with one another.
+      Eat Like a Bird. You grew used to eating very
+   little. You can go a number of days equal to half
+   your Constitution modifier without suffering any
+   fatigue from lack of Supply.
+      Fleet of Foot. Your Speed increases by 5 feet.
+      Improvised Tools. During a long rest, when you
+   have access to raw materials you can jury-rig an
+   improvised tool kit. If you roll a 1 while making
+   a check using the improvised tools or the next
+   time you take a long rest, they break.
+      Pack Rat. You can carry your whole house
+   on your back. You count as one size larger when
+   determining your carrying capacity.
+      Roll With the Punches. After you fail an ability
+   check, you have advantage on your next ability
+   check. You can’t use this trait again until you
+   finish a short or long rest.
+      Languages. You can speak, read, write, and
+   sign Common, and two additional languages.
+
+#### Godbound
+
+The godbound were raised among the faithful. Such
+communities vary from temples and monasteries to
+massive theocracies that span entire continents, their
+rulers either divine or the anointed representatives of
+greater entities.
+
+The nature of your faith community can vary by
+theology, structure, and goodwill, and the environment might be egalitarian or hierarchical. Most
+religious peoples strive towards virtue, but even they
+pose the risk of abuse, and at the heart of certain
+communities lies a dark secret or conspiracy the likes
+of which might shatter the faith of any follower.
+
+One’s religion of birth need not always be their
+religious identity. People leave their religious communities for reasons both good and ill — some faiths
+send trusted envoys on missions, and others are
+destroyed by stronger forces. Communities also
+exile or punish members who commit sins, though
+some are nurturing, caring cultures which emphasize the wellbeing of all.
 
 </section>
 
 <section class="multi-col" id="pg_57">
 
-In the Zeitgeist setting the theocratic nation of Crisillyir         modern weapons and warfare. Everyday citizens carry on with
-traces its history back a thousand years to a fisherman              their prayers, but every night demons tempt brother against
-named Triegenes who rallied oppressed peoples, overthrew             brother, and every dawn sees bodies drifting down the canals.
+In the Zeitgeist setting the theocratic nation of Crisillyir
+traces its history back a thousand years to a fisherman
+named Triegenes who rallied oppressed peoples, overthrew
 a demonocracy, and then ascended to the heavens as a god.
 The faith he founded—the Clergy—grew to a vast pantheon,
-welcoming believers of any god as long as they accepted the                      Devoted Dwarves
-ideal that mortals should seek to better themselves, and             Devoted dwarves are an extremely religious culture.
-that people can achieve perfection and divinity.                     They follow the Forge God even more closely than other
-   Crisillyir has long been the heart of the Clergy and a            dwarves, and their communities are usually led by synods
-locus of art and culture. Preachers and pilgrims spread the          of priests and clerics. However, the influence of the Forge
-nation’s language as a common tongue across the world. The           God religion makes devoted dwarf communities pleasant
-canals of its capital city provide blessings to gondoliers and       places to live. Devoted dwarves are welcoming and friendly.
-their passengers, and its grand librarium holds knowledge of         They see the act of crafting as communion with their god
-every religion in the world. Warriors called godhands tran-          and take their jobs extremely seriously. As a society, they
-scend their bodies’ limits by turning their flesh into a vessel      are open to feedback and work well together.
-for the collective piety of the entire nation.                          Devoted dwarves often receive visions from beyond —
-   But for the past twenty years the faith has been riven by         or so they claim. Local lore might have it that an artisan
-a doctrinal schism. During a crisis called the Great Eclipse,        crafted a masterpiece and was visited by the Forge God,
-desperate citizens placed their own gods on trial and executed       or that a community’s first settlers were led by a pioneer’s
-eight, inadvertently releasing countless demons sealed away          revelation. All dwarves are blessed creations of the Forge
-since the time of Triegenes. News of the trial spread through        God, but these stories and more lead devoted dwarves to
-recently-built telegraph wires, unifying the nation with             believe that they are the most favored.
-shared terror.                                                          In their zealotry it is not uncommon for devoted dwarves
-   Now in the trials’ aftermath, the surviving hierarchs             to declare crusades. Usually this happens when they identify a
-struggle to keep united two main factions: the Meliskans who         creature responsible for the destruction of an ancient dwarven
-believe the eight gods were guilty, and that the religion must       outpost or kingdom of old. They try to rally any neighboring
-turn toward penitence and mercy; and the Ottoplismists who           dwarf communities to their cause. For better or for worse,
-see the eight gods as martyrs, and that the survival on the          these ventures are rarely successful. Even so, the average
-faith depends on unwavering unity and strength, embracing            devoted dwarf would gladly risk their life for a chance to
-                                                                     die in battle under the Forge God’s banner.
+welcoming believers of any god as long as they accepted the
+ideal that mortals should seek to better themselves, and
+that people can achieve perfection and divinity.
 
-  Characters raised in the godbound culture share                 action to make either an Insight or Religion
-a variety of traits in common with one another.                   check opposed by their Deception check. On
-     Arts of Worship. You are proficient with your                a success, you learn the following information
-   choice of either Performance, two musical                      about them:
-   instruments, or two artisan’s tools.                              • Whether they have a lower Wisdom score
-     Bonus Connection. You have one additional                         than yourself.
-   connection, selected from the Acolyte background.                 • Whether they are religious; if so, you also
-     Detect Faith. You are trained to detect                           learn their faith.
-   even the most subtle indications of a person’s                    • Whether they have class levels in the cleric
-   religious perspective. After you speak with a                       or herald class.
+Crisillyir has long been the heart of the Clergy and a
+locus of art and culture. Preachers and pilgrims spread the
+nation’s language as a common tongue across the world. The
+canals of its capital city provide blessings to gondoliers and
+their passengers, and its grand librarium holds knowledge of
+every religion in the world. Warriors called godhands transcend their bodies’ limits by turning their flesh into a vessel
+for the collective piety of the entire nation.
+
+But for the past twenty years the faith has been riven by
+a doctrinal schism. During a crisis called the Great Eclipse,
+desperate citizens placed their own gods on trial and executed
+eight, inadvertently releasing countless demons sealed away
+since the time of Triegenes. News of the trial spread through
+recently-built telegraph wires, unifying the nation with
+shared terror.
+
+Now in the trials’ aftermath, the surviving hierarchs
+struggle to keep united two main factions: the Meliskans who
+believe the eight gods were guilty, and that the religion must
+turn toward penitence and mercy; and the Ottoplismists who
+see the eight gods as martyrs, and that the survival on the
+faith depends on unwavering unity and strength, embracing
+   modern weapons and warfare. Everyday citizens carry on with
+   their prayers, but every night demons tempt brother against
+   brother, and every dawn sees bodies drifting down the canals.
+
+  Characters raised in the godbound culture share
+a variety of traits in common with one another.
+     Arts of Worship. You are proficient with your
+   choice of either Performance, two musical
+   instruments, or two artisan’s tools.
+     Bonus Connection. You have one additional
+   connection, selected from the Acolyte background.
+     Detect Faith. You are trained to detect
+   even the most subtle indications of a person’s
+   religious perspective. After you speak with a
    person for at least 1 minute, you can use an
+action to make either an Insight or Religion
+check opposed by their Deception check. On
+a success, you learn the following information
+about them:
+
+   • Whether they have a lower Wisdom score
+     than yourself.
+   • Whether they are religious; if so, you also
+     learn their faith.
+   • Whether they have class levels in the cleric
+     or herald class.
+
+               Devoted Dwarves
+   Devoted dwarves are an extremely religious culture.
+   They follow the Forge God even more closely than other
+   dwarves, and their communities are usually led by synods
+   of priests and clerics. However, the influence of the Forge
+   God religion makes devoted dwarf communities pleasant
+   places to live. Devoted dwarves are welcoming and friendly.
+   They see the act of crafting as communion with their god
+   and take their jobs extremely seriously. As a society, they
+   are open to feedback and work well together.
+      Devoted dwarves often receive visions from beyond —
+   or so they claim. Local lore might have it that an artisan
+   crafted a masterpiece and was visited by the Forge God,
+   or that a community’s first settlers were led by a pioneer’s
+   revelation. All dwarves are blessed creations of the Forge
+   God, but these stories and more lead devoted dwarves to
+   believe that they are the most favored.
+      In their zealotry it is not uncommon for devoted dwarves
+   to declare crusades. Usually this happens when they identify a
+   creature responsible for the destruction of an ancient dwarven
+   outpost or kingdom of old. They try to rally any neighboring
+   dwarf communities to their cause. For better or for worse,
+   these ventures are rarely successful. Even so, the average
+   devoted dwarf would gladly risk their life for a chance to
+   die in battle under the Forge God’s banner.
 
 </section>
 
 <section class="multi-col" id="pg_58">
 
              Devotion. You gain an expertise die on saving
-           throws made to resist being charmed or frightened.       High Elf
-             Religious Education. Your community is                 From seamless marble towers and brightly lit castles
-           steeped in scripture, song, and storytelling. You        carved into mountainsides to modest cottages made
-           are proficient in the Religion skill and know one        grand with intricate style, high elf culture takes credit
-           cantrip of your choice from the cleric, druid, or        (sometimes incorrectly) for the magnificent architec-
-           herald spell list. Your spellcasting ability score for   ture for which elves are known. Elvish architectural
-           this cantrip is Intelligence, Wisdom, or Charisma        masterworks are remnants of a once vast high elf
-           (whichever is highest).                                  empire. While many such structures are maintained
-             Siblings in Faith. You have advantage on               by high elves and those under their charge, far more
-           checks made to socially interact with members            lie abandoned, ruined, or claimed by invading forces.
-           of your current or former faith, such as when            High elves live in the twilight of their golden age.
-           requesting services or gathering information.               Their past accomplishments bring high elves great
-             Languages. You can speak, read, write, and             pride that can manifest in arrogance, narcissism, and
-           sign in Common and one other language.                   self-righteousness, but it can also become a drive
-                                                                    towards intellectual leadership. Some high elves (and
-                                                                    many of their followers) would love nothing more
-                                                                    than to see themselves restored as world rulers.
-                                                                    Others realize the new era calls for subtler forms of
+           throws made to resist being charmed or frightened.
+             Religious Education. Your community is
+           steeped in scripture, song, and storytelling. You
+           are proficient in the Religion skill and know one
+           cantrip of your choice from the cleric, druid, or
+           herald spell list. Your spellcasting ability score for
+           this cantrip is Intelligence, Wisdom, or Charisma
+           (whichever is highest).
+             Siblings in Faith. You have advantage on
+           checks made to socially interact with members
+           of your current or former faith, such as when
+           requesting services or gathering information.
+             Languages. You can speak, read, write, and
+           sign in Common and one other language.
+
 In the Burning Skies setting the nation of Shahalesti
-                                                                    influence, and they entrench themselves in non-elf
+
 sees itself as the pure ideal of elvenkind. Their armies march
-                                                                    institutions to train outsiders in the ways of wisdom.
+
 with gleaming armor and wield straight, flawless blades that
-                                                                    For the sake of preserving ancient knowledge and
+
 shine like the sun. Their mages master pure arcane energies,
-                                                                    guiding civilization, high elves (and those trained
+
 levitating with invisible force, striking with light rather than
-                                                                    in their ways) often serve other groups as advisors,
+
 wild flame, and eschewing the summoning of crude beasts
-                                                                    librarians, military officers, and teachers. Individual
+
 in favor of calling glorious celestials. Foreigners are kept
-                                                                    high elf adventurers often seek to recover or preserve
+
 to a minimum, and the corrupting influence of other elvish
-                                                                    some ancient treasure, and their tyrannical counter-
+
 cultures has been carved out from their lands like a cancer.
-                                                                    parts might usurp foreign institutions or consolidate
+
    The Shahalesti give unending praise to their leader, Lord
-                                                                    power for a war of unification.
+
 Shaaladel, who a century ago realized that aggressive displays
-                                                                       Characters raised in high elf culture share a
+
 of force were the only way to ensure that the growing Ragesian
-                                                                    variety of traits in common with one another.
+
 Empire would not see them as prey. The safety that lets the
-                                                                           Cunning Diplomat. You can always choose
+
 Shahalesti perfect their arts and refine their gracious society
-                                                                        to use Intelligence when making a Deception,
+
 was won with bloody purges, and now that the Taranesti and
-                                                                        Insight, Intimidation, or Persuasion check.
+
 Innenotdar elves are crushed, the Shahalesti have room to
-                                                                           High Elf Education. You are proficient in
+
 breathe and grow. Shaaladel’s councilors ensure that fear
-                                                                        Culture and one additional skill of your choice.
+
 of these old enemies never fades, so that the populace remains
-                                                                           High Elf Weapon Training. You have profi-
+
 vigilant against outside threats and always remembers that
-                                                                        ciency with rapiers and longswords.
+
 they owe everything to their glorious leader.
-                                                                           Magical Versatility. You know a cantrip of your
+
    But as Ragesia’s emperor grows old, the Shahalesti see
-                                                                        choice, which can be chosen from any spell list.
+
 an opportunity to bring their majestic light to the rest of
-                                                                        Your spellcasting ability score for this cantrip
+
 the world. Other nations might be inferior, but such is the
-                                                                        is Intelligence, Wisdom, or Charisma (which-
+
 magnanimity of Lord Shaaladel that he shall offer them
-                                                                        ever is highest).
+
 protection— as long as they offer him loyalty. Those who
-                                                                           Languages. You can speak, read, write, and
+
 will not submit will prove themselves impure, in need of
-                                                                        sign in Common, Elvish, and one other language.
+
 being cleansed.
+
+#### High Elf
+
+From seamless marble towers and brightly lit castles
+carved into mountainsides to modest cottages made
+grand with intricate style, high elf culture takes credit
+(sometimes incorrectly) for the magnificent architecture for which elves are known. Elvish architectural
+masterworks are remnants of a once vast high elf
+empire. While many such structures are maintained
+by high elves and those under their charge, far more
+lie abandoned, ruined, or claimed by invading forces.
+High elves live in the twilight of their golden age.
+
+Their past accomplishments bring high elves great
+pride that can manifest in arrogance, narcissism, and
+self-righteousness, but it can also become a drive
+towards intellectual leadership. Some high elves (and
+many of their followers) would love nothing more
+than to see themselves restored as world rulers.
+Others realize the new era calls for subtler forms of
+influence, and they entrench themselves in non-elf
+institutions to train outsiders in the ways of wisdom.
+For the sake of preserving ancient knowledge and
+guiding civilization, high elves (and those trained
+in their ways) often serve other groups as advisors,
+librarians, military officers, and teachers. Individual
+high elf adventurers often seek to recover or preserve
+some ancient treasure, and their tyrannical counterparts might usurp foreign institutions or consolidate
+power for a war of unification.
+
+Characters raised in high elf culture share a
+variety of traits in common with one another.
+       Cunning Diplomat. You can always choose
+    to use Intelligence when making a Deception,
+    Insight, Intimidation, or Persuasion check.
+       High Elf Education. You are proficient in
+    Culture and one additional skill of your choice.
+       High Elf Weapon Training. You have proficiency with rapiers and longswords.
+       Magical Versatility. You know a cantrip of your
+    choice, which can be chosen from any spell list.
+    Your spellcasting ability score for this cantrip
+    is Intelligence, Wisdom, or Charisma (whichever is highest).
+       Languages. You can speak, read, write, and
+    sign in Common, Elvish, and one other language.
 
 </section>
 
 <section class="multi-col" id="pg_59">
 
-Hill Dwarf                                                  Imperial
-Some dwarves never settle in underground kingdoms.          Great civilizations provide shelter and
-They live in surface communities, trading, learning,        comfort. As empires and kingdoms grow and
-and creating. Known as hill dwarves, they are               the corners of the map are filled in, the
-gregarious, friendly, and worldly.                          dangers and threats beyond the ever-ex-
-   No dwarves are more social and artistic than             panding borders can seem more distant and
-hill dwarves; after all, it’s easier to sell your goods     irrelevant. Safety is assured, the next meal is
-if people like you. While they don’t consider art to        never found wanting, and many living these
-be creation in the same sense as crafting something         sheltered existences do so confidently knowing
-from a forge, hill dwarves share a deep love for music,     that things will go on as normal, and that the
-poetry, theater, and literature. Many a song or play        days, weeks, and months will pass uneventfully
-about the rise and fall of mountain dwarf empires           to blur together into a humdrum life.
-was actually written by troupes of hill dwarves.              Many in the heart of a nation live quite
-Their live-and-let-live attitude makes their caravans       comfortably, and though there are always
-loud, flashy, and fun.                                      discrepancies in wealth and power even the
-   Hill dwarves frequently engage in fist fights to solve   near-destitute enjoy comforts and luxuries
-minor issues, and would much rather end the day             unheard of in distant colonies. Healing and
-with a black eye than risk making an enemy out of a         schooling, relatively safe streets at night, a law
-friend. They don’t harbor grudges and don’t expect          and order that generally works for them rather
-that others do so against them; curiously, other            than against them — all are taken for granted as
-dwarves sometimes have trouble trusting hill dwarves        a base living standard.
-because of their willingness to forgive and forget.           In the largest empires where one can travel
-   Characters raised in the hill dwarf culture share        for weeks without seeing a border, much of
+#### Hill Dwarf
+
+Some dwarves never settle in underground kingdoms.
+They live in surface communities, trading, learning,
+and creating. Known as hill dwarves, they are
+gregarious, friendly, and worldly.
+   No dwarves are more social and artistic than
+hill dwarves; after all, it’s easier to sell your goods
+if people like you. While they don’t consider art to
+be creation in the same sense as crafting something
+from a forge, hill dwarves share a deep love for music,
+poetry, theater, and literature. Many a song or play
+about the rise and fall of mountain dwarf empires
+was actually written by troupes of hill dwarves.
+Their live-and-let-live attitude makes their caravans
+loud, flashy, and fun.
+   Hill dwarves frequently engage in fist fights to solve
+minor issues, and would much rather end the day
+with a black eye than risk making an enemy out of a
+friend. They don’t harbor grudges and don’t expect
+that others do so against them; curiously, other
+dwarves sometimes have trouble trusting hill dwarves
+because of their willingness to forgive and forget.
+   Characters raised in the hill dwarf culture share
 a variety of traits in common with one another.
        Community Magic. You know the friends
     cantrip. Once you reach 3rd level, you can cast
-    charm person once per long rest. At 5th level,              Throughout the world are innumerable kingdoms and feudal
-    you can cast suggestion once per long rest. You             territories run by nobles and their appointees. You and your
-    don’t need material components for these spells,            family might be subjects of such a kingdom, brought up
-    and when casting them your spellcasting ability             to pledge absolute loyalty to the crown. Your sovereign
-    is Charisma.                                                commands your loyalty, but do they have your respect and
-       Friendly. You are proficient in either Deception         love? Some sovereigns are kind and wise — others are tyrants
-    or Persuasion.                                              and despots. Their morality has little to do with their
-       Wagoner. You are either proficient in either             popularity however, and a sovereign well-loved by some
-    Animal Handling or with land vehicles.                      may terrorize others.
-       Ways of the Land. You are proficient in Survival            Feudal subjects are commonly only fair-weather friends
-    and gain an expertise die on checks using it.               to their flag, sycophants who boast about their patriotism but
-       Languages. You can speak, read, write,                   are inwardly cowards. Some patriots wish to see the country
-    and sign Common, Dwarvish, and two                          succeed — under another ruler. Former loyalists range from
-    additional languages.                                       those merely disenchanted with the country to those who
-                                                                plot its downfall. Minority populations in the kingdom often
-                                                                live in ethnic enclaves and maintain most of their old culture.
-                                                                Last but not least are true believers —loyalists who would
-                                                                undergo any trial for the sake of king and country.
+    charm person once per long rest. At 5th level,
+    you can cast suggestion once per long rest. You
+    don’t need material components for these spells,
+    and when casting them your spellcasting ability
+    is Charisma.
+       Friendly. You are proficient in either Deception
+    or Persuasion.
+       Wagoner. You are either proficient in either
+    Animal Handling or with land vehicles.
+       Ways of the Land. You are proficient in Survival
+    and gain an expertise die on checks using it.
+       Languages. You can speak, read, write,
+    and sign Common, Dwarvish, and two
+    additional languages.
+
+#### Imperial
+
+Great civilizations provide shelter and
+comfort. As empires and kingdoms grow and
+the corners of the map are filled in, the
+dangers and threats beyond the ever-expanding borders can seem more distant and
+irrelevant. Safety is assured, the next meal is
+never found wanting, and many living these
+sheltered existences do so confidently knowing
+that things will go on as normal, and that the
+days, weeks, and months will pass uneventfully
+to blur together into a humdrum life.
+
+Many in the heart of a nation live quite
+comfortably, and though there are always
+discrepancies in wealth and power even the
+near-destitute enjoy comforts and luxuries
+unheard of in distant colonies. Healing and
+schooling, relatively safe streets at night, a law
+and order that generally works for them rather
+than against them — all are taken for granted as
+a base living standard.
+
+In the largest empires where one can travel
+for weeks without seeing a border, much of
+what goes on in the outside world fades into
+myth. Great winged fire-breathing lizards? Such
+things would surely be too heavy to fly. Undead
+horrors? Simple fairy tales told to scare children
+into behaving.
+  While humans are some of the most prolific
+empire builders, countless others hold the titles.
+There are dwarven holds so deep and vast that
+generations can live and die without seeing the sun,
+and elvish kingdoms so isolated from the outside
+world that even the multitudes of humanity have
+faded into myth. These pockets of safety and shelter
+can crop up anywhere there are strong forces and the
+determination to push danger outward, though those
+raised within are often woefully underprepared for
+what lies just outside their walls.
+  Characters raised in the imperial culture share a
+variety of traits in common with one another.
+
+     Conscript. All subjects of the crown must
+   register for the draft, but many go ahead and
+   serve in the guard. You are proficient with light
+   armor, spears, and light crossbows.
+     Learned Teachers. Those at the safe center
+   of empires often have privileged access to fine
+   teachers and the opportunity to follow their
+   interests. You know about the past, at least as
+   told by your people. You gain proficiency in
+   History and one other skill of your choice.
+     Local Healers. Citizens at the heart of a nation
+   often see more healers and clerics in a year than
+   a remote villager sees in a lifetime, and your
+   medical upkeep has made you resilient. Whenever your hit point maximum or one of your
+   ability scores would be reduced, it is reduced
+   by half as much instead (minimum 1).
+     Languages. You can speak, read, write, and
+   sign Common and one other language.
+
+    Throughout the world are innumerable kingdoms and feudal
+    territories run by nobles and their appointees. You and your
+    family might be subjects of such a kingdom, brought up
+    to pledge absolute loyalty to the crown. Your sovereign
+    commands your loyalty, but do they have your respect and
+    love? Some sovereigns are kind and wise — others are tyrants
+    and despots. Their morality has little to do with their
+    popularity however, and a sovereign well-loved by some
+    may terrorize others.
+       Feudal subjects are commonly only fair-weather friends
+    to their flag, sycophants who boast about their patriotism but
+    are inwardly cowards. Some patriots wish to see the country
+    succeed — under another ruler. Former loyalists range from
+    those merely disenchanted with the country to those who
+    plot its downfall. Minority populations in the kingdom often
+    live in ethnic enclaves and maintain most of their old culture.
+    Last but not least are true believers —loyalists who would
+    undergo any trial for the sake of king and country.
 
 </section>
 
 <section class="multi-col" id="pg_60">
 
-                                                                   what goes on in the outside world fades into
-                                                                   myth. Great winged fire-breathing lizards? Such
-                                                                   things would surely be too heavy to fly. Undead
-             Draconic Nations                                      horrors? Simple fairy tales told to scare children
-Dragons die. They may claim immortality and endless                into behaving.
-strength but time and circumstance can wear down even the            While humans are some of the most prolific
-mightiest creatures. Many are killed by rivals or the efforts      empire builders, countless others hold the titles.
-of heroes and armies, and some simply retreat to parts             There are dwarven holds so deep and vast that
-unknown, leaving behind leaderless dragonborn clans.               generations can live and die without seeing the sun,
-These “orphan clans” are viewed with a mixture of derision         and elvish kingdoms so isolated from the outside
-and pity. With no progenitor to lead them many simply              world that even the multitudes of humanity have
-disperse, made exiles and scattering to the winds. Others          faded into myth. These pockets of safety and shelter
-rally around and adopt their progenitor’s goals, though            can crop up anywhere there are strong forces and the
-they rarely hold true to those ideals and their interpretation     determination to push danger outward, though those
-becomes ever more distorted as generations pass.                   raised within are often woefully underprepared for
-   A few rare orphaned clans build a future for themselves         what lies just outside their walls.
-as a new nation, learning concepts like independence and             Characters raised in the imperial culture share a
-pride as they dream of prosperity and happiness for future         variety of traits in common with one another.
-generations. These humble nations begin as city-states but              Conscript. All subjects of the crown must
-some grow into world-class empires. Usually based around              register for the draft, but many go ahead and
-where their dragon once roosted, trap-filled caverns are              serve in the guard. You are proficient with light
-slowly replaced with storerooms and housing, mountaintop              armor, spears, and light crossbows.
-lairs growing to jostle with draconic spires and battlements.           Learned Teachers. Those at the safe center
-   Life within draconic nations is similar to life in most            of empires often have privileged access to fine
-populous cities, albeit with more fire breathing and scales.          teachers and the opportunity to follow their
-Commerce, agriculture, and especially metalwork flourish,             interests. You know about the past, at least as
-aided by workers’ natural resistances and internal bellows.           told by your people. You gain proficiency in
-Once a draconic nation is founded it is deluged with draconic         History and one other skill of your choice.
-exiles and entire orphaned clans seeking refuge, and within             Local Healers. Citizens at the heart of a nation
-a few generations the old customs and ideals of their                 often see more healers and clerics in a year than
-progenitors fade.                                                     a remote villager sees in a lifetime, and your
-   The resulting melting pot contains a multitude of draconic         medical upkeep has made you resilient. When-
-bloodlines, their devotion to progenitors shifted rather              ever your hit point maximum or one of your
-than erased. Draconic nationals tend to regard their nation           ability scores would be reduced, it is reduced
-as they once had the dragons that led them. No longer an              by half as much instead (minimum 1).
-orphaned clan, but a people with a cause and a clear direction!         Languages. You can speak, read, write, and
-Draconic nations are often filled with patriots and martyrs,          sign Common and one other language.
+#### Itinerant
+
+Some wanderers may not have grown up with a single
+place to call home. Their culture is a mix of many,
+allowing them to see things from different angles
+and perspectives. Always outsiders yet able to blend
+in with ease, such folks benefit from the wisdom of
+a wide range of peoples, customs, and places.
+  Characters raised as itinerants share a variety of
+traits in common with one another.
+
+             Draconic Nations
+Dragons die. They may claim immortality and endless
+strength but time and circumstance can wear down even the
+mightiest creatures. Many are killed by rivals or the efforts
+of heroes and armies, and some simply retreat to parts
+unknown, leaving behind leaderless dragonborn clans.
+These “orphan clans” are viewed with a mixture of derision
+and pity. With no progenitor to lead them many simply
+disperse, made exiles and scattering to the winds. Others
+rally around and adopt their progenitor’s goals, though
+they rarely hold true to those ideals and their interpretation
+becomes ever more distorted as generations pass.
+   A few rare orphaned clans build a future for themselves
+as a new nation, learning concepts like independence and
+pride as they dream of prosperity and happiness for future
+generations. These humble nations begin as city-states but
+some grow into world-class empires. Usually based around
+where their dragon once roosted, trap-filled caverns are
+slowly replaced with storerooms and housing, mountaintop
+lairs growing to jostle with draconic spires and battlements.
+   Life within draconic nations is similar to life in most
+populous cities, albeit with more fire breathing and scales.
+Commerce, agriculture, and especially metalwork flourish,
+aided by workers’ natural resistances and internal bellows.
+Once a draconic nation is founded it is deluged with draconic
+exiles and entire orphaned clans seeking refuge, and within
+a few generations the old customs and ideals of their
+progenitors fade.
+   The resulting melting pot contains a multitude of draconic
+bloodlines, their devotion to progenitors shifted rather
+than erased. Draconic nationals tend to regard their nation
+as they once had the dragons that led them. No longer an
+orphaned clan, but a people with a cause and a clear direction!
+Draconic nations are often filled with patriots and martyrs,
 loyal soldiers and earnest politicians who discover they’ll need
 this zeal—well placed or not—to defend themselves from
 other great dragons seeking to “retake these lost clans” back
-                                                                   Itinerant
-                                                                   Some wanderers may not have grown up with a single
-under a greater wing.                                              place to call home. Their culture is a mix of many,
-                                                                   allowing them to see things from different angles
-                                                                   and perspectives. Always outsiders yet able to blend
-                                                                   in with ease, such folks benefit from the wisdom of
-                                                                   a wide range of peoples, customs, and places.
-                                                                     Characters raised as itinerants share a variety of
-                                                                   traits in common with one another.
+under a greater wing.
 
 </section>
 
 <section class="multi-col" id="pg_61">
 
-  Blending In. You are used to blending into a             Survival, and when in an urban environ-
-new culture. You gain proficiency with the                 ment can roll Survival checks when using
-disguise kit.                                              Intimidation or Persuasion.
-  Conscientious Socializer. The first time you            Languages. You can speak, read, write, and
-interact with strangers in an unfamiliar land           sign Common and three additional languages.
+  Blending In. You are used to blending into a
+new culture. You gain proficiency with the
+disguise kit.
+  Conscientious Socializer. The first time you
+interact with strangers in an unfamiliar land
 or region, you gain an expertise die to the first
 Charisma check you make. This trait does not
 work on groups if at least one person in a
-                                                     Kithbáin Halfling
-                                                     In a forgotten corner of The Dreaming lies a terri-
-group knows you.                                     tory called the Twilight, a silent world perpetually
-  I Know Someone. You gain one additional            under the dim light of the setting sun. This place
-connection, which you can choose from any            is home to the kithbáin, or the twilight-touched,
-background other than your own.                      halflings who’ve lived for generations in half-light,
-  Many Cultures. You gain proficiency in Culture.    filling up its silence with the voices of ken. There is
-In addition, choose Intelligence or Wisdom. You      no sound in the Twilight but one’s own thoughts,
-gain an expertise die on ability checks using the    and after long enough, the thoughts of others.
-chosen ability score that are made to understand        Kithbáin clachan communities aren’t built as
-the social customs of, interact with, or recall      separate homes like halfling boroughs — there’s no
-knowledge about individuals, objects, or environ-    point. There’s no notion of secrets or privacy in the
-ments associated with any culture or society you     Twilight, not when the entire community’s inner
-have been surrounded by for a month or longer.       thoughts are broadcast for all to hear. The kithbáin
-  Motive and Reason. The reason why you have         live in a single communal structure, mentally
-a home away from home tells a unique life story.     connected and in constant silent conversation. Life
-Choose one of the following:                         in a clachan can be eerie, but it’s also open and
-     Homeland Seeker: Stories of a lost magical      honest. Lies, theft, crimes of passion — they’re
-   homeland are constantly on the minds of your      all pointless.
+
+
+group knows you.
+  I Know Someone. You gain one additional
+connection, which you can choose from any
+background other than your own.
+  Many Cultures. You gain proficiency in Culture.
+In addition, choose Intelligence or Wisdom. You
+gain an expertise die on ability checks using the
+chosen ability score that are made to understand
+the social customs of, interact with, or recall
+knowledge about individuals, objects, or environments associated with any culture or society you
+have been surrounded by for a month or longer.
+  Motive and Reason. The reason why you have
+a home away from home tells a unique life story.
+Choose one of the following:
+     Homeland Seeker: Stories of a lost magical
+   homeland are constantly on the minds of your
    community. Like many others, you have joined
    the effort to locate this place of legends. You
    gain proficiency in Arcana and History.
      Labor Migrant: You, or your ancestors,
    came in search of honest work or because
-   your skills were in demand. You are profi-
-   cient with a set of artisan’s tools and one
+   your skills were in demand. You are proficient with a set of artisan’s tools and one
    skill of your choice.
      Shadow Exile: You left your country under
    mysterious circumstances. Are you a wanted
@@ -4123,64 +5076,135 @@ Choose one of the following:                         in a clachan can be eerie, 
      Refugee: By great misfortune, you and
    many others left your homeland so that
    you might survive. You are proficient in
+       Survival, and when in an urban environment can roll Survival checks when using
+       Intimidation or Persuasion.
+      Languages. You can speak, read, write, and
+    sign Common and three additional languages.
+
+#### Kithbáin Halfling
+
+ In a forgotten corner of The Dreaming lies a territory called the Twilight, a silent world perpetually
+ under the dim light of the setting sun. This place
+ is home to the kithbáin, or the twilight-touched,
+ halflings who’ve lived for generations in half-light,
+ filling up its silence with the voices of ken. There is
+ no sound in the Twilight but one’s own thoughts,
+ and after long enough, the thoughts of others.
+    Kithbáin clachan communities aren’t built as
+ separate homes like halfling boroughs — there’s no
+ point. There’s no notion of secrets or privacy in the
+ Twilight, not when the entire community’s inner
+ thoughts are broadcast for all to hear. The kithbáin
+ live in a single communal structure, mentally
+ connected and in constant silent conversation. Life
+ in a clachan can be eerie, but it’s also open and
+ honest. Lies, theft, crimes of passion — they’re
+ all pointless.
 
 </section>
 
 <section class="multi-col" id="pg_62">
 
-                                                                       rely on sight when you, the target of your
-                                                                       attack, or whatever you are trying to perceive
-The Shaper was buried, tricked into a deep hollow made                 is in direct sunlight.
-their tomb by those trusted most. The Shaper wept, until                  The Ken. Once the voices of the ken fill your
-they felt a touch. A family of stoats at their feet, fearless and      ears they they never truly leave you. You can cast
-consoling. The Shaper asked, “How are living things here?              telepathic bond without the need for material
-They meant to sever me fully…” The stoats responded in                 components once per long rest.
-their simple tongue, “Weep not great Shaper, luckless we                  Without Secrets. Living with the ken amongst
-sought nought but a hollow from the rain. At least you’ll not          a clachan means living exposed and without
-be severed alone.” The Shaper reached out and said, “Not               secrets, intimately aware of the true meaning
-luckless little ones, least, never again. You brave kind things        of every spoken word and privy to those unsaid.
-who would console me as I wept, you’ve no claim on my                  You are proficient in Insight, and you gain an
-loathsome fate, and my work can live on yet.” The weakened             expertise die on checks made with it.
-Shaper worked, and the stoats were reshaped, given the gifts              Languages. You can speak, read, write, and
-of ken like those the Shaper had trusted. The Shaper gave a            sign Common, Halfling, and Sylvan.
+
+
+The Shaper was buried, tricked into a deep hollow made
+their tomb by those trusted most. The Shaper wept, until
+they felt a touch. A family of stoats at their feet, fearless and
+consoling. The Shaper asked, “How are living things here?
+They meant to sever me fully…” The stoats responded in
+their simple tongue, “Weep not great Shaper, luckless we
+sought nought but a hollow from the rain. At least you’ll not
+be severed alone.” The Shaper reached out and said, “Not
+luckless little ones, least, never again. You brave kind things
+who would console me as I wept, you’ve no claim on my
+loathsome fate, and my work can live on yet.” The weakened
+Shaper worked, and the stoats were reshaped, given the gifts
+of ken like those the Shaper had trusted. The Shaper gave a
 half measure in earnest, as only a half measure remained,
-and in dying breath thrust their halfling creation up through       Lone Wanderer
-the hallowed rock to the hills above. And halflings they            Even with the myriad of cultures present to choose
-would remain.                                                       from, there will always be those who prefer to march
-                         —Passage 12 from The Proem of Kin          to the beat of their own drum. A lone wanderer shirks
-                                                                    all connection to the cultures and communities
-                                                                    around them in favor of making their own path.
-                                                                    No two lone wanderers are alike, even those that
-          Clachan gates are unassuming things — a pair of           might share a heritage — they all have their own
-        trees twisted to an arch, the wicker door in an old         personal goals, superstitions, and traditions. Because
-        forgotten stone wall, a gap in the unworked natural         of this, lone wanderer culture is the most diverse
-        stone. Stepping through a clachan gate takes you to         as well as the most disjointed. You will never find
-        another world, and locks you out of the place you           communities that share this culture, but occasion-
-        left behind. Each gate leads to a different isolated        ally, when forced together, lone wanderers who can
-        pocket of the Twilight ringed by a border of terrible       manage to get along can form nomadic groups.
-        dead woods. Clachan gates are always open from                 Choosing this culture does not mean you forego
-        the Material Plane, but only open back towards it           having any personal connections, however. Lone
-        at celestial convergences. So when an outsider stum-        wanderers can have families, former mentors, or old
-        bles through they must choose between braving the           friends which may have influenced their decision to
-        woods and The Dreaming beyond or staying for                stake it out on their own, or that may make them
-        months (or even years) and becoming twilight-               regret it.
-        touched themself. Those that finally leave their               Characters raised as lone wanderers share a variety
-        clachan often find the material world harshly bright        of traits in common with one another.
-        and empty, severed from the thoughts of their fellows.            Culture of My Own. You have rejected other
-          Characters raised in the kithbáin halfling culture            cultures in favor of building your own. You gain
-        share a variety of traits in common with one another.           four skill or tool proficiencies of your choice.
-              Superior Darkvision. The range of your                      Heirloom. You carry a family or cultural
-            darkvision increases to 120 feet. If you didn’t             heirloom. Choose one weapon worth 100 gold
-            have darkvision already, you gain darkvision to             or less. You begin play with a masterwork
-            a range of 60 feet.                                         version of that weapon.
-              Sunlight Sensitivity. You have disadvantage                 Languages. You can speak, read, write, and
-            on attack rolls and on Perception checks that               sign Common and two additional languages.
+and in dying breath thrust their halfling creation up through
+the hallowed rock to the hills above. And halflings they
+would remain.
+                         —Passage 12 from The Proem of Kin
+
+
+
+          Clachan gates are unassuming things — a pair of
+        trees twisted to an arch, the wicker door in an old
+        forgotten stone wall, a gap in the unworked natural
+        stone. Stepping through a clachan gate takes you to
+        another world, and locks you out of the place you
+        left behind. Each gate leads to a different isolated
+        pocket of the Twilight ringed by a border of terrible
+        dead woods. Clachan gates are always open from
+        the Material Plane, but only open back towards it
+        at celestial convergences. So when an outsider stumbles through they must choose between braving the
+        woods and The Dreaming beyond or staying for
+        months (or even years) and becoming twilighttouched themself. Those that finally leave their
+        clachan often find the material world harshly bright
+        and empty, severed from the thoughts of their fellows.
+          Characters raised in the kithbáin halfling culture
+        share a variety of traits in common with one another.
+              Superior Darkvision. The range of your
+            darkvision increases to 120 feet. If you didn’t
+            have darkvision already, you gain darkvision to
+            a range of 60 feet.
+              Sunlight Sensitivity. You have disadvantage
+            on attack rolls and on Perception checks that
+
+   rely on sight when you, the target of your
+   attack, or whatever you are trying to perceive
+   is in direct sunlight.
+      The Ken. Once the voices of the ken fill your
+   ears they they never truly leave you. You can cast
+   telepathic bond without the need for material
+   components once per long rest.
+      Without Secrets. Living with the ken amongst
+   a clachan means living exposed and without
+   secrets, intimately aware of the true meaning
+   of every spoken word and privy to those unsaid.
+   You are proficient in Insight, and you gain an
+   expertise die on checks made with it.
+      Languages. You can speak, read, write, and
+   sign Common, Halfling, and Sylvan.
+
+#### Lone Wanderer
+
+Even with the myriad of cultures present to choose
+from, there will always be those who prefer to march
+to the beat of their own drum. A lone wanderer shirks
+all connection to the cultures and communities
+around them in favor of making their own path.
+No two lone wanderers are alike, even those that
+might share a heritage — they all have their own
+personal goals, superstitions, and traditions. Because
+of this, lone wanderer culture is the most diverse
+as well as the most disjointed. You will never find
+communities that share this culture, but occasionally, when forced together, lone wanderers who can
+manage to get along can form nomadic groups.
+   Choosing this culture does not mean you forego
+having any personal connections, however. Lone
+wanderers can have families, former mentors, or old
+friends which may have influenced their decision to
+stake it out on their own, or that may make them
+regret it.
+   Characters raised as lone wanderers share a variety
+of traits in common with one another.
+      Culture of My Own. You have rejected other
+    cultures in favor of building your own. You gain
+    four skill or tool proficiencies of your choice.
+      Heirloom. You carry a family or cultural
+    heirloom. Choose one weapon worth 100 gold
+    or less. You begin play with a masterwork
+    version of that weapon.
+      Languages. You can speak, read, write, and
+    sign Common and two additional languages.
 
 </section>
 
 <section class="multi-col" id="pg_63">
 
-Mountain Dwarf
+#### Mountain Dwarf
+
 When most people think of dwarves they think of
 mountain dwarves. Living in tall mountains or vast
 hills allows them easier access to useful minerals and
@@ -4200,126 +5224,197 @@ historical records. There is a saying: “The sky will
 drop before a mountain dwarf forgets a slight.”
 While these grudges can be kept for generations,
 the same is true for favors. If you help a mountain
-                                                              Languages. You can speak, read, write, and sign
+
 dwarf, you might not live to see the debt repaid —
-                                                             Common, Dwarvish, and one other language.
+
 but your descendants surely will.
   Having good weapons and armor is no use if
-you cannot utilize them. Mountain dwarves are all         Mustbairn Halfling
-trained in combat, which allows them to see their         Every denizen of a halfling borough has the odd
-work put to use — and to personally understand the        impulse to drop their trowels and dig into the soil
-importance of quality weapons and sturdy armor.           with their bare hands, rip off their stuffy clothes, and
-You can trust an armorsmith whose life depends on         shout at the sky. These urges are usually rejected
-their work.                                               out of hand, but the mustbairns know better.
-  Characters raised in the mountain dwarf culture           Halflings in mustbairn clans have rejected any
-share a variety of traits in common with one another.     notion of control and embraced their roles as children
-       Dwarven Weapon Training. You have                  of the soil: wardens of the earth but not its masters.
-    proficiency with the battleaxe, handaxe, light        Oddly, most mustbairn clans were founded more
-    hammer, and warhammer.                                recently than their “civilized” borough counter-
-       Dwarven Armor Training. You have proficiency       parts. Many are former boroughers themselves,
-    with light and medium armor.                          with tattered scraps of their suits or overalls worked
-       Heart of the Forge. You have resistance to         into their clan coverings.
-    fire damage. In addition, you gain proficiency          Each mustbairn clan begins with “the whisper,”
-    in Engineering.                                       a moment in which one or more halflings claim
-       Mountain Born. You’re acclimated to high           they hear the earth speaking to them. It whispers
-    and low altitudes, including elevations above         that life was not meant to grow in orderly rows:
-    20,000 feet or depths below 20,000 feet. You’re       why not let it grow as it will? It whispers that life
-    also naturally adapted to cold climates.              could be simple again: why not live as you will?
-       Stonecunning. Whenever you make a History          Whether it’s a madness or a divine call, many
-    check related to the origin of stonework, you are     boroughs have collapsed in the last few centuries,
-    considered proficient in the History skill and gain   abandoned and overgrown, lost to the whisper.
+you cannot utilize them. Mountain dwarves are all
+trained in combat, which allows them to see their
+work put to use — and to personally understand the
+importance of quality weapons and sturdy armor.
+You can trust an armorsmith whose life depends on
+their work.
+  Characters raised in the mountain dwarf culture
+share a variety of traits in common with one another.
+       Dwarven Weapon Training. You have
+    proficiency with the battleaxe, handaxe, light
+    hammer, and warhammer.
+       Dwarven Armor Training. You have proficiency
+    with light and medium armor.
+       Heart of the Forge. You have resistance to
+    fire damage. In addition, you gain proficiency
+    in Engineering.
+       Mountain Born. You’re acclimated to high
+    and low altitudes, including elevations above
+    20,000 feet or depths below 20,000 feet. You’re
+    also naturally adapted to cold climates.
+       Stonecunning. Whenever you make a History
+    check related to the origin of stonework, you are
+    considered proficient in the History skill and gain
     an expertise die.
+
+    Languages. You can speak, read, write, and sign
+   Common, Dwarvish, and one other language.
+
+#### Mustbairn Halfling
+
+Every denizen of a halfling borough has the odd
+impulse to drop their trowels and dig into the soil
+with their bare hands, rip off their stuffy clothes, and
+shout at the sky. These urges are usually rejected
+out of hand, but the mustbairns know better.
+  Halflings in mustbairn clans have rejected any
+notion of control and embraced their roles as children
+of the soil: wardens of the earth but not its masters.
+Oddly, most mustbairn clans were founded more
+recently than their “civilized” borough counterparts. Many are former boroughers themselves,
+with tattered scraps of their suits or overalls worked
+into their clan coverings.
+  Each mustbairn clan begins with “the whisper,”
+a moment in which one or more halflings claim
+they hear the earth speaking to them. It whispers
+that life was not meant to grow in orderly rows:
+why not let it grow as it will? It whispers that life
+could be simple again: why not live as you will?
+Whether it’s a madness or a divine call, many
+boroughs have collapsed in the last few centuries,
+abandoned and overgrown, lost to the whisper.
 
 </section>
 
 <section class="multi-col" id="pg_64">
 
-   While mustbairns may lose the trappings of                against, and have learned to live freely amongst
-civilization, they never lose their sense of commu-          nature. You have the Chaotic alignment for
-nity. A tribe of mustbairns shares what wisdoms              the purposes of any spell or ability that would
-the earth has taught them. Besides simply surviving          detect or effect Chaotic creatures. In addition,
-off the land, most mustbairn tribes feel led to              you gain proficiency in two of the following
-dismantle establishment and derail “progress”.               skills: Acrobatics, Animal Handling, Nature,
-It’s common for mustbairn tribes to storm sites of           Religion, or Survival.
-industry and devastate them before disappearing                Languages. You can speak, read, write, and
-back into the wilderness. They particularly seek out         sign Common, Halfling, and Terran.
+   While mustbairns may lose the trappings of
+civilization, they never lose their sense of community. A tribe of mustbairns shares what wisdoms
+the earth has taught them. Besides simply surviving
+off the land, most mustbairn tribes feel led to
+dismantle establishment and derail “progress”.
+It’s common for mustbairn tribes to storm sites of
+industry and devastate them before disappearing
+back into the wilderness. They particularly seek out
 and destroy mining operations that cut deeply into
 the earth. It’s not uncommon to see non-halflings
 alongside them, trying their best to listen to the
-                                                          Nomad
-                                                          There is no one nomadic culture. Most nomadic
-earth’s will.                                             groups migrate along plains and steppes, following
-   Characters raised in the mustbairn culture share       good weather and pasturage for their herd animals.
-a variety of traits in common with one another.           Some groups walk countless miles alongside their
-       Child of the Soil. You can feel the heartbeat of   cattle or seek peaceful travel, while others train
-    the soil through the soles of your feet. You ignore   steeds which are the envy of the world, or expect
-    difficult terrain caused by any form of earth or      every adult among them to raid the herds of rivals
-    soil, such as mud, or mountainous terrain. In         and defend their own. There are nomads that travel
-    addition, you know the druidcraft cantrip.            within other communities and those that live outside
-       Earthspeak. You can attempt to divine              the borders of settled lands but in either case nomads
-    the earth’s wisdom (as the augury spell) by           often find themselves in conflict with farmer folk,
-    submerging your feet or hands into mud or soil.       who desire the same lands that they use. The words
-    You can’t use this trait again until after you        “barbarians,” “savages,” and “hordes” are common
-    finish a long rest.                                   pejoratives used by townsfolk and cityfolk for their
-       Wild and Unshackled. Mustbairns have               itinerant land rivals.
-    embraced everything that law and order works             Nomadic groups are often close-knit, behaving
-                                                          much like a large family even when they aren’t
-                                                          actually related. They’re happy to accept strangers
-                                                          in their midst. The only qualifications are an ability
-                                                          to keep up with the group and an understanding of
-                                                          animals because they are among the most skilled
-                                                          animal handlers in the land. Whenever they can be
-                                                          swayed away from their group, they are often hired
-                                                          as animal trainers, drivers, or elite cavalry.
-                                                             Characters raised as nomads share a variety of
-                                                          traits in common with one another.
-                                                                Nature Minded. You are proficient in Animal
-                                                              Handling and Survival, and either Medicine,
-                                                              Nature, or Perception.
-                                                                On the Road Again. You are proficient with
-                                                              land vehicles and tinker’s tools. You can use
-                                                              tinker’s tools to repair a land vehicle you have
-                                                              travelled in for at least 1 month, and gain an
-                                                              expertise die on any checks made to do so.
-                                                              Additionally, you gain an expertise die on checks
-                                                              made to control or navigate a land vehicle.
+
+
+earth’s will.
+   Characters raised in the mustbairn culture share
+a variety of traits in common with one another.
+       Child of the Soil. You can feel the heartbeat of
+    the soil through the soles of your feet. You ignore
+    difficult terrain caused by any form of earth or
+    soil, such as mud, or mountainous terrain. In
+    addition, you know the druidcraft cantrip.
+       Earthspeak. You can attempt to divine
+    the earth’s wisdom (as the augury spell) by
+    submerging your feet or hands into mud or soil.
+    You can’t use this trait again until after you
+    finish a long rest.
+       Wild and Unshackled. Mustbairns have
+    embraced everything that law and order works
+
+   against, and have learned to live freely amongst
+   nature. You have the Chaotic alignment for
+   the purposes of any spell or ability that would
+   detect or effect Chaotic creatures. In addition,
+   you gain proficiency in two of the following
+   skills: Acrobatics, Animal Handling, Nature,
+   Religion, or Survival.
+     Languages. You can speak, read, write, and
+   sign Common, Halfling, and Terran.
+
+#### Nomad
+
+There is no one nomadic culture. Most nomadic
+groups migrate along plains and steppes, following
+good weather and pasturage for their herd animals.
+Some groups walk countless miles alongside their
+cattle or seek peaceful travel, while others train
+steeds which are the envy of the world, or expect
+every adult among them to raid the herds of rivals
+and defend their own. There are nomads that travel
+within other communities and those that live outside
+the borders of settled lands but in either case nomads
+often find themselves in conflict with farmer folk,
+who desire the same lands that they use. The words
+“barbarians,” “savages,” and “hordes” are common
+pejoratives used by townsfolk and cityfolk for their
+itinerant land rivals.
+   Nomadic groups are often close-knit, behaving
+much like a large family even when they aren’t
+actually related. They’re happy to accept strangers
+in their midst. The only qualifications are an ability
+to keep up with the group and an understanding of
+animals because they are among the most skilled
+animal handlers in the land. Whenever they can be
+swayed away from their group, they are often hired
+as animal trainers, drivers, or elite cavalry.
+   Characters raised as nomads share a variety of
+traits in common with one another.
+      Nature Minded. You are proficient in Animal
+    Handling and Survival, and either Medicine,
+    Nature, or Perception.
+      On the Road Again. You are proficient with
+    land vehicles and tinker’s tools. You can use
+    tinker’s tools to repair a land vehicle you have
+    travelled in for at least 1 month, and gain an
+    expertise die on any checks made to do so.
+    Additionally, you gain an expertise die on checks
+    made to control or navigate a land vehicle.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </section>
 
 <section class="multi-col" id="pg_65">
 
-     Sense Weather. After observing an outside area           other than those you consider allies. In addition,
-   for 1 minute, you can predict the weather within           the first time a hidden creature enters the fortified
-   the next 24 hours. You cannot foresee magical              area, it makes a Dexterity saving throw (DC 8 +
-   changes, but you can use an action to make an              your Wisdom modifier + your proficiency bonus).
-   Insight or Perception check to notice them.                On a failed save, the creature inadvertently makes
-     Languages. You can speak, read, write, and               loud noises and is no longer hidden.
-   sign Common and two additional languages.                     Frontier Survival. You are proficient in the
-                                                              Insight and Survival skills.
-Settler                                                          Strange Forager. You gain an expertise die
-                                                              on any check made to determine if something
+     Sense Weather. After observing an outside area
+   for 1 minute, you can predict the weather within
+   the next 24 hours. You cannot foresee magical
+   changes, but you can use an action to make an
+   Insight or Perception check to notice them.
+     Languages. You can speak, read, write, and
+   sign Common and two additional languages.
+
+#### Settler
+
 Settlers live at the farthest reaches of their empire,
-upon shores their nation’s tendrils have not quite            is poisonous.
-fully grasped. They live alone or in communities                 Languages. You can speak, read, write, and
-on the frontier, land that not long ago was merely            sign Common, and two additional languages.
+upon shores their nation’s tendrils have not quite
+fully grasped. They live alone or in communities
+on the frontier, land that not long ago was merely
 empty space on the map — though those already
-living there rarely see it that way.                       Shadow Elf
-   Settlers may claim land they’ve found to be unin-       Whereas most elf cultures focus on light and the
-habited, but it’s rare for any region even remotely        immanence of life, the shadow elves — also known
-livable to be truly unclaimed. Armies or disasters         as dark elves or drow — contemplate the nature of
-may have swept those previous inhabitants away, or         death and destruction, and they draw inspiration
-they might be right across the hastily crafted walls,      and comfort from the darkness. Although other
-wondering what these strange newcomers are up              elf cultures often consider them heretical, shadow
-to. It’s a life of conflict, either fighting against the   elves are creatures of twilight, and it is only natural
-elements or rival claims on the same patch of land.        that some turn towards the day and others towards
-But they shoulder their burdens and fight their            the night. The traditional shadow elf religion is to
-fights anyway, always working towards a promise of         worship the elvish moon god, although there are
-a brighter future. A settler has the chance to carve       also animistic traditions which venerate creatures
+living there rarely see it that way.
+   Settlers may claim land they’ve found to be uninhabited, but it’s rare for any region even remotely
+livable to be truly unclaimed. Armies or disasters
+may have swept those previous inhabitants away, or
+they might be right across the hastily crafted walls,
+wondering what these strange newcomers are up
+to. It’s a life of conflict, either fighting against the
+elements or rival claims on the same patch of land.
+But they shoulder their burdens and fight their
+fights anyway, always working towards a promise of
+a brighter future. A settler has the chance to carve
 out a piece of the world to call their own. Often the
 opportunities are slim back home, and the chance
 to forge one’s own destiny is all it takes.
-   Ambition often drives settlers towards coloniza-
-tion. Settlers of all shapes and sizes can leave their
+   Ambition often drives settlers towards colonization. Settlers of all shapes and sizes can leave their
 homeland in search of fortune and independence,
 to varying degrees of success. Some settlers thrive
 while whole colonies go quiet and disappear. While
@@ -4337,300 +5432,546 @@ variety of traits in common with one another.
     the ground in a 60-foot radius area around you
     is considered difficult terrain for any creatures
 
+   other than those you consider allies. In addition,
+   the first time a hidden creature enters the fortified
+   area, it makes a Dexterity saving throw (DC 8 +
+   your Wisdom modifier + your proficiency bonus).
+   On a failed save, the creature inadvertently makes
+   loud noises and is no longer hidden.
+      Frontier Survival. You are proficient in the
+   Insight and Survival skills.
+      Strange Forager. You gain an expertise die
+   on any check made to determine if something
+   is poisonous.
+      Languages. You can speak, read, write, and
+   sign Common, and two additional languages.
+
+#### Shadow Elf
+
+Whereas most elf cultures focus on light and the
+immanence of life, the shadow elves — also known
+as dark elves or drow — contemplate the nature of
+death and destruction, and they draw inspiration
+and comfort from the darkness. Although other
+elf cultures often consider them heretical, shadow
+elves are creatures of twilight, and it is only natural
+that some turn towards the day and others towards
+the night. The traditional shadow elf religion is to
+worship the elvish moon god, although there are
+also animistic traditions which venerate creatures
+
 </section>
 
 <section class="multi-col" id="pg_66">
 
-       favored by assassins (such as scorpions, snakes,            Characters raised in the shadow elf culture share
-       spiders, and even the undead). Shadow elves do not        a variety of traits in common with one another.
-       view the darkness as being inherently evil, although           Superior Darkvision. The range of your
-       they recognize that the most vile monsters do prefer         darkvision increases to 120 feet. If you didn’t
-       the darkness — for shadow elves, it provides forms           have darkvision already, you gain darkvision to
-       of freedom and wisdom which are unavailable in               a range of 60 feet.
-       the oppressive light.                                          Shadow Elf Weapon Training. You have
-          Shadow elves tend to live in places which normally        proficiency with rapiers and hand crossbows.
-       strike fear into the hearts of other mortals such as           Shadow Lore. You know a cantrip: either
-       deserts, scorched lands near a volcano, haunted              dancing lights or minor illusion. Once you reach
-       territories, notorious slums, and underground caverns.       3rd level, you can cast faerie fire once per long
-       This is partially intentional because these places are       rest. At 5th level, you can cast darkness once
-       ideal for contemplating destruction, but the “choice”        per long rest. You don’t need material compo-
-       is also often the result of ostracization and banish-        nents for these spells, and when casting them
-       ment by would-be neighbors.                                  your spellcasting ability is Intelligence, Wisdom,
-          Of all elvish cultures, shadow elves are the most         or Charisma (whichever is highest).
-       likely to offer their services to other peoples. They          Languages. You can speak, read, write, and
-       and people trained in their ways make some of the            sign Common, Elvish, and Undercommon.
+       favored by assassins (such as scorpions, snakes,
+       spiders, and even the undead). Shadow elves do not
+       view the darkness as being inherently evil, although
+       they recognize that the most vile monsters do prefer
+       the darkness — for shadow elves, it provides forms
+       of freedom and wisdom which are unavailable in
+       the oppressive light.
+          Shadow elves tend to live in places which normally
+       strike fear into the hearts of other mortals such as
+       deserts, scorched lands near a volcano, haunted
+       territories, notorious slums, and underground caverns.
+       This is partially intentional because these places are
+       ideal for contemplating destruction, but the “choice”
+       is also often the result of ostracization and banishment by would-be neighbors.
+          Of all elvish cultures, shadow elves are the most
+       likely to offer their services to other peoples. They
+       and people trained in their ways make some of the
        most cunning assassins, advisors, mercenaries, and
        spies — and having such a person in one’s entourage
        is often a mark of pride among the rich and famous.
-                                                                 Steamforged
-                                                                 In a world where magic abounds and the need for
-                                                                 mechanical wizardry is minimal, there are still some
-                                                                 brave minds who believe in experimentation, knowl-
-                                                                 edge, and reason. One such people are the so-called
+
+
+
+
+
 In the Zeitgeist setting the innovative nation of Danor
-                                                                 steamforged — talented engineers who value science
+
 was founded on ideals of reason and science. Five centuries
-                                                                 and social progress. Steamforged lands are usually
+
 ago this region held the capital of a theocracy known as the
-                                                                 the most technologically advanced in a region,
+
 Clergy until one of that faith’s holy wars led to a magical
-                                                                 pioneering mechanical devices that range from
+
 disaster. A curse befell the religion’s hierarchs, turning
-                                                                 gas lamps to flintlock pistols and steam trains.
+
 them into tieflings, and magic failed throughout the land.
-                                                                   Steamforged societies can today be found all
+
 Forsaken by the gods, civilization crumbled, but it was reborn
-                                                                 over the world. For some, it is a natural evolution
+
 from the ashes with a new fire of industry.
-                                                                 of learning and technology; for others, their culture
+
    The descendants of those tieflings now lead the upper
-                                                                 originates in lands of dead magic. As a people of
+
 class of Danor, and spur its innovation in technology.
-                                                                 science they reject superstition and do not feel much
+
 Without magic the nation turned to steam engines and
-                                                                 personal need for religion or faith. In fact, there is
+
 alchemical firearms. Factories produced wealth and
-                                                                 considerable resentment against magic and religion,
+
 prosperity faster than the old ways of the other nations,
-                                                                 which they believe provoke prejudice and stymie
+
 and over the course of several wars Danor seized islands
-                                                                 the love of learning. That’s not to say that steam-
+
 in the nearby Yerasol Archipelago where it could begin to
-                                                                 forged can’t embrace individual faith, but most
+
 experiment with arcanotechnology.
-                                                                 prefer to move on from old institutions, and look
+
    Danor’s tiefling leadership are seen as refined and few can
-                                                                 towards the leaders of scholarship and industry for
+
 criticize the prowess of its war academies, the efficiency of
-                                                                 guidance. They value education as the right of all
+
 its railroads, or the cleverness of its spycraft. Though other
-                                                                 people regardless of any social rank, and in steam-
+
 nations have begun to catch up and copy its industrial and
-                                                                 forged cities the government-funded schools are
+
 arctech inventions, this steam-powered nation is seen by
-                                                                 open to everyone — even foreigners. Public educa-
-many as steering the course of the new age.                      tion is essential for advancing science, commerce,
-                                                                 and democratic governance, all of which steam-
-                                                                 forged value.
+
+many as steering the course of the new age.
+
+  Characters raised in the shadow elf culture share
+a variety of traits in common with one another.
+     Superior Darkvision. The range of your
+   darkvision increases to 120 feet. If you didn’t
+   have darkvision already, you gain darkvision to
+   a range of 60 feet.
+     Shadow Elf Weapon Training. You have
+   proficiency with rapiers and hand crossbows.
+     Shadow Lore. You know a cantrip: either
+   dancing lights or minor illusion. Once you reach
+   3rd level, you can cast faerie fire once per long
+   rest. At 5th level, you can cast darkness once
+   per long rest. You don’t need material components for these spells, and when casting them
+   your spellcasting ability is Intelligence, Wisdom,
+   or Charisma (whichever is highest).
+     Languages. You can speak, read, write, and
+   sign Common, Elvish, and Undercommon.
+
+#### Steamforged
+
+In a world where magic abounds and the need for
+mechanical wizardry is minimal, there are still some
+brave minds who believe in experimentation, knowledge, and reason. One such people are the so-called
+steamforged — talented engineers who value science
+and social progress. Steamforged lands are usually
+the most technologically advanced in a region,
+pioneering mechanical devices that range from
+gas lamps to flintlock pistols and steam trains.
+  Steamforged societies can today be found all
+over the world. For some, it is a natural evolution
+of learning and technology; for others, their culture
+originates in lands of dead magic. As a people of
+science they reject superstition and do not feel much
+personal need for religion or faith. In fact, there is
+considerable resentment against magic and religion,
+which they believe provoke prejudice and stymie
+the love of learning. That’s not to say that steamforged can’t embrace individual faith, but most
+prefer to move on from old institutions, and look
+towards the leaders of scholarship and industry for
+guidance. They value education as the right of all
+people regardless of any social rank, and in steamforged cities the government-funded schools are
+open to everyone — even foreigners. Public education is essential for advancing science, commerce,
+and democratic governance, all of which steamforged value.
 
 </section>
 
 <section class="multi-col" id="pg_67">
 
-                                                              Languages. You can speak, read, write, and
-                                                            sign in Common and one other language.
 
-                                                         Stoic Orc
-                                                         There are some responsibilities even among orcs that
-                                                         require a cool head and tempered disposition. The
-                                                         most sacred places in orcish lore are called “stoic
-                                                         landings”, places where heroes rose or fell, or where
-                                                         gods wept or laughed. These stoic landings demand
-                                                         reverence, rite, tradition, and rituals to be observed
-                                                         and carried out faithfully. As many orcs lack the
-                                                         patience needed, the ancient orcish shamans found
-                                                         a solution: a rite called “the quelling.”
-                                                            Adolescent orcs take up the quelling rite by
-                                                         tattooing sacred symbols at strategic points of their
-                                                         body to block energy and then imbibing a secret
-                                                         herbal concoction known only as “quell.” Once the
-                                                         rite is complete the young orc is reborn a “stoic”,
-  Steamforged can expect a polarized response as         bereft of passion and utterly focused on the tasks at
-they travel through other countries. When steam-
-                                                         hand. Stoics are regarded as highly as any priest or
-forged abjure faith in the gods it raises suspicion in
-                                                         shaman, honored for sacrificing the passions and
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Steamforged can expect a polarized response as
+they travel through other countries. When steamforged abjure faith in the gods it raises suspicion in
+
 people unfamiliar with their philosophy. Pious folk
-                                                         joys of orcish existence to better serve the people.
+
 worry that nonbelievers anger the gods and spirits.
-                                                            The quelling ritual is not without risk, as a rare
+
 Magic users worry they may catch some antimagic
-                                                         few who undergo it have the opposite reaction. The
+
 disease from people raised in a dead magic zone.
-                                                         subject’s emotions are increased tenfold, converting
+
 But in all communities, there’s at least someone
-who finds steamforged folk fascinating for their         them into little more than beasts that are bereft
-novelty and forward-thinking.                            of thought and enslaved by their feelings. These
-  Characters raised in the steamforged culture share     unfortunate souls tend to run off screaming into
-a variety of traits in common with one another.          the wilderness, and cautious stories of the “dire
-     Mind Like a Steel Trap. You have proficiency        orcs” are told around campfires far and wide.
-   in either History, Investigation, or Nature, and         It is not only orcs who take up the stoic mantle.
-   you gain an expertise die on checks made using        For the traumatized, the brokenhearted, those
-   the chosen skill.                                     beaten and battered by wars and hardships, years
-     Tech Savvy. You have proficiency with tinker’s      of emotionlessness can seem like a lifeline. Gray-
-   tools and Engineering, plus one other artisan’s       robed humans, dwarves, elves, and any number of
-   tool of your choice.                                  non-orc stoics stride along the stoic landings keeping
-     War Scholar. Even combat is a scholarly disci-      the fires lit, untroubled with the lives they had before.
-   pline for your people. Choose one of the following:      The quelling rite is not perfect and all stoics
-         Student of Martial Arts: When you replace       eventually go through what they call “the reawak-
-       an attack or use an action to Disarm, Grapple,    ening”. It can take decades, but the old emotions
-       Overrun, Shove, or Tumble, you gain an            and passions slowly and often painfully reemerge.
-       expertise die.                                    Reawoken stoics are blessed reverently but are
-         Student of Martial Science: Choose one 1st      ultimately sent away. The quelling cannot be
-       degree combat maneuver from any tradition.        repeated, and even if it could, they’ve done their
-       You can use this combat maneuver once             service and will be welcomed back into their tribes
-       without spending exertion. You can’t use it       like wounded warriors, left to nurse emotional
-       again until you finish a short or long rest.      scars untreated for decades.
+who finds steamforged folk fascinating for their
+novelty and forward-thinking.
+  Characters raised in the steamforged culture share
+a variety of traits in common with one another.
+     Mind Like a Steel Trap. You have proficiency
+   in either History, Investigation, or Nature, and
+   you gain an expertise die on checks made using
+   the chosen skill.
+     Tech Savvy. You have proficiency with tinker’s
+   tools and Engineering, plus one other artisan’s
+   tool of your choice.
+     War Scholar. Even combat is a scholarly discipline for your people. Choose one of the following:
+         Student of Martial Arts: When you replace
+       an attack or use an action to Disarm, Grapple,
+       Overrun, Shove, or Tumble, you gain an
+       expertise die.
+         Student of Martial Science: Choose one 1st
+       degree combat maneuver from any tradition.
+       You can use this combat maneuver once
+       without spending exertion. You can’t use it
+       again until you finish a short or long rest.
+
+     Languages. You can speak, read, write, and
+   sign in Common and one other language.
+
+#### Stoic Orc
+
+There are some responsibilities even among orcs that
+require a cool head and tempered disposition. The
+most sacred places in orcish lore are called “stoic
+landings”, places where heroes rose or fell, or where
+gods wept or laughed. These stoic landings demand
+reverence, rite, tradition, and rituals to be observed
+and carried out faithfully. As many orcs lack the
+patience needed, the ancient orcish shamans found
+a solution: a rite called “the quelling.”
+   Adolescent orcs take up the quelling rite by
+tattooing sacred symbols at strategic points of their
+body to block energy and then imbibing a secret
+herbal concoction known only as “quell.” Once the
+rite is complete the young orc is reborn a “stoic”,
+bereft of passion and utterly focused on the tasks at
+hand. Stoics are regarded as highly as any priest or
+shaman, honored for sacrificing the passions and
+joys of orcish existence to better serve the people.
+   The quelling ritual is not without risk, as a rare
+few who undergo it have the opposite reaction. The
+subject’s emotions are increased tenfold, converting
+them into little more than beasts that are bereft
+of thought and enslaved by their feelings. These
+unfortunate souls tend to run off screaming into
+the wilderness, and cautious stories of the “dire
+orcs” are told around campfires far and wide.
+   It is not only orcs who take up the stoic mantle.
+For the traumatized, the brokenhearted, those
+beaten and battered by wars and hardships, years
+of emotionlessness can seem like a lifeline. Grayrobed humans, dwarves, elves, and any number of
+non-orc stoics stride along the stoic landings keeping
+the fires lit, untroubled with the lives they had before.
+   The quelling rite is not perfect and all stoics
+eventually go through what they call “the reawakening”. It can take decades, but the old emotions
+and passions slowly and often painfully reemerge.
+Reawoken stoics are blessed reverently but are
+ultimately sent away. The quelling cannot be
+repeated, and even if it could, they’ve done their
+service and will be welcomed back into their tribes
+like wounded warriors, left to nurse emotional
+scars untreated for decades.
 
 </section>
 
 <section class="multi-col" id="pg_68">
 
-  Characters raised in the stoic culture share a               Natural Survivalist. You gain proficiency
-variety of traits in common with one another.               in Survival.
-     Clarity of Mind. You have advantage on                    Temporary Expert. You pick up new skills
-   saving throws made to resist being charmed               quickly. Each time you gain a level, you may
-   or frightened.                                           choose to lose proficiency in one skill or tool and
-     Stoic Traditions. The stoic landings have              gain proficiency in a different skill or tool in its
-   much to teach and you had the patience to                place. You cannot trade a skill proficiency for a
-   learn. You gain proficiency in one of the                tool proficiency, and vice versa.
-   following skills: Arcana, History, Insight,                 Versatile Crafter. You may spend 4 hours
-   Medicine, Nature, or Religion.                           between long rests crafting one non-metal tool
-     Ritualistic Focus. Many of the stoic rituals           or simple weapon, or five pieces of ammuni-
-   you learned have broader arcane applications.            tion, provided you have access to the materials
-   You know two 1st-level spells of your choice.            needed and the final cost of the items does not
-   These spells must have the ritual tag and you            exceed 5 gold.
-   may only cast them as rituals. Wisdom is your               Languages. You can speak, read, write, and
-   spellcasting ability for these spells. In addition,      sign Common and one other language.
+  Characters raised in the stoic culture share a
+variety of traits in common with one another.
+     Clarity of Mind. You have advantage on
+   saving throws made to resist being charmed
+   or frightened.
+     Stoic Traditions. The stoic landings have
+   much to teach and you had the patience to
+   learn. You gain proficiency in one of the
+   following skills: Arcana, History, Insight,
+   Medicine, Nature, or Religion.
+     Ritualistic Focus. Many of the stoic rituals
+   you learned have broader arcane applications.
+   You know two 1st-level spells of your choice.
+   These spells must have the ritual tag and you
+   may only cast them as rituals. Wisdom is your
+   spellcasting ability for these spells. In addition,
    you may cast other spells you learn as rituals if
    those spells have the ritual tag.
      Languages. You can speak, read, write, and
-                                                         Stout Halfling
-                                                         With their warm hearths, verdant greenery, and low
-   sign Common and Orc.                                  ceilings it is little surprise that boroughs (consisting
-                                                         of many individual burrows) are the hearts of halfling
-Stoneworthy                                              communities across the world. Halflings prefer to
-Civilizations can thrive without developing              carve their homes from low hills, shoring up the
-metallurgy, either by choice or because they live        earth as natural protection against the elements.
-in stone-age cultures. Those from such societies         Yet boroughs are more than a single halfling’s
-are known as the stoneworthy. They are often             home — they’re communities of dozens, sometimes
-adaptable and tenacious, with skills well-suited         hundreds of halflings whose homes dot entire hill-
-for adventuring.                                         sides or rolling hilly plains.
-  Characters raised in the stoneworthy culture share        Living in a borough means living close to the soil.
-a variety of traits in common with one another.          It’s rare for any stout halfling to go through a day
-      Focused Patience. Once between long rests,         without planting, weeding, tilling, or harvesting
-   you can do one of the following:                      something. Not all boroughs start out amongst
-         Concentrate: You gain an expertise die on       lush grasses or good loamy soil, but they all end up
-       a Constitution saving throw made to main-         that way. These boroughers usually create such an
-       tain concentration.                               abundance of food that they often grow paunchy,
-         Persist: You may reattempt a failed ability     earning the term “stout halflings’’ from their peers.
-       check.                                            Stout halflings are such fine stewards of the land
-   Natural Barterer. You are used to handling            that most conquering armies simply let boroughs
-   transactions without currency, and can                go about their business in exchange for crop taxes.
-   appraise the relative worth of many items.            History often marches on around them, and the
-   When bartering, haggling, or negotiating an           only change in the borough’s day-to-day life is which
-   exchange of goods, you gain an expertise die          soldiers collect the turnips.
-   on Intimidation and Persuasion checks, and               While world events rarely bother a stout halfling,
-   you may always choose which ability score to          local events like who won the last preserves contest
-   use for these rolls (Intelligence, Wisdom, or         often do. A borough community is a constant buzz
-   Charisma).                                            of birthdays, fairs, holidays, and any other excuse
-                                                         to live life to the fullest and then gossip about it
+
+
+   sign Common and Orc.
+
+#### Stoneworthy
+
+Civilizations can thrive without developing
+metallurgy, either by choice or because they live
+in stone-age cultures. Those from such societies
+are known as the stoneworthy. They are often
+adaptable and tenacious, with skills well-suited
+for adventuring.
+  Characters raised in the stoneworthy culture share
+a variety of traits in common with one another.
+      Focused Patience. Once between long rests,
+   you can do one of the following:
+         Concentrate: You gain an expertise die on
+       a Constitution saving throw made to maintain concentration.
+         Persist: You may reattempt a failed ability
+       check.
+   Natural Barterer. You are used to handling
+   transactions without currency, and can
+   appraise the relative worth of many items.
+   When bartering, haggling, or negotiating an
+   exchange of goods, you gain an expertise die
+   on Intimidation and Persuasion checks, and
+   you may always choose which ability score to
+   use for these rolls (Intelligence, Wisdom, or
+   Charisma).
+
+      Natural Survivalist. You gain proficiency
+   in Survival.
+      Temporary Expert. You pick up new skills
+   quickly. Each time you gain a level, you may
+   choose to lose proficiency in one skill or tool and
+   gain proficiency in a different skill or tool in its
+   place. You cannot trade a skill proficiency for a
+   tool proficiency, and vice versa.
+      Versatile Crafter. You may spend 4 hours
+   between long rests crafting one non-metal tool
+   or simple weapon, or five pieces of ammunition, provided you have access to the materials
+   needed and the final cost of the items does not
+   exceed 5 gold.
+      Languages. You can speak, read, write, and
+   sign Common and one other language.
+
+#### Stout Halfling
+
+With their warm hearths, verdant greenery, and low
+ceilings it is little surprise that boroughs (consisting
+of many individual burrows) are the hearts of halfling
+communities across the world. Halflings prefer to
+carve their homes from low hills, shoring up the
+earth as natural protection against the elements.
+Yet boroughs are more than a single halfling’s
+home — they’re communities of dozens, sometimes
+hundreds of halflings whose homes dot entire hillsides or rolling hilly plains.
+   Living in a borough means living close to the soil.
+It’s rare for any stout halfling to go through a day
+without planting, weeding, tilling, or harvesting
+something. Not all boroughs start out amongst
+lush grasses or good loamy soil, but they all end up
+that way. These boroughers usually create such an
+abundance of food that they often grow paunchy,
+earning the term “stout halflings’’ from their peers.
+Stout halflings are such fine stewards of the land
+that most conquering armies simply let boroughs
+go about their business in exchange for crop taxes.
+History often marches on around them, and the
+only change in the borough’s day-to-day life is which
+soldiers collect the turnips.
+   While world events rarely bother a stout halfling,
+local events like who won the last preserves contest
+often do. A borough community is a constant buzz
+of birthdays, fairs, holidays, and any other excuse
+to live life to the fullest and then gossip about it
 
 </section>
 
 <section class="multi-col" id="pg_69">
 
-the following morning. Gleeful whispers about who             past events you took part in by first checking
-said and did what at yesterday’s social occasion can          your journals.
-provide even more fun than the event itself.                    Languages. You can speak, read, write, and
-   It’s not only halflings that enjoy this way of life        sign Common, Halfling, and one other language.
+the following morning. Gleeful whispers about who
+said and did what at yesterday’s social occasion can
+provide even more fun than the event itself.
+   It’s not only halflings that enjoy this way of life
 either —when outsiders are shown the warm halfling
 hospitality, oftentimes they don’t want to leave. These
 so-called “tall fellows” dig out homes of their own,
-                                                           Tinker Gnome
-                                                           Gnomes are known for their unique brand of
-albeit with higher ceilings, and are welcomed into         creativity which often leads to the advancement
-the borough community with open arms.                      of both magic and technology. Non-gnomes that
-   Characters raised in the stout halfling culture share   immerse themselves in this culture struggle to reach
-a variety of traits in common with one another.            the level of craftsmanship achieved by their gnomish
-       Borough Cooking. Whenever you begin a               counterparts, but can learn to match it with enough
-    short rest, you and up to 6 allies can each            dedication and hard work. There is rarely rivalry
-    consume 1 Supply to partake in your borough            inside of tinker gnome communities and it’s not
-    cooking, gaining 1d6 temporary hit points.             uncommon for tinkers to help even a direct compet-
-       Home Gardening. You gain proficiency in             itor perfect a new product — though there are no
-    either Animal Handling or Nature.                      promises that they won’t steal the plans for them-
-       Memoirist. You gain proficiency with calligra-      selves afterwards.
-    pher’s supplies. In addition, you gain an expertise       Characters raised in the tinker gnome culture share
-    die on Intelligence checks to recall details about     a variety of traits in common with one another.
-                                                                 Cunning Creative. You gain proficiency with
-                                                               tinker’s tools, Engineering, and either Arcana or
-                                                               History. You gain an expertise die whenever you
-                                                               use them to make a check related to alchemical,
-                                                               magical, or technological items.
-                                                                 You can spend 1 hour and 10 gold worth of
-                                                               materials to build a variety of useful tools, all
-                                                               detailed below. Each device has an AC of 5 and
-                                                               1 hit point, and ceases to function after 24 hours
-                                                               or whenever you choose to dismantle it. An hour
-                                                               can be spent repairing a device that has ceased
-                                                               to function. You can have up to three of the
-                                                               following devices active at one time:
-                                                                      Audiophone: When started, this device
-                                                                   plays a pre-recorded sound at a moderate
-                                                                   volume. The device stops playing when it
-                                                                   reaches the end of the recording, or when
-                                                                   shut off. You can use your action to record
-                                                                   any 1 minute of audio, and can use a bonus
-                                                                   action to start and shut off the device.
-                                                                      Clockwork Figure: This figure can be a Tiny
-                                                                   animal, monster, or even a humanoid. When
-                                                                   placed on the ground, you can use a bonus
-                                                                   action to direct the figure to march up to 10
-                                                                   feet in a direction of your choice. You can
-                                                                   choose to have the figure make a noise that
-                                                                   is appropriate to the creature it represents,
+
+
+albeit with higher ceilings, and are welcomed into
+the borough community with open arms.
+   Characters raised in the stout halfling culture share
+a variety of traits in common with one another.
+       Borough Cooking. Whenever you begin a
+    short rest, you and up to 6 allies can each
+    consume 1 Supply to partake in your borough
+    cooking, gaining 1d6 temporary hit points.
+       Home Gardening. You gain proficiency in
+    either Animal Handling or Nature.
+       Memoirist. You gain proficiency with calligrapher’s supplies. In addition, you gain an expertise
+    die on Intelligence checks to recall details about
+
+   past events you took part in by first checking
+   your journals.
+     Languages. You can speak, read, write, and
+   sign Common, Halfling, and one other language.
+
+#### Tinker Gnome
+
+Gnomes are known for their unique brand of
+creativity which often leads to the advancement
+of both magic and technology. Non-gnomes that
+immerse themselves in this culture struggle to reach
+the level of craftsmanship achieved by their gnomish
+counterparts, but can learn to match it with enough
+dedication and hard work. There is rarely rivalry
+inside of tinker gnome communities and it’s not
+uncommon for tinkers to help even a direct competitor perfect a new product — though there are no
+promises that they won’t steal the plans for themselves afterwards.
+   Characters raised in the tinker gnome culture share
+a variety of traits in common with one another.
+      Cunning Creative. You gain proficiency with
+    tinker’s tools, Engineering, and either Arcana or
+    History. You gain an expertise die whenever you
+    use them to make a check related to alchemical,
+    magical, or technological items.
+      You can spend 1 hour and 10 gold worth of
+    materials to build a variety of useful tools, all
+    detailed below. Each device has an AC of 5 and
+    1 hit point, and ceases to function after 24 hours
+    or whenever you choose to dismantle it. An hour
+    can be spent repairing a device that has ceased
+    to function. You can have up to three of the
+    following devices active at one time:
+           Audiophone: When started, this device
+        plays a pre-recorded sound at a moderate
+        volume. The device stops playing when it
+        reaches the end of the recording, or when
+        shut off. You can use your action to record
+        any 1 minute of audio, and can use a bonus
+        action to start and shut off the device.
+           Clockwork Figure: This figure can be a Tiny
+        animal, monster, or even a humanoid. When
+        placed on the ground, you can use a bonus
+        action to direct the figure to march up to 10
+        feet in a direction of your choice. You can
+        choose to have the figure make a noise that
+        is appropriate to the creature it represents,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </section>
 
 <section class="multi-col" id="pg_70">
 
     or to have it be silent. If you choose for the
-    figure to be silent, you can instead equip it       Tunnel Halfling
-    with a small flame that sheds dim light 5           Not all conquerors, dark lords, and empires tolerate
-    feet in front of the figure.                        halfling boroughs within their borders — when their
-       Fire Starter: When a bonus action is used        armies come marching the wise halflings have already
-    to activate this device it creates a small flame    gone underground. Halflings rarely give up their land
-    that can be used to light a candle, torch, or       and will simply live under it instead. Dwarves may
-    campfire. Alternatively, you can use a bonus        dig deep, but halflings are content to dig wide and
-    action to shoot a small ball of fire from the       stay up where the earth is still alive. Once forced
-    device as a ranged weapon attack with a range       underground however, a halfling warren can stretch
-    of 30 feet, dealing 1d6 + 1 fire damage. You        for miles.
-    are considered proficient with the fire starter.       Halflings almost always build warrens as an act
-    Using the device this way damages it, and it        of rebellion. Warrens run on two main commod-
-    must be repaired over the course of a long          ities: root vegetables, and everything that isn’t
-    rest before it can be used again.                   nailed down. Many farmers tell legends of “spirit
-       Sensor: This device can be attached to a         farm” ghosts that grow potatoes or turnips out in
-    wall or any smooth, sturdy surface. When            random pastures and harvest them in the middle of
-    placed, it begins monitoring the area around        the night. Such tales are surefire tells that halfling
-    it. Choose one sort of activity to monitor: noise   warrens are about, with halflings industriously
-    or movement. The device detects these things        tending the crops from below.
-    up to 30 feet around it, including through             Everything else is filched by the tunnellers, both
-    openings, but cannot sense through total            as a matter of survival and as recompense. Stealing
-    cover. The device relays the information back       from the conquerors above is seen as a civic duty to
-    to you telepathically, and can share either clips   those forced to live in warrens and they’ve turned it
-    of sound (limited to 30 seconds at a time, with     into an art form. The surface and all its many goods
-    a minimum of 10 minutes in between relays)          represent danger, so they build as many secret bolt
-    or information on the size and number of            tunnels and passages as possible. It’s said that once
-    creatures moving in the area.                       a city is fully undercut, a tunnel halfing is never more
- Languages. You can speak, read, write, and sign        than 20 feet from a bolt hole. The warrens are so
-Common, Gnomish, and one other language.                insulated from the laws above that they often become
-                                                        a safe haven for unfortunate souls who’ll happily
-                                                        take a low ceiling over a cold alley or a prison cell.
-                                                           Characters raised in the tunnel halfling culture
-                                                        share a variety of traits in common with one another.
-                                                              Fleet of Foot. Your base walking speed increases
-                                                            to 35 feet.
-                                                              Rebellious Tactics. You gain proficiency
-                                                            with one of the following skills: Acrobatics,
-                                                            Deception, Nature, or Stealth.
-                                                              Slippery. When you are grappled, you can
-                                                            use your reaction to automatically escape that
-                                                            grapple. Once you have used this trait, you
-                                                            cannot do so again until you finish a long rest.
-                                                              Trained Filcher. You gain proficiency in Sleight
-                                                            of Hand, and you gain an expertise die when
-                                                            picking a pocket or otherwise taking an item
-                                                            without notice.
+    figure to be silent, you can instead equip it
+    with a small flame that sheds dim light 5
+    feet in front of the figure.
+       Fire Starter: When a bonus action is used
+    to activate this device it creates a small flame
+    that can be used to light a candle, torch, or
+    campfire. Alternatively, you can use a bonus
+    action to shoot a small ball of fire from the
+    device as a ranged weapon attack with a range
+    of 30 feet, dealing 1d6 + 1 fire damage. You
+    are considered proficient with the fire starter.
+    Using the device this way damages it, and it
+    must be repaired over the course of a long
+    rest before it can be used again.
+       Sensor: This device can be attached to a
+    wall or any smooth, sturdy surface. When
+    placed, it begins monitoring the area around
+    it. Choose one sort of activity to monitor: noise
+    or movement. The device detects these things
+    up to 30 feet around it, including through
+    openings, but cannot sense through total
+    cover. The device relays the information back
+    to you telepathically, and can share either clips
+    of sound (limited to 30 seconds at a time, with
+    a minimum of 10 minutes in between relays)
+    or information on the size and number of
+    creatures moving in the area.
+ Languages. You can speak, read, write, and sign
+Common, Gnomish, and one other language.
+
+#### Tunnel Halfling
+
+Not all conquerors, dark lords, and empires tolerate
+halfling boroughs within their borders — when their
+armies come marching the wise halflings have already
+gone underground. Halflings rarely give up their land
+and will simply live under it instead. Dwarves may
+dig deep, but halflings are content to dig wide and
+stay up where the earth is still alive. Once forced
+underground however, a halfling warren can stretch
+for miles.
+   Halflings almost always build warrens as an act
+of rebellion. Warrens run on two main commodities: root vegetables, and everything that isn’t
+nailed down. Many farmers tell legends of “spirit
+farm” ghosts that grow potatoes or turnips out in
+random pastures and harvest them in the middle of
+the night. Such tales are surefire tells that halfling
+warrens are about, with halflings industriously
+tending the crops from below.
+   Everything else is filched by the tunnellers, both
+as a matter of survival and as recompense. Stealing
+from the conquerors above is seen as a civic duty to
+those forced to live in warrens and they’ve turned it
+into an art form. The surface and all its many goods
+represent danger, so they build as many secret bolt
+tunnels and passages as possible. It’s said that once
+a city is fully undercut, a tunnel halfing is never more
+than 20 feet from a bolt hole. The warrens are so
+insulated from the laws above that they often become
+a safe haven for unfortunate souls who’ll happily
+take a low ceiling over a cold alley or a prison cell.
+   Characters raised in the tunnel halfling culture
+share a variety of traits in common with one another.
+      Fleet of Foot. Your base walking speed increases
+    to 35 feet.
+      Rebellious Tactics. You gain proficiency
+    with one of the following skills: Acrobatics,
+    Deception, Nature, or Stealth.
+      Slippery. When you are grappled, you can
+    use your reaction to automatically escape that
+    grapple. Once you have used this trait, you
+    cannot do so again until you finish a long rest.
+      Trained Filcher. You gain proficiency in Sleight
+    of Hand, and you gain an expertise die when
+    picking a pocket or otherwise taking an item
+    without notice.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </section>
 
@@ -4638,1421 +5979,2500 @@ Common, Gnomish, and one other language.                insulated from the laws 
 
      Languages. You can speak, read, write, and
    sign Common and Halfling.
-                                                            In the Burning Skies setting the Ragesian Empire is
-Tyrannized                                                  ruled by its aged—some say immortal—half-orc emperor
-Many people live in fear of a tyrannical ruler and of       Drakus Coaltongue, who wields the legendary Torch of the
-the militant minions that punish dissent and disobe-        Burning Sky. For a century Coaltongue used the artifact to
-dience. Performative loyalty becomes necessary for          teleport entire armies in a column of flames, crushing all
-survival, until even those who oppose the ruler will        nations and city-states that would not bow to him.
-sometimes betray their neighbors lest they be dragged          The core of Ragesia’s power are the descendants of orc
-away to torture and enslavement. Those who resist           warbands who first gathered under Coaltongue’s banner,
-the tyrant learn to feign the role of faithful soldier,     and the mighty human legions that defected from now-
-and the cruel irony is that they often profit from          absorbed nations when it became clear they could not defeat
-the violent conquests of the regime they loathe.            the power of the torch. There are few paths to political power
-  Characters raised in the tyrannized culture share         in the empire that do not flow through the grand armies.
-a variety of traits in common with one another.                For the past four decades however, the empire has focused
-     All Hail the Tyrant. With true freedom denied          on consolidating its gains and crushing dissent, a task aided
-   them many learn to feign deference, while some           by the dreaded Supreme Inquisitor Leska. Her minions wear
-   resign themselves to collaborating with the tyrant’s     bear skull masks and bind devils in their pursuit of spell-
-   minions so as not to be suspected of disloyalty.         casters who are not loyal to the empire. Anyone with magical
-   You gain proficiency in either Deception or              talent is wise to hide their power, lest they be seized for
-   Intimidation.                                            agonizing experiments or have their souls offered as
-     Defiant Will. Whether out of fearful devotion          payment for infernal pacts.
-   to the tyrant or a stalwart resistance, you refuse to       Yet despite its intimidating mien, the empire is not
-   be subdued. You gain an expertise die on saving          invincible. The torch can transport armies but not the food
-   throws made to resist being charmed, frightened,         to support them, so while Ragesia can crush any foe in battle
-   paralyzed, poisoned, stunned, or put to sleep.           there are limits to what territory it can hold. The city-state
-     Saving Face. You are careful not to show               of Gate Pass did fall to Coaltongue’s conquest, and a colossal
-   weakness in front of others for fear of losing           statue of the emperor looms over the central square, but a
-   status. If you miss with an attack roll or fail an       bloody insurgency and resistance effort ultimately made
-   ability check, you can gain a bonus to the roll          holding the city not worth the cost. Now on every new year’s
-   equal to the number of allies you can see within         day the people of the city celebrate giving a black eye to the
-   30 feet of you (maximum +3), possibly changing           mightiest empire in the world.
+
+#### Tyrannized
+
+Many people live in fear of a tyrannical ruler and of
+the militant minions that punish dissent and disobedience. Performative loyalty becomes necessary for
+survival, until even those who oppose the ruler will
+sometimes betray their neighbors lest they be dragged
+away to torture and enslavement. Those who resist
+the tyrant learn to feign the role of faithful soldier,
+and the cruel irony is that they often profit from
+the violent conquests of the regime they loathe.
+  Characters raised in the tyrannized culture share
+a variety of traits in common with one another.
+     All Hail the Tyrant. With true freedom denied
+   them many learn to feign deference, while some
+   resign themselves to collaborating with the tyrant’s
+   minions so as not to be suspected of disloyalty.
+   You gain proficiency in either Deception or
+   Intimidation.
+     Defiant Will. Whether out of fearful devotion
+   to the tyrant or a stalwart resistance, you refuse to
+   be subdued. You gain an expertise die on saving
+   throws made to resist being charmed, frightened,
+   paralyzed, poisoned, stunned, or put to sleep.
+     Saving Face. You are careful not to show
+   weakness in front of others for fear of losing
+   status. If you miss with an attack roll or fail an
+   ability check, you can gain a bonus to the roll
+   equal to the number of allies you can see within
+   30 feet of you (maximum +3), possibly changing
    a failure into a success. Once you use this trait,
    you can’t use it again until you finish a short or
    long rest.
-     Scars of the Scourge. The tyrant’s minions                 Scourge: As a bonus action, you can enhance
-   invariably have some preferred method of torment           the next attack you make this turn. If that
-   and you have either learned to survive it or chosen        attack hits, it deals extra damage of the chosen
-   to use the weapon of your oppressors against               type equal to your proficiency bonus. However,
-   them. Choose either scars or scourge, and then             the sting of the scourge lessens after the initial
-   choose one of the following damage types: acid,            strike, so after you deal this extra damage to
-   cold, fire, force, lightning, necrotic, poison,            a creature, this trait cannot deal extra damage
-   psychic, radiant, or thunder.                              to it during the same combat.
-         Scars: You have resistance to the chosen            Languages. You can speak, read, write, and
-       damage type.                                        sign Common and one other language.
+     Scars of the Scourge. The tyrant’s minions
+   invariably have some preferred method of torment
+   and you have either learned to survive it or chosen
+   to use the weapon of your oppressors against
+   them. Choose either scars or scourge, and then
+   choose one of the following damage types: acid,
+   cold, fire, force, lightning, necrotic, poison,
+   psychic, radiant, or thunder.
+         Scars: You have resistance to the chosen
+       damage type.
+
+ In the Burning Skies setting the Ragesian Empire is
+ ruled by its aged—some say immortal—half-orc emperor
+ Drakus Coaltongue, who wields the legendary Torch of the
+ Burning Sky. For a century Coaltongue used the artifact to
+ teleport entire armies in a column of flames, crushing all
+ nations and city-states that would not bow to him.
+    The core of Ragesia’s power are the descendants of orc
+ warbands who first gathered under Coaltongue’s banner,
+ and the mighty human legions that defected from nowabsorbed nations when it became clear they could not defeat
+ the power of the torch. There are few paths to political power
+ in the empire that do not flow through the grand armies.
+    For the past four decades however, the empire has focused
+ on consolidating its gains and crushing dissent, a task aided
+ by the dreaded Supreme Inquisitor Leska. Her minions wear
+ bear skull masks and bind devils in their pursuit of spellcasters who are not loyal to the empire. Anyone with magical
+ talent is wise to hide their power, lest they be seized for
+ agonizing experiments or have their souls offered as
+ payment for infernal pacts.
+    Yet despite its intimidating mien, the empire is not
+ invincible. The torch can transport armies but not the food
+ to support them, so while Ragesia can crush any foe in battle
+ there are limits to what territory it can hold. The city-state
+ of Gate Pass did fall to Coaltongue’s conquest, and a colossal
+ statue of the emperor looms over the central square, but a
+ bloody insurgency and resistance effort ultimately made
+ holding the city not worth the cost. Now on every new year’s
+ day the people of the city celebrate giving a black eye to the
+ mightiest empire in the world.
+     Scourge: As a bonus action, you can enhance
+   the next attack you make this turn. If that
+   attack hits, it deals extra damage of the chosen
+   type equal to your proficiency bonus. However,
+   the sting of the scourge lessens after the initial
+   strike, so after you deal this extra damage to
+   a creature, this trait cannot deal extra damage
+   to it during the same combat.
+  Languages. You can speak, read, write, and
+sign Common and one other language.
 
 </section>
 
 <section class="multi-col" id="pg_72">
 
-Villager                                                  Warhordling
-Far away from the protection of armies and uncom-         Some war hordes obliterate the target of their wrath
-fortably close to the borders beyond which anything       within the day and life simply returns to normal —
-might roam, day-to-day life as a villager is routine —    but others can last a lifetime. When the offender is
-but a future is far from guaranteed. Village life can     an entire nation or a powerful figure like a sovereign
-be simple and mundane, filled with the humdrum            or tyrant, the march can seem to go on forever.
-but insistent needs of farm animals and crops, though     Warhordling life is driven by one simple goal: the
-there can be far worse than wolves stalking the           destruction of their foe.
-woods and at any moment, a villager’s life can be           When war hordes last for years, decades, or even
-punctuated by upheaval.                                   centuries, generations of people are raised only
-   More so than larger towns and cities, a village is     knowing war. The elders may recount memories
-a community. With rarely more than a few hundred          of happier days, but the songs and ballads that
-citizens, for better or worse everybody knows every-      recount their history slowly become war chants.
-body in a village. There can be spiteful rivalries and      While hatred is often a poor leader, it is not always
-old grudges, but most regard their entire village         in the wrong. War hordes that rally against hated
-as their homestead, to be cared for and protected         tyrants often find themselves accumulating banners
-together. A warm hearth, lifelong friends, and            from disparate forces, whether small ragtag bands
-homegrown food are a universal way of life, enjoyed       or entire armies.
-by countless peoples of all shapes and sizes.               Characters raised in the warhordling culture share
-   Characters raised in the village culture share a       a variety of traits in common with one another.
-variety of traits in common with one another.                   Aggressive. As a bonus action, you can move
-       Farm Life. You gain proficiency in Animal              up to your Speed towards an enemy that you
-    Handling.                                                 can see or hear.
-       Sharpened Tools. When danger approaches the              Menacing. You gain proficiency in Intimidation.
-    village and there are no adventurers around,                War Horde Weapon Training. Your time spent
-    it’s often left to the villagers to defend them-          in the war horde trained you in the ways of
-    selves with whatever they have on hand. You               warfare, particularly when you’re ill-equipped.
-    are proficient with improvised weapons.                   You are proficient with two martial weapons of
-       Tall Tales. Life along the crossroads rarely           your choice and with light armor. You are also
-    offers an opportunity for proper schooling,               able to cobble together functional if somewhat
-    but the roads carry with them legends and stories         ramshackle weapons from whatever you have
-    from far and wide. You may always choose to               on hand. You can create a ramshackle version
-    use Wisdom when making History, Nature, or                of any simple weapon (except crossbows) with
-    Religion checks. However, the Narrator may                10 minutes of work if you have access to simple
-    decide that the results of a check made in this way       materials such as common household items, the
-    are distorted or exaggerated forms of the truth.          rusted scraps found among battlefields, or the
-       Village Watch. You gain an expertise die on            bounty of the forest. Ramshackle weapons
-    Perception checks made while keeping watch                created in this way function identically to their
-    during a rest.                                            normal counterparts, except their gold value is
-       Languages. You can speak, read, sign, and              always 0 and they break and become useless on
-    write Common and one other language.                      a critical fumble.
-                                                                Wartime Scrounger. Once per long rest, you can
-                                                              spend 4 hours of time to locate Supply for yourself
-                                                              and one other creature while traveling through
-                                                              urban environments, warzones, and battlefields.
+#### Villager
+
+Far away from the protection of armies and uncomfortably close to the borders beyond which anything
+might roam, day-to-day life as a villager is routine —
+but a future is far from guaranteed. Village life can
+be simple and mundane, filled with the humdrum
+but insistent needs of farm animals and crops, though
+there can be far worse than wolves stalking the
+woods and at any moment, a villager’s life can be
+punctuated by upheaval.
+   More so than larger towns and cities, a village is
+a community. With rarely more than a few hundred
+citizens, for better or worse everybody knows everybody in a village. There can be spiteful rivalries and
+old grudges, but most regard their entire village
+as their homestead, to be cared for and protected
+together. A warm hearth, lifelong friends, and
+homegrown food are a universal way of life, enjoyed
+by countless peoples of all shapes and sizes.
+   Characters raised in the village culture share a
+variety of traits in common with one another.
+       Farm Life. You gain proficiency in Animal
+    Handling.
+       Sharpened Tools. When danger approaches the
+    village and there are no adventurers around,
+    it’s often left to the villagers to defend themselves with whatever they have on hand. You
+    are proficient with improvised weapons.
+       Tall Tales. Life along the crossroads rarely
+    offers an opportunity for proper schooling,
+    but the roads carry with them legends and stories
+    from far and wide. You may always choose to
+    use Wisdom when making History, Nature, or
+    Religion checks. However, the Narrator may
+    decide that the results of a check made in this way
+    are distorted or exaggerated forms of the truth.
+       Village Watch. You gain an expertise die on
+    Perception checks made while keeping watch
+    during a rest.
+       Languages. You can speak, read, sign, and
+    write Common and one other language.
+
+#### Warhordling
+
+Some war hordes obliterate the target of their wrath
+within the day and life simply returns to normal —
+but others can last a lifetime. When the offender is
+an entire nation or a powerful figure like a sovereign
+or tyrant, the march can seem to go on forever.
+Warhordling life is driven by one simple goal: the
+destruction of their foe.
+  When war hordes last for years, decades, or even
+centuries, generations of people are raised only
+knowing war. The elders may recount memories
+of happier days, but the songs and ballads that
+recount their history slowly become war chants.
+  While hatred is often a poor leader, it is not always
+in the wrong. War hordes that rally against hated
+tyrants often find themselves accumulating banners
+from disparate forces, whether small ragtag bands
+or entire armies.
+  Characters raised in the warhordling culture share
+a variety of traits in common with one another.
+      Aggressive. As a bonus action, you can move
+    up to your Speed towards an enemy that you
+    can see or hear.
+      Menacing. You gain proficiency in Intimidation.
+      War Horde Weapon Training. Your time spent
+    in the war horde trained you in the ways of
+    warfare, particularly when you’re ill-equipped.
+    You are proficient with two martial weapons of
+    your choice and with light armor. You are also
+    able to cobble together functional if somewhat
+    ramshackle weapons from whatever you have
+    on hand. You can create a ramshackle version
+    of any simple weapon (except crossbows) with
+    10 minutes of work if you have access to simple
+    materials such as common household items, the
+    rusted scraps found among battlefields, or the
+    bounty of the forest. Ramshackle weapons
+    created in this way function identically to their
+    normal counterparts, except their gold value is
+    always 0 and they break and become useless on
+    a critical fumble.
+      Wartime Scrounger. Once per long rest, you can
+    spend 4 hours of time to locate Supply for yourself
+    and one other creature while traveling through
+    urban environments, warzones, and battlefields.
+
+
 
 </section>
 
 <section class="multi-col" id="pg_73">
 
-     Languages. You can speak, read, write, and             assisting you, you gain an expertise die on
-   sign Common and one other language.                      checks made to hunt or track. In addition,
-                                                            you gain an expertise die on Animal
-Wildling                                                    Handling checks.
-                                                              Land Hunter: You gain an expertise die
-Remote groups isolated by vast oceans, high moun-
-tains, or thick vegetation live at the mercy of nature.     on Intimidation and Stealth checks. Addition-
-They learn to be part of the wilderness’ unending           ally, you can march up to 12 hours before
-cycles, living in small communities which have little       you need to save against fatigue.
-or no contact with the so-called “civilized” peoples          Water Drifter: You gain an expertise die
-of the world. Most frequently, wildlings can be found       when making an ability check to use a water
-in secluded villages; sometimes, a wildling lives alone,    vehicle. In addition, you gain an expertise die
-their only company the beasts with which they share         on Athletics checks, and you can hold your
-the wilderness. With their intimate understanding           breath for up to 15 minutes by using an action
-of and relationship with nature wildlings make              to prepare to do so.
+     Languages. You can speak, read, write, and
+   sign Common and one other language.
+
+#### Wildling
+
+Remote groups isolated by vast oceans, high mountains, or thick vegetation live at the mercy of nature.
+They learn to be part of the wilderness’ unending
+cycles, living in small communities which have little
+or no contact with the so-called “civilized” peoples
+of the world. Most frequently, wildlings can be found
+in secluded villages; sometimes, a wildling lives alone,
+their only company the beasts with which they share
+the wilderness. With their intimate understanding
+of and relationship with nature wildlings make
 excellent adventurers.
   Characters raised in the wildling culture share
 a variety of traits in common with one another.
-      Enhanced Vision. You gain proficiency in                          Orcish Wildlings
-    Perception. Choose one of the following.               When left to their own, away from warfare and bloodshed,
-          Nightwalker: You gain an expertise die on        orc tribes often settle into communal gatherings. Fights still
-        Investigation and Perception checks made in        break out certainly, passions run hot, but without a central
-        moonlight or starlight.                            target to instigate a war horde every orc fills their day-to-day
-          Sunseeing: You gain an expertise die on          life with their own creative pursuits. Each has their own
-        Investigation and Perception checks made           personal passions and orc commune society revolves around
-        in daylight.                                       allowing those pursuits to flourish.
-      Expert Forager. Once per long rest, you can             Orc tribes often appear lawless and mad. A brutal fight
-    spend 4 hours of time to locate Supply for yourself    may break out and only moments later the combatants are
-    and one other creature, or magical reagents worth      shoulder to shoulder sharing drinks. Dozens of orcish throat
-    up to 5 gold.                                          songs can often be heard from across the territory, rarely
-      Internal Clock. By observing the environment         concordant and clashing in tune. Artistic sculptures may
-    when on your home plane, you can estimate the          be erected only to be dismantled and repurposed the next
-    time of year down to within a week of the actual       day. Orc communes are chaos but they are not complete
-    date. When you are outdoors, you know the time         anarchy—orcish chiefs oversee the hysteria with a loose
-    of day.                                                grip and an open hand. Some orc tribes even rally around
-      Living Off The Land. Sustaining yourself on          a shared creative impulse and put together massive artistic
-    nature’s grace means you have mastered a unique        works. Many explorers have mistaken the enormous sculp-
-    set of skills. You gain proficiency in Nature, and     tures they find out in the wilderness for remnants of some
-    can always choose to use Wisdom when making            ancient forgotten civilization when they’re actually the fruits
-    a Nature check. Choose one of the following:           of orcish labors made for the enjoyment of the creative act
-          Agriculturalist: You gain an expertise die       and left for all to see.
-        on Persuasion checks made against farmers,            It would be easy to expect that orc tribes could only
-        horticulturalists, and those who cultivate for     exist in the untouched wilderness, but many socialites are
-        a living, and when making an ability check         surprised to find thriving orcish communes nestled into the
-        to use a land vehicle.                             artistic districts of their cities.
+      Enhanced Vision. You gain proficiency in
+    Perception. Choose one of the following.
+          Nightwalker: You gain an expertise die on
+        Investigation and Perception checks made in
+        moonlight or starlight.
+          Sunseeing: You gain an expertise die on
+        Investigation and Perception checks made
+        in daylight.
+      Expert Forager. Once per long rest, you can
+    spend 4 hours of time to locate Supply for yourself
+    and one other creature, or magical reagents worth
+    up to 5 gold.
+      Internal Clock. By observing the environment
+    when on your home plane, you can estimate the
+    time of year down to within a week of the actual
+    date. When you are outdoors, you know the time
+    of day.
+      Living Off The Land. Sustaining yourself on
+    nature’s grace means you have mastered a unique
+    set of skills. You gain proficiency in Nature, and
+    can always choose to use Wisdom when making
+    a Nature check. Choose one of the following:
+          Agriculturalist: You gain an expertise die
+        on Persuasion checks made against farmers,
+        horticulturalists, and those who cultivate for
+        a living, and when making an ability check
+        to use a land vehicle.
           Beastwarden: When you have a hunting
         animal such as a falcon or hunting dog
+
+ assisting you, you gain an expertise die on
+ checks made to hunt or track. In addition,
+ you gain an expertise die on Animal
+ Handling checks.
+   Land Hunter: You gain an expertise die
+ on Intimidation and Stealth checks. Additionally, you can march up to 12 hours before
+ you need to save against fatigue.
+   Water Drifter: You gain an expertise die
+ when making an ability check to use a water
+ vehicle. In addition, you gain an expertise die
+ on Athletics checks, and you can hold your
+ breath for up to 15 minutes by using an action
+ to prepare to do so.
+             Orcish Wildlings
+When left to their own, away from warfare and bloodshed,
+orc tribes often settle into communal gatherings. Fights still
+break out certainly, passions run hot, but without a central
+target to instigate a war horde every orc fills their day-to-day
+life with their own creative pursuits. Each has their own
+personal passions and orc commune society revolves around
+allowing those pursuits to flourish.
+   Orc tribes often appear lawless and mad. A brutal fight
+may break out and only moments later the combatants are
+shoulder to shoulder sharing drinks. Dozens of orcish throat
+songs can often be heard from across the territory, rarely
+concordant and clashing in tune. Artistic sculptures may
+be erected only to be dismantled and repurposed the next
+day. Orc communes are chaos but they are not complete
+anarchy—orcish chiefs oversee the hysteria with a loose
+grip and an open hand. Some orc tribes even rally around
+a shared creative impulse and put together massive artistic
+works. Many explorers have mistaken the enormous sculptures they find out in the wilderness for remnants of some
+ancient forgotten civilization when they’re actually the fruits
+of orcish labors made for the enjoyment of the creative act
+and left for all to see.
+   It would be easy to expect that orc tribes could only
+exist in the untouched wilderness, but many socialites are
+surprised to find thriving orcish communes nestled into the
+artistic districts of their cities.
 
 </section>
 
 <section class="multi-col" id="pg_74">
 
-                                                        dwellings are tree houses with the mightiest branches
-                                                        forming living walkways, walls, and alcoves. The
-                                                        grandest of these wood elf villages have many houses
-                                                        in a single tree and elegant walkways connecting
-                                                        each home.
-                                                           In lieu of gardening, wood elves treat their home as
-                                                        a vast orchard. They cull and manage animal popula-
-                                                        tions and use controlled fire rituals to tend to the
-                                                        forest, all while honoring the role of death in life.
-                                                           Wood elf communities are often fairly isolated.
-                                                        They raise their own food, train their own warriors,
-                                                        and produce their own crafts. Plenty of these villages
-                                                        are insular and xenophobic, but many more are
-                                                        hospitable and generous to travelers — with some
-                                                        guests even invited to stay permanently. Their
-                                                        social orientation is communalistic and egalitarian.
-                                                        Although wood elf laws and hierarchy do exist, they
-                                                        prefer to resolve conflicts through consensus. For
-                                                        complex conflicts they use large circle meetings
-                                                        where anyone can speak.
-                                                           Other important cultural values for wood elves
-                                                        are curiosity and exploration. Isolated though wood
-                                                        elf villages may be, it is not uncommon to see a wood
-                                                        elf troubadour, craftmaker, or sightseer on a quest
-                                                        to learn something new.
-                                                           Characters raised in the wood elf culture share a
-                                                        variety of traits in common with one another.
-                                                               Fleet of Foot. Your Speed increases by 5 feet.
-                                                               Nature’s Ally. You can cast animal friendship
-       Weather Sense. Pick a terrain type. After            without material components once per long
-     observing the area for 1 minute, you can predict       rest. Your spellcasting ability for this spell is
-     the weather in this terrain within the next 24         Intelligence, Wisdom, or Charisma (whichever
-     hours. You cannot foresee magical changes,             is highest).
-     but you can use an action to make an Insight              Nature’s Touch. Choose one of the following.
-     or Perception check to notice them. When you                 Way with Animals: You gain proficiency
-     have successfully predicted the weather, you               in Animal Handling and with land vehicles.
-     gain an expertise die on saving throws made                  Way with Plants: You gain proficiency in
-     against its effects.                                       Nature and with herbalism kits.
-       Languages. You can speak, read, write, and              Treeborne Scout. You gain a climb speed equal
-     sign Common and one other language.                    to your Speed.
-                                                               Wood Elf Weapon Training. You are proficient
-Wood Elf                                                    with longbows and shortswords.
-                                                               Languages. You can speak, read, write, and
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       Weather Sense. Pick a terrain type. After
+     observing the area for 1 minute, you can predict
+     the weather in this terrain within the next 24
+     hours. You cannot foresee magical changes,
+     but you can use an action to make an Insight
+     or Perception check to notice them. When you
+     have successfully predicted the weather, you
+     gain an expertise die on saving throws made
+     against its effects.
+       Languages. You can speak, read, write, and
+     sign Common and one other language.
+
+#### Wood Elf
+
 In vast, foreboding forests and jungles filled with
-monsters and magic, the villages of wood elves are          sign Common and Elvish.
+monsters and magic, the villages of wood elves are
 a rare and wondrous sight. These unique settlements
 are known for their harmony with nature — typical
+dwellings are tree houses with the mightiest branches
+forming living walkways, walls, and alcoves. The
+grandest of these wood elf villages have many houses
+in a single tree and elegant walkways connecting
+each home.
+   In lieu of gardening, wood elves treat their home as
+a vast orchard. They cull and manage animal populations and use controlled fire rituals to tend to the
+forest, all while honoring the role of death in life.
+   Wood elf communities are often fairly isolated.
+They raise their own food, train their own warriors,
+and produce their own crafts. Plenty of these villages
+are insular and xenophobic, but many more are
+hospitable and generous to travelers — with some
+guests even invited to stay permanently. Their
+social orientation is communalistic and egalitarian.
+Although wood elf laws and hierarchy do exist, they
+prefer to resolve conflicts through consensus. For
+complex conflicts they use large circle meetings
+where anyone can speak.
+   Other important cultural values for wood elves
+are curiosity and exploration. Isolated though wood
+elf villages may be, it is not uncommon to see a wood
+elf troubadour, craftmaker, or sightseer on a quest
+to learn something new.
+   Characters raised in the wood elf culture share a
+variety of traits in common with one another.
+       Fleet of Foot. Your Speed increases by 5 feet.
+       Nature’s Ally. You can cast animal friendship
+    without material components once per long
+    rest. Your spellcasting ability for this spell is
+    Intelligence, Wisdom, or Charisma (whichever
+    is highest).
+       Nature’s Touch. Choose one of the following.
+          Way with Animals: You gain proficiency
+        in Animal Handling and with land vehicles.
+          Way with Plants: You gain proficiency in
+        Nature and with herbalism kits.
+       Treeborne Scout. You gain a climb speed equal
+    to your Speed.
+       Wood Elf Weapon Training. You are proficient
+    with longbows and shortswords.
+       Languages. You can speak, read, write, and
+    sign Common and Elvish.
 
 </section>
 
 <section class="multi-col" id="pg_75">
 
-         Step 3: Background
-                                                                       Making Backgrounds
-What did you do before you took up your adven-
-                                                               If you want to design your own background, it should
-turing career? Were you a mercenary? A weaver?
-                                                               include the following:
+### Step 3: Background
+
+What did you do before you took up your adventuring career? Were you a mercenary? A weaver?
+
 A street performer? Although you no longer follow
-your old trade, your background provides you with                • +1 to two ability scores of your choice.
-ability score bonuses, skills, and other benefits that           • Proficiency in two skills.
-will serve you in your coming adventures.                        • Proficiency in two tools, two languages, or one of each.
-  If your background provides a skill or tool profi-
-                                                                 • One connection: an acquaintance, ally, or enemy from
-ciency you already have from another source, you can
-                                                                   your past.
+your old trade, your background provides you with
+ability score bonuses, skills, and other benefits that
+will serve you in your coming adventures.
+
+If your background provides a skill or tool proficiency you already have from another source, you can
 instead gain a different proficiency of the same type.
-  Also be sure to inform your Narrator of your                   • One memento: an item of sentimental value worth less
-connection (the person from your backstory provided                than 30 gold.
-by your background). Your past may not be done                   • A background feature describing your relationship with
-with you yet!                                                      the world. Your background feature typically provides a
-                                                                   source of information, shelter, or financial support in
-Acolyte                                                            a certain lifestyle.
+
+Also be sure to inform your Narrator of your
+connection (the person from your backstory provided
+by your background). Your past may not be done
+with you yet!
+
+#### Acolyte
+
 You were trained as a servant of a particular god
 or gods. Whether or not you have access to divine
 magic, you are authorized to perform the rites of
-your faith, and you are recognized and respected           natural dangers such as fiendish possessions,
-by its faithful.                                           cults, and the unquiet dead.
-  What gods do you worship? Why did you leave                If you solve several problems brought to you
-the confines of your temple and take up a life of          by members of your faith, you may be promoted
-adventure? Have you turned your back on your               (or reinstated) within the hierarchy of your order.
-faith, or do you seek to advance it?                       You gain the free service of up to 4 acolytes, and
-  Ability Score Increases: +1 to Wisdom and one            direct access to your order’s leaders.
-other ability score.                                         Connection and Memento. Roll 1d10, choose,
-  Skill Proficiencies: Religion, and either Insight        or make up your own.
+your faith, and you are recognized and respected
+by its faithful.
+
+What gods do you worship? Why did you leave
+the confines of your temple and take up a life of
+adventure? Have you turned your back on your
+faith, or do you seek to advance it?
+
+**Ability Score Increases**: +1 to Wisdom and one other ability score.
+
+**Skill Proficiencies**: Religion, and either Insight
 or Persuasion.
-  Languages: One of your choice.                         Acolyte Connections
-  Suggested Equipment (Cost 7 gold): Holy symbol
-                                                          1.     A beloved high priest or priestess awaiting
+
+**Languages**: One of your choice.
+
+**Suggested Equipment (Cost 7 gold)**: Holy symbol
+
 (amulet or reliquary), common clothes, robe, and
-                                                                  your return to the temple once you resolve
+
 a prayer book, prayer wheel, or prayer beads.
-                                                                  your crisis of faith.
-      Feature: Ordination. You are expected to
-                                                          2.      A former priest — exposed by you as a
+
+**Feature**: Ordination. You are expected to
+
     perform the religious ceremonies of your faith,
-                                                                   heretic — who swore revenge before fleeing.
+
     including weddings and funerals. In exchange,
-                                                          3.       T he wandering herald who rescued you as
+
     members of your faith will provide you and
-                                                                    an orphan and sponsored your entry into
+
     your companions food, lodging, and a
-                                                                    your temple.
+
     moderate lifestyle.
-                                                          4.        T he inquisitor who rooted out your heresy
-      Adventures and Advancement. In small settle-
-                                                                     (or framed you) and had you banished from
-    ments without other resources, your authority
-                                                                     your temple.
+
+**Adventures and Advancement**: In small settlements without other resources, your authority
+
     may extend to such matters as settling disputes
-                                                          5.         T he fugitive charlatan or cult leader whom
+
     and punishing criminals. You might also be
-                                                                      you once revered as a holy person.
-    expected to deal with local outbreaks of super-
+
+    expected to deal with local outbreaks of superMaking Backgrounds
+      If you want to design your own background, it should
+      include the following:
+        • +1 to two ability scores of your choice.
+        • Proficiency in two skills.
+        • Proficiency in two tools, two languages, or one of each.
+        • One connection: an acquaintance, ally, or enemy from
+          your past.
+        • One memento: an item of sentimental value worth less
+          than 30 gold.
+        • A background feature describing your relationship with
+          the world. Your background feature typically provides a
+          source of information, shelter, or financial support in
+          a certain lifestyle.
+  natural dangers such as fiendish possessions,
+  cults, and the unquiet dead.
+    If you solve several problems brought to you
+  by members of your faith, you may be promoted
+  (or reinstated) within the hierarchy of your order.
+  You gain the free service of up to 4 acolytes, and
+  direct access to your order’s leaders.
+
+**Connection and Memento**: Roll 1d10, choose,
+  or make up your own.
+
+##### Acolyte Connections
+
+1. A beloved high priest or priestess awaiting
+         your return to the temple once you resolve
+         your crisis of faith.
+2. A former priest — exposed by you as a
+          heretic — who swore revenge before fleeing.
+3. The wandering herald who rescued you as
+           an orphan and sponsored your entry into
+           your temple.
+4. The inquisitor who rooted out your heresy
+            (or framed you) and had you banished from
+            your temple.
+5. The fugitive charlatan or cult leader whom
+             you once revered as a holy person.
+6. Your scandalous friend, a fellow acolyte who
+          fled the temple in search of worldly pleasures.
+7. The high priest who discredited your temple
+          and punished the others of your order.
+8. The wandering adventurer whose tales of
+          glory enticed you from your temple.
+9. The leader of your order, a former adventurer who sends you on quests to battle
+          your god’s enemies.
+10. The former leader of your order who inexplicably retired to a life of isolation and penance.
 
 </section>
 
 <section class="multi-col" id="pg_76">
 
-     6. Your scandalous friend, a fellow acolyte who
-          fled the temple in search of worldly pleasures.
-     7. T he high priest who discredited your temple
-          and punished the others of your order.
-     8. T he wandering adventurer whose tales of
-          glory enticed you from your temple.
-     9. T he leader of your order, a former adven-
-          turer who sends you on quests to battle
-          your god’s enemies.
-     10. The former leader of your order who inexpli-
-          cably retired to a life of isolation and penance.
+##### Acolyte Mementos
 
-Acolyte Mementos
-     1.   The timeworn holy symbol bequeathed to you
+1. The timeworn holy symbol bequeathed to you
            by your beloved mentor on their deathbed.
-     2. A precious holy relic secretly passed on to you
+2. A precious holy relic secretly passed on to you
            in a moment of great danger.
-     3. A prayer book which contains strange and
+3. A prayer book which contains strange and
            sinister deviations from the accepted liturgy.
-     4. A half-complete book of prophecies which
+4. A half-complete book of prophecies which
            seems to hint at danger for your faith — if
            only the other half could be found!
-     5. A gift from a mentor: a book of complex
+5. A gift from a mentor: a book of complex
            theology which you don’t yet understand.
-     6. Your only possession when you entered the
+6. Your only possession when you entered the
            temple as a child: a signet ring bearing a coat
-           of arms.                                             Ability Score Increases: +1 to Intelligence and one
-     7. A strange candle which never burns down.             other ability score.
-     8. T he true name of a devil that you glimpsed            Skill Proficiencies: Persuasion, and either Insight
-           while tidying up papers for a sinister visitor.    or History.
-     9. A weapon (which seems to exhibit no magical            Tool Proficiencies: One type of artisan’s tools
-           properties) given to you with great solemnity      or smith’s tools.
-           by your mentor.                                      Suggested Equipment (Cost 3–52 gold): One set
-     10. A much-thumbed and heavily underlined               of artisan’s tools, traveler’s clothes.
-           prayer book given to you by the fellow                  Feature: Trade Mark. When in a city or town,
-           acolyte you admire most.                              you have access to a fully-stocked workshop with
-                                                                 everything you need to ply your trade. Further-
+           of arms.
+7. A strange candle which never burns down.
+8. The true name of a devil that you glimpsed
+           while tidying up papers for a sinister visitor.
+9. A weapon (which seems to exhibit no magical
+           properties) given to you with great solemnity
+           by your mentor.
+10. A much-thumbed and heavily underlined
+           prayer book given to you by the fellow
+           acolyte you admire most.
 
-Artisan                                                          more, you can expect to earn full price when you
-                                                                 sell items you have crafted (though there is no
-You are skilled enough in a trade to make a comfort-
-                                                                 guarantee of a buyer).
-able living and to aspire to mastery of your art. Yet
-                                                                   Adventures and Advancement. If you partic-
+#### Artisan
+
+You are skilled enough in a trade to make a comfortable living and to aspire to mastery of your art. Yet
+
 here you are, ready to slog through mud and blood
-                                                                 ipate in the creation of a magic item (a “master
+
 and danger.
-                                                                 work”), you will gain the services of up to 8
+
    Why did you become an adventurer? Did you
-                                                                 commoner apprentices with the appropriate
+
 flee a cruel master? Were you bored? Or are you a
-                                                                 tool proficiency.
-member in good standing, looking for new mate-
-                                                                   Connection and Memento. Roll 1d10, choose,
-rials and new markets?
-                                                                 or make up your own.
+
+member in good standing, looking for new materials and new markets?
+
+**Ability Score Increases**: +1 to Intelligence and one
+other ability score.
+
+**Skill Proficiencies**: Persuasion, and either Insight
+or History.
+
+**Tool Proficiencies**: One type of artisan’s tools
+or smith’s tools.
+
+**Suggested Equipment (Cost 3–52 gold)**: One set
+of artisan’s tools, traveler’s clothes.
+
+**Feature**: Trade Mark. When in a city or town,
+   you have access to a fully-stocked workshop with
+   everything you need to ply your trade. Furthermore, you can expect to earn full price when you
+   sell items you have crafted (though there is no
+   guarantee of a buyer).
+
+**Adventures and Advancement**: If you participate in the creation of a magic item (a “master
+   work”), you will gain the services of up to 8
+   commoner apprentices with the appropriate
+   tool proficiency.
+
+**Connection and Memento**: Roll 1d10, choose,
+   or make up your own.
+
 
 </section>
 
 <section class="multi-col" id="pg_77">
 
-Artisan Connections                                     Charlatan
- 1.   T he cruel master who worked you nearly          People call you a con artist, but you’re really an
-       to death and now does the same to other          entertainer. You make people happy — the separa-
-       apprentices.                                     tion of fools and villains from their money is purely
- 2. T he kind master who taught you the trade.         a pleasant side effect.
- 3. T he powerful figure who refused to pay for           What is your most common con? Selling fake
-       your finest work.                                magic items? Speaking to ghosts? Posing as a long-
- 4. T he jealous rival who made a fortune after        lost relative? Or do you let dishonest people think
-       stealing your secret technique.                  they’re cheating you?
- 5. T he corrupt rival who framed and impris-             Ability Score Increases: +1 to Charisma and one
-       oned your mentor.                                other ability score.
- 6. T he bandit leader who destroyed your                 Skill Proficiencies: Deception, and either Culture,
-       mentor’s shop and livelihood.                    Insight, or Sleight of Hand.
- 7. The crime boss who bankrupted your mentor.            Tool Proficiencies: Disguise kit, forgery kit.
- 8. T he shady alchemist who always needs                 Suggested Equipment (Cost 41 gold): Common
-       dangerous ingredients to advance the state of    clothes, disguise kit, forgery kit.
-       your art.                                               Feature: Many Identities. You have a bundle
- 9. Your apprentice who went missing.                      of forged papers of all kinds — property deeds,
- 10. T he patron who supports your work.                   identification papers, love letters, arrest warrants,
-                                                            and letters of recommendation — all requiring
-Artisan Mementos                                            only a few signatures and flourishes to meet
-                                                            the current need. When you encounter a new
- 1.   Jeweler: A 10,000 gold commission for a
-                                                            document or letter, you can add a forged and
+##### Artisan Connections
+
+1. The cruel master who worked you nearly
+       to death and now does the same to other
+       apprentices.
+2. The kind master who taught you the trade.
+3. The powerful figure who refused to pay for
+       your finest work.
+4. The jealous rival who made a fortune after
+       stealing your secret technique.
+5. The corrupt rival who framed and imprisoned your mentor.
+6. The bandit leader who destroyed your
+       mentor’s shop and livelihood.
+7. The crime boss who bankrupted your mentor.
+8. The shady alchemist who always needs
+       dangerous ingredients to advance the state of
+       your art.
+9. Your apprentice who went missing.
+10. The patron who supports your work.
+
+##### Artisan Mementos
+
+1. Jeweler: A 10,000 gold commission for a
+
        ruby ring (now all you need is a ruby worth
-                                                            modified copy to your bundle. If your bundle
+
        5,000 gold).
-                                                            is lost, you can recreate it with a forgery kit
- 2. Smith: Your blacksmith’s hammer (treat as a
-                                                            and a day’s work.
+
+2. Smith: Your blacksmith’s hammer (treat as a
+
        light hammer).
-                                                               Adventures and Advancement. If you pull off
- 3. Cook: A well-seasoned skillet (treat as a mace).
-                                                            a long-standing impersonation or false identity
- 4. Alchemist: A formula with exotic ingredients
-                                                            with exceptional success, you may eventually
+
+3. Cook: A well-seasoned skillet (treat as a mace).
+
+4. Alchemist: A formula with exotic ingredients
+
        that will produce...something.
-                                                            legally become that person. If you’re imperson-
- 5. L eatherworker: An exotic monster hide
-                                                            ating a real person, they might be considered the
+
+5. L eatherworker: An exotic monster hide
+
        which could be turned into striking-looking
-                                                            impostor. You gain any property and servants
+
        leather armor.
-                                                            associated with your identity.
- 6. M ason: Your trusty sledgehammer (treat as
-                                                               Connection and Memento. Roll 1d10, choose,
+
+6. M ason: Your trusty sledgehammer (treat as
+
        a warhammer).
-                                                            or make up your own.
- 7. Potter: Your secret technique for vivid colors
+
+7. Potter: Your secret technique for vivid colors
        which is sure to disrupt Big Pottery.
- 8. Weaver: A set of fine clothes (your own work).     Charlatan Connections
- 9. Woodcarver: A longbow, shortbow, or                  1.  A relentless pursuer: an inspector who you
-       crossbow (your own work).                               once made a fool of.
- 10. C alligrapher: Strange notes you copied from a      2. A relentless pursuer: a mark you once cheated.
-       rambling manifesto. Do they mean something?        3. A relentless pursuer: a former partner just out
-                                                               of jail who blames you for everything.
-                                                          4. A former partner now gone straight who
-                                                               couldn’t possibly be coaxed out of retirement.
+8. Weaver: A set of fine clothes (your own work).
+9. Woodcarver: A longbow, shortbow, or
+       crossbow (your own work).
+10. C alligrapher: Strange notes you copied from a
+       rambling manifesto. Do they mean something?
+
+#### Charlatan
+
+People call you a con artist, but you’re really an
+entertainer. You make people happy — the separation of fools and villains from their money is purely
+a pleasant side effect.
+   What is your most common con? Selling fake
+magic items? Speaking to ghosts? Posing as a longlost relative? Or do you let dishonest people think
+they’re cheating you?
+
+**Ability Score Increases**: +1 to Charisma and one
+other ability score.
+
+**Skill Proficiencies**: Deception, and either Culture,
+Insight, or Sleight of Hand.
+
+**Tool Proficiencies**: Disguise kit, forgery kit.
+
+**Suggested Equipment (Cost 41 gold)**: Common
+clothes, disguise kit, forgery kit.
+
+**Feature**: Many Identities. You have a bundle
+    of forged papers of all kinds — property deeds,
+    identification papers, love letters, arrest warrants,
+    and letters of recommendation — all requiring
+    only a few signatures and flourishes to meet
+    the current need. When you encounter a new
+    document or letter, you can add a forged and
+    modified copy to your bundle. If your bundle
+    is lost, you can recreate it with a forgery kit
+    and a day’s work.
+
+**Adventures and Advancement**: If you pull off
+    a long-standing impersonation or false identity
+    with exceptional success, you may eventually
+    legally become that person. If you’re impersonating a real person, they might be considered the
+    impostor. You gain any property and servants
+    associated with your identity.
+
+**Connection and Memento**: Roll 1d10, choose,
+    or make up your own.
+
+##### Charlatan Connections
+
+1. A relentless pursuer: an inspector who you
+       once made a fool of.
+2. A relentless pursuer: a mark you once cheated.
+3. A relentless pursuer: a former partner just out
+       of jail who blames you for everything.
+4. A former partner now gone straight who
+       couldn’t possibly be coaxed out of retirement.
+
 
 </section>
 
 <section class="multi-col" id="pg_78">
 
-     5. A respected priest or tavernkeeper who tips            Skill Proficiencies: Stealth, and either Deception
-          you off about rich potential marks.                 or Intimidation.
-     6. T he elusive former partner who ratted you             Tool Proficiencies: Gaming set, thieves’ tools.
-          out and sent you to jail.                             Suggested Equipment (Cost 26 gold): Common
-     7. A famous noble or politician who through             clothes, dark cloak, thieves’ tools.
-          sheer luck happens to bear a striking resem-             Feature: Thieves’ Cant. You know thieves’ cant:
-          blance to you.                                         a set of slang, hand signals, and code terms used
-     8. T he crook who taught you everything and                by professional criminals. A creature that knows
-          just can’t stay out of trouble.                        thieves’ cant can hide a short message within a
-     9. A gullible noble who knows you by one of                seemingly innocent statement. A listener who
-          your former aliases, and who always seems              knows thieves’ cant understands the message.
-          to pop up at inconvenient times.                         Thieves’ cant also includes a set of secret written
-     10. A prominent noble who knows you only                   symbols which can convey simple concepts associ-
-          under your assumed name and who trusts                 ated with crime such as danger, secret exits, sellers
-          you as their spiritual advisor, tutor, long-lost       of stolen goods, and whether a location is the
-          relative, or the like.                                 territory of a specific gang.
-                                                                   Adventures and Advancement. If you pull
-Charlatan Mementos                                               off several successful jobs or heists, you may
-                                                                 be promoted (or reinstated) as a leader in your
-     1. A die that always comes up 6.
-                                                                 gang. You may gain the free service of up to 8
-     2. A dozen brightly-colored “potions”.
-                                                                 bandits at any time.
-     3. A magical staff that emits a harmless shower
-                                                                   Connection and Memento. Roll 1d10,
+5. A respected priest or tavernkeeper who tips
+          you off about rich potential marks.
+6. The elusive former partner who ratted you
+          out and sent you to jail.
+7. A famous noble or politician who through
+          sheer luck happens to bear a striking resemblance to you.
+8. The crook who taught you everything and
+          just can’t stay out of trouble.
+9. A gullible noble who knows you by one of
+          your former aliases, and who always seems
+          to pop up at inconvenient times.
+10. A prominent noble who knows you only
+          under your assumed name and who trusts
+          you as their spiritual advisor, tutor, long-lost
+          relative, or the like.
+
+##### Charlatan Mementos
+
+1. A die that always comes up 6.
+
+2. A dozen brightly-colored “potions”.
+
+3. A magical staff that emits a harmless shower
+
           of sparks when vigorously thumped.
-                                                                 choose, or make up your own.
-     4. A set of fine clothes suitable for nobility.
-     5. A genuine document allowing its holder one
-          free release from prison for a non-capital crime.   Criminal Connections
-     6. A genuine deed to a valuable property that is,         1.   T he master criminal who inducted you into
-          unfortunately, quite haunted.                               your first gang.
-     7. An ornate harlequin mask.                               2. The cleric or herald who convinced you to use
-     8. C ounterfeit gold coins or costume jewelry                   your skills for good (and who may be legally
-          apparently worth 100 gold (DC 15 Investiga-                 responsible for your continued good behavior).
-          tion check to notice they’re fake).                   3. Your sibling or other relative — who also
-     9. A sword that appears more magical than it                    happens to be a representative of the law.
-          really is (its blade is enchanted with continual      4. T he gang of rascals and pickpockets who
-          flame and it is a mundane weapon).                          once called you their leader.
-     10. A nonmagical crystal ball.                            5. T he bounty hunter who has sworn to bring
-                                                                      you to justice.
-Criminal                                                        6. Your former partner who made off with all
-                                                                      the loot after a big score.
+
+4. A set of fine clothes suitable for nobility.
+5. A genuine document allowing its holder one
+          free release from prison for a non-capital crime.
+6. A genuine deed to a valuable property that is,
+          unfortunately, quite haunted.
+7. An ornate harlequin mask.
+8. C ounterfeit gold coins or costume jewelry
+          apparently worth 100 gold (DC 15 Investigation check to notice they’re fake).
+9. A sword that appears more magical than it
+          really is (its blade is enchanted with continual
+          flame and it is a mundane weapon).
+10. A nonmagical crystal ball.
+
+#### Criminal
+
 As a career criminal you were acquainted with
-murderers, thieves, and those who hunt them. Your               7. T he masked courier who occasionally gives
-new career as an adventurer is, relatively speaking,                  you jobs.
-an honest trade.                                                8. The crime boss to whom you have sworn loyalty
-  Were you a pickpocket? An assassin? A back-                         (or to whom you owe an enormous debt).
-alley mugger? Are you still?                                    9. T he master thief who once stole something
-  Ability Score Increases: +1 to Dexterity and one                    precious from you.
-other ability score.                                            10. T he corrupt noble who ruined your once-
-                                                                      wealthy family.
+murderers, thieves, and those who hunt them. Your
+new career as an adventurer is, relatively speaking,
+an honest trade.
+  Were you a pickpocket? An assassin? A backalley mugger? Are you still?
+
+**Ability Score Increases**: +1 to Dexterity and one
+other ability score.
+
+**Skill Proficiencies**: Stealth, and either Deception
+or Intimidation.
+
+**Tool Proficiencies**: Gaming set, thieves’ tools.
+
+**Suggested Equipment (Cost 26 gold)**: Common
+clothes, dark cloak, thieves’ tools.
+
+**Feature**: Thieves’ Cant. You know thieves’ cant:
+   a set of slang, hand signals, and code terms used
+   by professional criminals. A creature that knows
+   thieves’ cant can hide a short message within a
+   seemingly innocent statement. A listener who
+   knows thieves’ cant understands the message.
+     Thieves’ cant also includes a set of secret written
+   symbols which can convey simple concepts associated with crime such as danger, secret exits, sellers
+   of stolen goods, and whether a location is the
+   territory of a specific gang.
+
+**Adventures and Advancement**: If you pull
+   off several successful jobs or heists, you may
+   be promoted (or reinstated) as a leader in your
+   gang. You may gain the free service of up to 8
+   bandits at any time.
+
+**Connection and Memento**: Roll 1d10,
+   choose, or make up your own.
+
+##### Criminal Connections
+
+1. The master criminal who inducted you into
+        your first gang.
+2. The cleric or herald who convinced you to use
+        your skills for good (and who may be legally
+        responsible for your continued good behavior).
+3. Your sibling or other relative — who also
+        happens to be a representative of the law.
+4. The gang of rascals and pickpockets who
+        once called you their leader.
+5. The bounty hunter who has sworn to bring
+        you to justice.
+6. Your former partner who made off with all
+        the loot after a big score.
+7. The masked courier who occasionally gives
+        you jobs.
+8. The crime boss to whom you have sworn loyalty
+        (or to whom you owe an enormous debt).
+9. The master thief who once stole something
+        precious from you.
+10. The corrupt noble who ruined your once-wealthy family.
+
 
 </section>
 
 <section class="multi-col" id="pg_79">
 
-                                                               Additionally, your cult still seeks to open a
-Criminal Mementos                                            portal, effect an apotheosis, or otherwise cause
-  1.   A golden key to which you haven’t discovered         catastrophe. Eventually you may have to face
-        the lock.                                            the leader of your cult and perhaps even the
-  2. A brand that was burned into your shoulder             being you once worshiped.
-        as punishment for a crime.                             Connection and Memento. Roll 1d10, choose,
-  3. A scar for which you have sworn revenge.               or make up your own.
-  4. T he distinctive mask that gives you your
+##### Criminal Mementos
+
+1. A golden key to which you haven’t discovered
+        the lock.
+2. A brand that was burned into your shoulder
+        as punishment for a crime.
+3. A scar for which you have sworn revenge.
+4. The distinctive mask that gives you your
         nickname (for instance, the Black Mask or
         the Red Fox).
-                                                           Cultist Connections
-  5. A gold coin which reappears in your posses-           1. T he cult leader whom you left for dead.
-        sion a week after you’ve gotten rid of it.          2. T he cleric or herald who showed you the
-  6. T he stolen symbol of a sinister organization;             error of your ways.
-        not even your fence will take it off your hands.    3. The voice which still speaks to you in dreams.
-  7. Documents that incriminate a dangerous                4. T he charismatic cultist whose honeyed words
-        noble or politician.                                     and promises first tempted you.
-  8. T he floor plan of a palace.                          5. T he friend or loved one still in the cult.
-  9. T he calling cards you leave after (or before)        6. Your former best friend who now hunts you
-        you strike.                                              for your desertion of the cult.
-  10. A manuscript written by your mentor: Secret          7. T he relentless inquisitor who hunts you for
-        Exits of the World’s Most Secure Prisons.                your past heresy.
-                                                            8. T he demon which you and your compatriots
-Cultist                                                          accidentally unleashed.
-                                                            9. The self-proclaimed deity who barely escaped
+
+5. A gold coin which reappears in your possession a week after you’ve gotten rid of it.
+6. The stolen symbol of a sinister organization;
+        not even your fence will take it off your hands.
+7. Documents that incriminate a dangerous
+        noble or politician.
+8. The floor plan of a palace.
+9. The calling cards you leave after (or before)
+        you strike.
+10. A manuscript written by your mentor: Secret
+        Exits of the World’s Most Secure Prisons.
+
+#### Cultist
+
 You were a member of a sinister cult. You performed
-                                                                 from their angry disciples after their magic
 ancient rites found in forbidden tomes, seeking to
-                                                                 tricks and fakeries were revealed.
 empower a fiend, a false god, or a terrible being
-                                                            10. T he masked cult leader whose identity you
 from a strange and distant realm.
-                                                                 never learned, but whose cruel voice you
-  Why did you leave the cult? Did you come to
-                                                                 would recognize anywhere.
+
+Why did you leave the cult? Did you come to
 recognize the emptiness of its promises of power?
 Did you witness horrors that shook your faith? Or
 do you still nurture its dark edicts in your heart?
-  Ability Score Increases: +1 to Intelligence and
+
+**Ability Score Increases**: +1 to Intelligence and
 one other ability score.
-  Skill Proficiencies: Religion, and either Arcana
+
+**Skill Proficiencies**: Religion, and either Arcana
 or Deception.
-  Languages: One of your choice.
-  Suggested Equipment (Cost 7 gold): Holy
+
+**Languages**: One of your choice.
+
+**Suggested Equipment (Cost 7 gold)**: Holy
 symbol (amulet or reliquary), common clothes,
 robes, 5 torches.
-      Feature: Forbidden Lore. When you fail
+
+**Feature**: Forbidden Lore. When you fail
    an Arcana or Religion check, you know what
    being or book holds the knowledge you seek—
    finding the book or paying the being’s price is
    another matter.
-      Adventures and Advancement. Members
+
+**Adventures and Advancement**: Members
    of your former order may be hunting you for
    reenlistment, punishment, or both.
+
+Additionally, your cult still seeks to open a
+   portal, effect an apotheosis, or otherwise cause
+   catastrophe. Eventually you may have to face
+   the leader of your cult and perhaps even the
+   being you once worshiped.
+
+**Connection and Memento**: Roll 1d10, choose,
+   or make up your own.
+
+##### Cultist Connections
+
+1. The cult leader whom you left for dead.
+2. The cleric or herald who showed you the
+       error of your ways.
+3. The voice which still speaks to you in dreams.
+4. The charismatic cultist whose honeyed words
+       and promises first tempted you.
+5. The friend or loved one still in the cult.
+6. Your former best friend who now hunts you
+       for your desertion of the cult.
+7. The relentless inquisitor who hunts you for
+       your past heresy.
+8. The demon which you and your compatriots
+       accidentally unleashed.
+9. The self-proclaimed deity who barely escaped
+       from their angry disciples after their magic
+       tricks and fakeries were revealed.
+10. The masked cult leader whose identity you
+       never learned, but whose cruel voice you
+       would recognize anywhere.
 
 </section>
 
 <section class="multi-col" id="pg_80">
 
-Cultist Mementos                                              Entertainer
-     1.   T he sinister tattoo which occasionally speaks     You’re a performer who knows how to dazzle
-           to you.                                            a crowd, an artist but also a professional — you
-     2. The cursed holy symbol which appears in your         never forget to pass the hat after a show.
-           possession each morning no matter how you             Are you a lute-strumming singer? An actor? A
-           try to rid yourself of it.                         poet or author? A tumbler or juggler? Are you a
-     3. T he scar on your palm which aches with              rising talent, or a star with an established following?
-           pain when you disobey the will of your                Ability Score Increases: +1 to Charisma and one
-           former master.                                     other ability score.
-     4. T he curved dagger that carries a secret                Skill Proficiencies: Performance, and either
-           enchantment able only to destroy the being         Acrobatics, Culture, or Persuasion.
-           you once worshiped.                                   Tool Proficiencies: Gaming set, musical instrument.
-     5. T he amulet which is said to grant command              Suggested Equipment (Cost 40 gold): Lute or
-           of a powerful construct.                           other musical instrument, costume.
-     6. A forbidden tome which your cult would kill                Feature: Pay the Piper. In any settlement in
-           to retrieve.                                           which you haven’t made yourself unpopular,
-     7. A n incriminating letter to your cult leader             your performances can earn enough money
-           from their master (a noted noble or politician).       to support yourself and your companions: the
-     8. A compass which points to some distant                   bigger the settlement, the higher your standard
-           location or object.                                    of living, up to a moderate lifestyle in a city.
-     9. A talisman which is said to open a gateway                 Adventures and Advancement. Some of your
-           to the realm of a forgotten god.                       admirers will pay you to plead a cause or smear
-     10. The birthmark which distinguishes you as the            an enemy. If you succeed at several such quests,
-           chosen vessel of a reborn god.                         your fame will grow. You will be welcome at royal
-                                                                  courts, which will support you at a rich lifestyle.
-                                                                    Connection and Memento. Roll 1d10, choose,
-                                                                  or make up your own.
+##### Cultist Mementos
 
-                                                              Entertainer Connections
-                                                                1. Your rival, an equally talented performer.
-                                                                2. T he cruel ringleader of the sinister circus
-                                                                     where you learned your trade.
-                                                                3. A noble who wants vengeance for the song
-                                                                     you wrote about him.
-                                                                4. T he actor who says that there’s always room
-                                                                     in their troupe for you and your companions.
-                                                                5. T he noble who owes you a favor for penning
-                                                                     the love poems that won their spouse.
-                                                                6. Your former partner, a slumming noble with
-                                                                     a good ear and bad judgment.
-                                                                7. T he rival who became successful and famous
-                                                                     by taking credit for your best work.
-                                                                8. T he highly-placed courtier who is always
-                                                                     trying to further your career.
-                                                                9. A jilted lover who wants revenge.
-                                                                10. T he many tavernkeepers and tailors to whom
-                                                                     you owe surprisingly large sums.
+1. The sinister tattoo which occasionally speaks
+           to you.
+2. The cursed holy symbol which appears in your
+           possession each morning no matter how you
+           try to rid yourself of it.
+3. The scar on your palm which aches with
+           pain when you disobey the will of your
+           former master.
+4. The curved dagger that carries a secret
+           enchantment able only to destroy the being
+           you once worshiped.
+5. The amulet which is said to grant command
+           of a powerful construct.
+6. A forbidden tome which your cult would kill
+           to retrieve.
+7. An incriminating letter to your cult leader
+           from their master (a noted noble or politician).
+8. A compass which points to some distant
+           location or object.
+9. A talisman which is said to open a gateway
+           to the realm of a forgotten god.
+10. The birthmark which distinguishes you as the
+           chosen vessel of a reborn god.
+
+#### Entertainer
+
+You’re a performer who knows how to dazzle
+a crowd, an artist but also a professional — you
+never forget to pass the hat after a show.
+   Are you a lute-strumming singer? An actor? A
+poet or author? A tumbler or juggler? Are you a
+rising talent, or a star with an established following?
+
+**Ability Score Increases**: +1 to Charisma and one
+other ability score.
+
+**Skill Proficiencies**: Performance, and either
+Acrobatics, Culture, or Persuasion.
+
+**Tool Proficiencies**: Gaming set, musical instrument.
+
+**Suggested Equipment (Cost 40 gold)**: Lute or
+other musical instrument, costume.
+
+**Feature**: Pay the Piper. In any settlement in
+    which you haven’t made yourself unpopular,
+    your performances can earn enough money
+    to support yourself and your companions: the
+    bigger the settlement, the higher your standard
+    of living, up to a moderate lifestyle in a city.
+
+**Adventures and Advancement**: Some of your
+    admirers will pay you to plead a cause or smear
+    an enemy. If you succeed at several such quests,
+    your fame will grow. You will be welcome at royal
+    courts, which will support you at a rich lifestyle.
+
+**Connection and Memento**: Roll 1d10, choose,
+    or make up your own.
+
+##### Entertainer Connections
+
+1. Your rival, an equally talented performer.
+2. The cruel ringleader of the sinister circus
+       where you learned your trade.
+3. A noble who wants vengeance for the song
+       you wrote about him.
+4. The actor who says that there’s always room
+       in their troupe for you and your companions.
+5. The noble who owes you a favor for penning
+       the love poems that won their spouse.
+6. Your former partner, a slumming noble with
+       a good ear and bad judgment.
+7. The rival who became successful and famous
+       by taking credit for your best work.
+8. The highly-placed courtier who is always
+       trying to further your career.
+9. A jilted lover who wants revenge.
+10. The many tavernkeepers and tailors to whom
+       you owe surprisingly large sums.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </section>
 
 <section class="multi-col" id="pg_81">
 
-Entertainer Mementos
-  1.   Your unfinished masterpiece — if you can find
-                                                              To those dragonborn who live under a dragon’s rule, the
+##### Entertainer Mementos
+
+1. Your unfinished masterpiece — if you can find
+
         inspiration to overcome your writer’s block.
-                                                              threat of exile can strike more terror than the threat of
-  2. Fine clothing suitable for a noble and some
-                                                              execution. Dragonborn exiles often wander alone for
+                                                        f
+2. Fine clothing suitable for a noble and some
+
         reasonably convincing costume jewelry.
-                                                              months or years in the harsh landscapes usually favored
-  3. A love letter from a rich admirer.
-                                                              by their godlike patrons, and most never again find the
-  4. A broken instrument of masterwork quality—
-                                                              community and companionship of their own kind.
+
+3. A love letter from a rich admirer.
+
+4. A broken instrument of masterwork quality—
+
         if repaired, what music you could make on it!
-                                                              Despite all this, many dragonborn exiles find themselves
-  5. A stack of slim poetry volumes you just
-                                                              unaccountably happy, forging friendships with strange,
+
+5. A stack of slim poetry volumes you just
+
         can’t sell.
-                                                              scaleless folk and savoring the unfamiliar freedom that
-  6. Jingling jester’s motley.
-                                                              their new lives can offer.
-  7. A disguise kit.
-  8. Water-squirting wands, knotted scarves,
+
+6. Jingling jester’s motley.
+
+7. A disguise kit.
+8. Water-squirting wands, knotted scarves,
         trick handcuffs, and other tools of a bizarre
         new entertainment trend: a nonmagical
         magic show.
-  9. A stage dagger.
-                                                        Exile Connections
-  10. A letter of recommendation from your mentor       1. T he companions who shared your exile.
-        to a noble or royal court.                       2. T he kindly local who taught you Common.
-                                                         3. T he shopkeeper or innkeeper who took you
-Exile                                                         in and gave you work.
-                                                         4. T he hunters from your native land who
+9. A stage dagger.
+
+10. A letter of recommendation from your mentor
+        to a noble or royal court.
+
+#### Exile
+
 Your homeland is barred to you and you wander
-                                                              pursue you.
+
 strange lands. You will never be mistaken for a local
-                                                         5. T he distant ruler who banished you until you
-but you find ready acceptance among other adven-
-                                                              redeem yourself.
-turers, many of which are as rootless as you are.
-                                                         6. T he community of fellow exiles who have
+
+but you find ready acceptance among other adventurers, many of which are as rootless as you are.
+
   Are you a banished noble? A refugee from war or
-                                                              banded together in a city neighborhood.
+
 from an undead uprising? A dissident or a criminal
-                                                         7. T he acting or carnival troupe which took
-on the run? Or a stranded traveler from an unreach-
-                                                              you in.
-able distant land?
-                                                         8. The suspicious authorities who were convinced
-  Ability Score Increases: +1 to Wisdom and one
-                                                              you were a spy.
+
+on the run? Or a stranded traveler from an unreachable distant land?
+
+**Ability Score Increases**: +1 to Wisdom and one
+
 other ability score.
-                                                         9. Your first friend after your exile: a grizzled
-  Skill Proficiencies: Survival, and either History
-                                                              adventurer who traveled with you.
+
+**Skill Proficiencies**: Survival, and either History
+
 or Performance.
-                                                         10. A well-connected and unscrupulous celebrity
-  Languages: Two of your choice.
-                                                              who hails from your homeland.
-  Suggested Equipment (Cost 7 gold): Traveler’s
+
+**Languages**: Two of your choice.
+
+**Suggested Equipment (Cost 7 gold)**: Traveler’s
 clothes, 10 days rations.
-     Feature: Fellow Traveler. You gain an expertise    Exile Mementos
-   die on Persuasion checks against others who are       1.     A musical instrument which was common in
-   away from their land of birth.                                your homeland.
-     Adventures and Advancement. You may occa-           2.      A memorized collection of poems or sagas.
-   sionally meet others from your native land. Some      3.      A locket containing a picture of your
-   may be friends, and some dire enemies; few will                betrothed from whom you are separated.
-   be indifferent to you. After a few such encoun-       4.       Trade, state, or culinary secrets from your
-   ters, you may become the leader of a faction of                 native land.
-   exiles. Your followers include up to three NPCs       5.        A piece of jewelry given to you by someone
-   of Challenge Rating 1/2 or less, such as scouts.                 you will never see again.
-     Connection and Memento. Roll 1d10, choose,
+
+**Feature**: Fellow Traveler. You gain an expertise
+   die on Persuasion checks against others who are
+   away from their land of birth.
+
+**Adventures and Advancement**: You may occasionally meet others from your native land. Some
+   may be friends, and some dire enemies; few will
+   be indifferent to you. After a few such encounters, you may become the leader of a faction of
+   exiles. Your followers include up to three NPCs
+   of Challenge Rating 1/2 or less, such as scouts.
+
+**Connection and Memento**: Roll 1d10, choose,
    or make up your own.
+
+      To those dragonborn who live under a dragon’s rule, the
+      threat of exile can strike more terror than the threat o
+      execution. Dragonborn exiles often wander alone for
+      months or years in the harsh landscapes usually favored
+      by their godlike patrons, and most never again find the
+      community and companionship of their own kind.
+      Despite all this, many dragonborn exiles find themselves
+      unaccountably happy, forging friendships with strange,
+      scaleless folk and savoring the unfamiliar freedom that
+      their new lives can offer.
+
+##### Exile Connections
+
+1. The companions who shared your exile.
+2. The kindly local who taught you Common.
+3. The shopkeeper or innkeeper who took you
+      in and gave you work.
+4. The hunters from your native land who
+      pursue you.
+5. The distant ruler who banished you until you
+      redeem yourself.
+6. The community of fellow exiles who have
+      banded together in a city neighborhood.
+7. The acting or carnival troupe which took
+      you in.
+8. The suspicious authorities who were convinced
+      you were a spy.
+9. Your first friend after your exile: a grizzled
+      adventurer who traveled with you.
+10. A well-connected and unscrupulous celebrity
+      who hails from your homeland.
+
+##### Exile Mementos
+
+1. A musical instrument which was common in
+         your homeland.
+2. A memorized collection of poems or sagas.
+3. A locket containing a picture of your
+          betrothed from whom you are separated.
+4. Trade, state, or culinary secrets from your
+           native land.
+5. A piece of jewelry given to you by someone
+            you will never see again.
 
 </section>
 
 <section class="multi-col" id="pg_82">
 
-     6. A n inaccurate, ancient map of the land you        6. The druid who — according to the villagers —
-          now live in.                                           laid a drought curse on your land.
-     7. Your incomplete travel journals.                    7. T he village bully who threatened to kill you
-     8. A letter from a relative directing you to               if you ever returned.
-          someone who might be able to help you.            8. T he evil wizard who will stop at nothing to
-     9. A precious cultural artifact you must protect.           take your family heirloom.
-     10. An arrow meant for the heart of your betrayer.    9. Your elder sibling who left searching for
-                                                                 adventure before you did.
-Farmer                                                      10. T he dragon whose foul reek has spoiled
-                                                                 your countryside.
+6. An inaccurate, ancient map of the land you
+          now live in.
+7. Your incomplete travel journals.
+8. A letter from a relative directing you to
+          someone who might be able to help you.
+9. A precious cultural artifact you must protect.
+10. An arrow meant for the heart of your betrayer.
+
+#### Farmer
+
 You were raised a farmer, an occupation where the
 money is short and the work days are long. You’ve
-become an adventurer, a career where the money             Farmer Mementos
-is plentiful but your days — if you’re not careful —        1.   A strange item you dug up in a field: a key,
-may be all too short.                                             a lump of unmeltable metal, a glass dagger.
-   Why did you beat your plowshare into a sword? Do         2. T he bag of beans your mother warned you
-you seek adventure, excitement, or revenge? Do you                not to plant.
-leave behind a thriving farmstead or a smoking ruin?        3. The shovel, pickaxe, pitchfork, or other tool
-   Ability Score Increases: +1 to Wisdom and one                  you used for labor. For you it’s a one-handed
-other ability score.                                              simple melee weapon that deals 1d6 blud-
-   Skill Proficiencies: Nature, and either Animal                 geoning, piercing, or slashing damage.
-Handling or Survival.                                       4. A debt you must pay.
-   Tool Proficiencies: Land vehicles.                       5. A mastiff.
-   Suggested Equipment (Cost 17 gold): Common               6. Your trusty fishing pole.
-clothes, shovel, mule with saddlebags, 5 Supply             7. A corncob pipe.
-(rations).                                                  8. A dried flower from your family garden.
-      Feature: Bit and Bridle. You know how to stow         9. Half of a locket given to you by a missing
-    and transport food. You and one animal under                  sweetheart.
-    your care can each carry additional Supply              10. A family weapon said to have magic powers,
-    equal to your proficiency bonus.                              though it exhibits none at the moment.
-      Adventures and Advancement. You left the
+become an adventurer, a career where the money
+is plentiful but your days — if you’re not careful —
+may be all too short.
+   Why did you beat your plowshare into a sword? Do
+you seek adventure, excitement, or revenge? Do you
+leave behind a thriving farmstead or a smoking ruin?
+
+**Ability Score Increases**: +1 to Wisdom and one
+other ability score.
+
+**Skill Proficiencies**: Nature, and either Animal
+Handling or Survival.
+
+**Tool Proficiencies**: Land vehicles.
+
+**Suggested Equipment (Cost 17 gold)**: Common
+clothes, shovel, mule with saddlebags, 5 Supply
+(rations).
+
+**Feature**: Bit and Bridle. You know how to stow
+    and transport food. You and one animal under
+    your care can each carry additional Supply
+    equal to your proficiency bonus.
+
+**Adventures and Advancement**: You left the
     farm for a reason but you still have an eye for
     land. If you acquire farming property, estates,
     or domains, you can earn twice as much as
     you otherwise would from their harvests, or be
     supported by your lands at a lifestyle one level
     higher than you otherwise would be.
-      Connection and Memento. Roll 1d10,
+
+**Connection and Memento**: Roll 1d10,
     choose, or make up your own.
 
-Farmer Connections
-     1.   T he landowner who foreclosed on your
+##### Farmer Connections
+
+1. The landowner who foreclosed on your
            family land.
-     2.    The thugs who burned your village.
-     3.    The parents who wait for your return.
-     4.    T he strange witch to whom your family
+2. The thugs who burned your village.
+3. The parents who wait for your return.
+4. The strange witch to whom your family
             owes a debt.
-     5.     The retired adventurer who trained you.
+5. The retired adventurer who trained you.
+6. The druid who — according to the villagers —
+     laid a drought curse on your land.
+7. The village bully who threatened to kill you
+     if you ever returned.
+8. The evil wizard who will stop at nothing to
+     take your family heirloom.
+9. Your elder sibling who left searching for
+     adventure before you did.
+10. The dragon whose foul reek has spoiled
+     your countryside.
+
+##### Farmer Mementos
+
+1. A strange item you dug up in a field: a key,
+      a lump of unmeltable metal, a glass dagger.
+2. The bag of beans your mother warned you
+      not to plant.
+3. The shovel, pickaxe, pitchfork, or other tool
+      you used for labor. For you it’s a one-handed
+      simple melee weapon that deals 1d6 bludgeoning, piercing, or slashing damage.
+4. A debt you must pay.
+5. A mastiff.
+6. Your trusty fishing pole.
+7. A corncob pipe.
+8. A dried flower from your family garden.
+9. Half of a locket given to you by a missing
+      sweetheart.
+10. A family weapon said to have magic powers,
+      though it exhibits none at the moment.
 
 </section>
 
 <section class="multi-col" id="pg_83">
 
-                                                             6. A deadly enemy: the tyrant you robbed.
-Folk Hero                                                    7. A kid who wants to follow your footsteps
-You were born to a commoner family, but some event                into danger.
-earned you fame. You’re admired locally, and tales of        8. T he jealous rival who wants to best your
-your deeds have reached the far corners of the world.             monster-slaying prowess, daring deeds, prize
-  Did you win your fame by battling an oppressive                 pie recipe, or whatever else made your famous.
-tyrant? Saving your village from a monster? Or by            9. A secret admirer: the heir or heiress of the
-something more prosaic like winning a wrestling                   oppressive noble you defeated.
-bout or a pie-eating contest?                                10. T he retired adventurer who trained you and
-  Ability Score Increases: +1 to Constitution and                 is now in a bit of trouble.
-one other ability score.
-  Skill Proficiencies: Survival, and either Animal
-Handling or Nature.
-                                                           Folk Hero Mementos
-  Tool Proficiencies: One type of artisan’s tools,           1.   T he mask you used to conceal your identity
-one vehicle.                                                       while fighting oppression (you are only recog-
-  Suggested Equipment (Cost 2–31 gold): Any                        nized as a folk hero while wearing the mask).
-artisan’s tools except alchemist’s supplies,                 2. A necklace bearing a horn, tooth, or claw
-common clothes.                                                    from the monster you defeated.
-      Feature: Local Fame. Unless you conceal                3. A ring given to you by the dead relative
-   your identity, you’re universally recognized and                whose death you avenged.
-   admired near the site of your exploits. You and           4. T he weapon you wrestled from the leader of
-   your companions are treated to a moderate                       the raid on your village.
-   lifestyle in any settlement within 100 miles of           5. T he trophy, wrestling belt, silver pie plate,
-   your Prestige Center.                                           or other prize marking you as the county
-      Adventures and Advancement. Common                           champion.
-   folk come to you with all sorts of problems. If           6. T he famous scar you earned in your struggle
-   you fought an oppressive regime, they bring                     against your foe.
-   you tales of injustice. If you fought a monster, they     7. T he signature weapon which provides you
-   seek you out with monster problems. If you solve                with your nickname.
-   many such predicaments, you become universally            8. T he injury or physical difference by which
-   famous, gaining the benefits of your Local Fame                 your admirers and foes recognize you.
-   feature in every settled land.                            9. T he signal whistle or instrument which you
-      Connection and Memento. Roll 1d10, choose,                   used to summon allies and spook enemies.
-   or make up your own.                                      10. Copies of the ballads and poems written in
-                                                                   your honor.
+#### Folk Hero
 
-Folk Hero Connections
-  1.   T he bard whose song made you legendary
-                                                           Gambler
-                                                           You haven’t met your match at dice or cards. A career
+You were born to a commoner family, but some event
+earned you fame. You’re admired locally, and tales of
+your deeds have reached the far corners of the world.
+  Did you win your fame by battling an oppressive
+tyrant? Saving your village from a monster? Or by
+something more prosaic like winning a wrestling
+bout or a pie-eating contest?
+
+**Ability Score Increases**: +1 to Constitution and
+one other ability score.
+
+**Skill Proficiencies**: Survival, and either Animal
+Handling or Nature.
+
+**Tool Proficiencies**: One type of artisan’s tools,
+one vehicle.
+
+**Suggested Equipment (Cost 2–31 gold)**: Any
+artisan’s tools except alchemist’s supplies,
+common clothes.
+
+**Feature**: Local Fame. Unless you conceal
+   your identity, you’re universally recognized and
+   admired near the site of your exploits. You and
+   your companions are treated to a moderate
+   lifestyle in any settlement within 100 miles of
+   your Prestige Center.
+
+**Adventures and Advancement**: Common
+   folk come to you with all sorts of problems. If
+   you fought an oppressive regime, they bring
+   you tales of injustice. If you fought a monster, they
+   seek you out with monster problems. If you solve
+   many such predicaments, you become universally
+   famous, gaining the benefits of your Local Fame
+   feature in every settled land.
+
+**Connection and Memento**: Roll 1d10, choose,
+   or make up your own.
+
+##### Folk Hero Connections
+
+1. The bard whose song made you legendary
+
+
         and who wants a sequel.
-                                                           of high stakes and daring escapades has taught you
-  2.    Your friend, a traveling merchant whose
-                                                           when to play close to the chest and when to risk it
+
+2. Your friend, a traveling merchant whose
+
          caravan spreads your fame.
-                                                           all — but you haven’t yet learned when to walk away.
-  3.     A deadly enemy: the heir of the oppressive
-                                                             Are you a brilliant student of the game, a charming
+
+3. A deadly enemy: the heir of the oppressive
+
           noble you killed.
-                                                           master of the bluff and counterbluff, or a cheater with
-  4.      A deadly enemy: the mother of the monster
-                                                           fast hands? What turned you to a life of adventure:
+
+4. A deadly enemy: the mother of the monster
+
            you killed.
-                                                           a string of bad luck, or an insatiable thirst for risk?
-  5.       A deadly enemy: the leader of the bandits
-                                                             Ability Score Increases: +1 to Charisma and one
+
+5. A deadly enemy: the leader of the bandits
+
             you defeated.
-                                                           other ability score.
+
+6. A deadly enemy: the tyrant you robbed.
+7. A kid who wants to follow your footsteps
+       into danger.
+8. The jealous rival who wants to best your
+       monster-slaying prowess, daring deeds, prize
+       pie recipe, or whatever else made your famous.
+9. A secret admirer: the heir or heiress of the
+       oppressive noble you defeated.
+10. The retired adventurer who trained you and
+       is now in a bit of trouble.
+
+##### Folk Hero Mementos
+
+1. The mask you used to conceal your identity
+        while fighting oppression (you are only recognized as a folk hero while wearing the mask).
+2. A necklace bearing a horn, tooth, or claw
+        from the monster you defeated.
+3. A ring given to you by the dead relative
+        whose death you avenged.
+4. The weapon you wrestled from the leader of
+        the raid on your village.
+5. The trophy, wrestling belt, silver pie plate,
+        or other prize marking you as the county
+        champion.
+6. The famous scar you earned in your struggle
+        against your foe.
+7. The signature weapon which provides you
+        with your nickname.
+8. The injury or physical difference by which
+        your admirers and foes recognize you.
+9. The signal whistle or instrument which you
+        used to summon allies and spook enemies.
+10. Copies of the ballads and poems written in
+        your honor.
+
+#### Gambler
+
+You haven’t met your match at dice or cards. A career
+of high stakes and daring escapades has taught you
+when to play close to the chest and when to risk it
+all — but you haven’t yet learned when to walk away.
+  Are you a brilliant student of the game, a charming
+master of the bluff and counterbluff, or a cheater with
+fast hands? What turned you to a life of adventure:
+a string of bad luck, or an insatiable thirst for risk?
+
+**Ability Score Increases**: +1 to Charisma and one
+other ability score.
 
 </section>
 
 <section class="multi-col" id="pg_84">
 
-  Skill Proficiencies: Deception, and either Insight
+**Skill Proficiencies**: Deception, and either Insight
 or Sleight of Hand.
-                                                       Gambler Connections
-  Tool Proficiencies: Gaming set (dice set, playing     1. T he mentor you have now surpassed.
-cards set).                                             2. T he duelist who will never forgive you for
-  Suggested Equipment (Cost 16 gold): Fine                   fleecing them.
-clothes, dice set, playing card set.                    3. T he legendary gambler you aspire to beat.
-      Feature: Lady Luck. Each week you may             4. T he friendly rival who always keeps you on
-   attempt a “lucky throw” to support yourself by            your toes.
-   gambling. Roll a d6 to determine the lifestyle       5. T he noble who publicly accused you of
-   you can afford with your week’s winnings (1–2:            cheating.
-   poor, 3–5: moderate, 6: rich).                       6. An ink-stained academic who wants you to test
-      Adventures and Advancement. Once you’ve                a risky theory about how to beat the house.
-   had more than your fair share of lucky throws,       7. T he gang leader who would rather kill you
-   you attract the attention of richer opponents.            than pay up.
-   You add +1 to all your lucky throws. Addition-       8. T he kid who strives to emulate you.
-   ally, you and your friends may be invited to         9. T he cardsharp rival who cheats to win.
-   exclusive games with more at stake than money.       10. T he rival who won something from you that
-      Connection and Memento. Roll 1d10, choose,             you want back.
+
+**Tool Proficiencies**: Gaming set (dice set, playing
+cards set).
+
+**Suggested Equipment (Cost 16 gold)**: Fine
+clothes, dice set, playing card set.
+
+**Feature**: Lady Luck. Each week you may
+   attempt a “lucky throw” to support yourself by
+   gambling. Roll a d6 to determine the lifestyle
+   you can afford with your week’s winnings (1–2:
+   poor, 3–5: moderate, 6: rich).
+
+**Adventures and Advancement**: Once you’ve
+   had more than your fair share of lucky throws,
+   you attract the attention of richer opponents.
+   You add +1 to all your lucky throws. Additionally, you and your friends may be invited to
+   exclusive games with more at stake than money.
+
+**Connection and Memento**: Roll 1d10, choose,
    or make up your own.
-                                                       Gambler Mementos
-                                                        1.   G ambling debts owed to you by someone
-                                                              who’s gone missing.
-                                                        2. Your lucky coin that you’ve always won back
-                                                              after gambling it away.
-                                                        3. The deeds to a monster-infested copper mine,
-                                                              a castle on another plane of existence, and
-                                                              several other valueless properties.
-                                                        4. A pawn shop ticket for a valuable item — if you
-                                                              can gather enough money to redeem it.
-                                                        5. The hard-to-sell heirloom that someone really
-                                                              wants back.
-                                                        6. L oaded dice or marked cards. They grant
-                                                              advantage on gambling checks when used, but
-                                                              can be discovered when carefully examined by
-                                                              someone with the appropriate tool proficiency
-                                                              (dice or playing cards).
-                                                        7. A n invitation to an annual high-stakes game
-                                                              to which you can’t even afford the ante.
-                                                        8. A two-faced coin.
-                                                        9. A torn half of a card — a long-lost relative is
-                                                              said to hold the other half.
-                                                        10. An ugly trinket that its former owner claimed
-                                                              had hidden magical powers.
+
+##### Gambler Connections
+
+1. The mentor you have now surpassed.
+2. The duelist who will never forgive you for
+      fleecing them.
+3. The legendary gambler you aspire to beat.
+4. The friendly rival who always keeps you on
+      your toes.
+5. The noble who publicly accused you of
+      cheating.
+6. An ink-stained academic who wants you to test
+      a risky theory about how to beat the house.
+7. The gang leader who would rather kill you
+      than pay up.
+8. The kid who strives to emulate you.
+9. The cardsharp rival who cheats to win.
+10. The rival who won something from you that
+      you want back.
+
+##### Gambler Mementos
+
+1. G ambling debts owed to you by someone
+       who’s gone missing.
+2. Your lucky coin that you’ve always won back
+       after gambling it away.
+3. The deeds to a monster-infested copper mine,
+       a castle on another plane of existence, and
+       several other valueless properties.
+4. A pawn shop ticket for a valuable item — if you
+       can gather enough money to redeem it.
+5. The hard-to-sell heirloom that someone really
+       wants back.
+6. L oaded dice or marked cards. They grant
+       advantage on gambling checks when used, but
+       can be discovered when carefully examined by
+       someone with the appropriate tool proficiency
+       (dice or playing cards).
+7. An invitation to an annual high-stakes game
+       to which you can’t even afford the ante.
+8. A two-faced coin.
+9. A torn half of a card — a long-lost relative is
+       said to hold the other half.
+10. An ugly trinket that its former owner claimed
+       had hidden magical powers.
+
+
+
+
+
+
+
+
+
+
+
+
 
 </section>
 
 <section class="multi-col" id="pg_85">
 
-Guard                                                    Guard Mementos
-Whether you worked as a sentry, constable, member          1.  Your badge of office, a symbol of an ideal
-of the city watch, or even a knightly order, rich folk          few could live up to.
-used to pay you to protect them. These days you’re         2. Your badge of office, a symbol of a corrupt
-looking after yourself.                                         system you could no longer stomach.
-  Did you stand watch in a throne room or lookout          3. T he arrow-damaged prayer book or playing
-tower? Walk a beat on city streets? Travel with a               card deck that saved your life.
-caravan? Why did you turn in your badge and sword?         4. T he whiskey flask that stood you in good
-  Ability Score Increases: +1 to Strength and one               stead on many cold patrols.
-other ability score.                                       5. Notes about a series of disappearances you
-  Skill Proficiencies: Intimidation, and either                 would have liked to put a stop to.
-Athletics or Investigation.                                6. A broken sword, torn insignia, or other
-  Languages: One of your choice.                                symbol of your disgrace and banishment.
-  Suggested Equipment (Cost 26 gold): Common               7. A tattoo or insignia marking you as part of an
-clothes, halberd, uniform.                                      organization of which you are the last member.
-      Feature: Natural Authority. Commoners and            8. T he fellow guard’s last words which you will
-    civilians sometimes assume you are part of a local          never forget.
-    constabulary force and defer to you.                   9. A letter you were asked to deliver.
-      Adventures and Advancement. When you visit           10. A bloodstained duty roster.
+#### Guard
+
+Whether you worked as a sentry, constable, member
+of the city watch, or even a knightly order, rich folk
+used to pay you to protect them. These days you’re
+looking after yourself.
+  Did you stand watch in a throne room or lookout
+tower? Walk a beat on city streets? Travel with a
+caravan? Why did you turn in your badge and sword?
+
+**Ability Score Increases**: +1 to Strength and one
+other ability score.
+
+**Skill Proficiencies**: Intimidation, and either
+Athletics or Investigation.
+
+**Languages**: One of your choice.
+
+**Suggested Equipment (Cost 26 gold)**: Common
+clothes, halberd, uniform.
+
+**Feature**: Natural Authority. Commoners and
+    civilians sometimes assume you are part of a local
+    constabulary force and defer to you.
+
+**Adventures and Advancement**: When you visit
     the city or countryside you once patrolled you’re
     sure to get embroiled in the same politics that
     drove you out. Should you stick around righting
-                                                         Guildmember
-                                                         It never hurts to be part of a team, and when you’re
-    wrongs, you might accidentally find yourself in      part of a guild opportunities knock at your door.
-    a position of responsibility.                           Are you a member of a trade or artisan’s guild?
-      Connection and Memento. Roll 1d10, choose,         Or an order of mages or monster hunters? Or have
-    or make up your own.                                 you found entry into a secretive guild of thieves
-                                                         or assassins?
-Guard Connections                                           Ability Score Increases: +1 to Constitution and
-                                                         one other ability score.
-  1. The corrupt guard captain who framed you.
-                                                            Skill Proficiencies: Two of your choice.
-  2. T he by-the-book guard captain who found
-                                                            Tool Proficiencies: Either one type of artisan’s
+
+
+    wrongs, you might accidentally find yourself in
+    a position of responsibility.
+
+**Connection and Memento**: Roll 1d10, choose,
+    or make up your own.
+
+##### Guard Connections
+
+1. The corrupt guard captain who framed you.
+
+2. The by-the-book guard captain who found
+
        you in violation of a regulation.
-                                                         tools, musical instrument, or vehicle.
-  3. T he mighty guard captain who taught you
-                                                            Suggested Equipment (Cost 3–52 gold): A set
+
+3. The mighty guard captain who taught you
+
        all you know.
-                                                         of artisan’s tools or musical instrument, traveler’s
-  4. T he informant who tipped you off about
-                                                         clothes, guild badge.
+
+4. The informant who tipped you off about
+
        criminal activity.
-                                                                Feature: Guild Business. While in a city or
-  5. The noble or merchant you protected.
-                                                             town, you can maintain a moderate lifestyle by
-  6. The comrade or superior officer you admired.
-                                                             plying your trade. Furthermore, the guild occa-
-  7. T he villain who kidnapped the person you
-                                                             sionally informs you of jobs that need doing.
+
+5. The noble or merchant you protected.
+
+6. The comrade or superior officer you admired.
+
+7. The villain who kidnapped the person you
+
        were charged to protect.
-                                                             Completing such a job might require performing
-  8. Your betrayer, the one person you didn’t think
-                                                             a downtime activity, or it might require a full
+
+8. Your betrayer, the one person you didn’t think
+
        to mistrust.
-                                                             adventure. The guild provides a modest reward
-  9. T he noble or merchant who had everyone in
-                                                             if you’re successful.
+
+9. The noble or merchant who had everyone in
+
        their pocket.
-                                                                Adventures and Advancement. Once you
-  10. The diviner wizard who could usually provide
-                                                             have completed several quests or endeavors
+
+10. The diviner wizard who could usually provide
+
        you with the missing piece of a puzzle.
-                                                             advancing guild business, you may be promoted
+
+##### Guard Mementos
+
+1. Your badge of office, a symbol of an ideal
+       few could live up to.
+2. Your badge of office, a symbol of a corrupt
+       system you could no longer stomach.
+3. The arrow-damaged prayer book or playing
+       card deck that saved your life.
+4. The whiskey flask that stood you in good
+       stead on many cold patrols.
+5. Notes about a series of disappearances you
+       would have liked to put a stop to.
+6. A broken sword, torn insignia, or other
+       symbol of your disgrace and banishment.
+7. A tattoo or insignia marking you as part of an
+       organization of which you are the last member.
+8. The fellow guard’s last words which you will
+       never forget.
+9. A letter you were asked to deliver.
+10. A bloodstained duty roster.
+
+#### Guildmember
+
+It never hurts to be part of a team, and when you’re
+part of a guild opportunities knock at your door.
+   Are you a member of a trade or artisan’s guild?
+Or an order of mages or monster hunters? Or have
+you found entry into a secretive guild of thieves
+or assassins?
+
+**Ability Score Increases**: +1 to Constitution and
+one other ability score.
+
+**Skill Proficiencies**: Two of your choice.
+
+**Tool Proficiencies**: Either one type of artisan’s
+tools, musical instrument, or vehicle.
+
+**Suggested Equipment (Cost 3–52 gold)**: A set
+of artisan’s tools or musical instrument, traveler’s
+clothes, guild badge.
+
+**Feature**: Guild Business. While in a city or
+    town, you can maintain a moderate lifestyle by
+    plying your trade. Furthermore, the guild occasionally informs you of jobs that need doing.
+    Completing such a job might require performing
+    a downtime activity, or it might require a full
+    adventure. The guild provides a modest reward
+    if you’re successful.
+
+**Adventures and Advancement**: Once you
+    have completed several quests or endeavors
+    advancing guild business, you may be promoted
+
 
 </section>
 
 <section class="multi-col" id="pg_86">
 
-                                                               4. T he agent of a rival guild who is trying to
-                                                                    steal secrets.
-                                                               5. T he jealous teacher who took credit for your
-                                                                    work and got you expelled from the guild.
-                                                               6. T he guild quartermaster who stocks goods of
-                                                                    dubious legality.
-                                                               7. T he friendly guild officer who always saves
-                                                                    you the most interesting assignments.
-                                                               8. T he rivals who always compete for the same
-                                                                    guild jobs.
-                                                               9. The noble who owes you big.
-                                                               10. Your guild master’s ambitious second-in-
-                                                                    command who is recruiting allies for a coup.
 
-                                                             Guildmember Mementos
-                                                              1–2. Artisans Guild or Entertainers Guild: An
-                                                                    incomplete masterpiece which your mentor
-                                                                    never finished.
-                                                               3. E xplorers Guild: A roll of incomplete maps
-                                                                    each with a reward for completion.
-                                                               4. L aborers Guild: A badge entitling you to a
-                                                                    free round of drinks at most inns and taverns.
-                                                               5. Adventurers Guild: A request from a circus
-                                                                    to obtain live exotic animals.
-                                                               6. Bounty Hunters Guild: A set of manacles
-                                                                    and a bounty on a fugitive who has already
-                                                                    eluded you once.
-                                                               7. M ages Guild: The name of a wizard who
-                                                                    has created a rare version of a spell that the
-                                                                    guild covets.
-      to guild officer. You gain access to more lucrative      8. M onster Hunters Guild: A bounty, with
-      contracts. In addition, the guild supports you at a           no time limit, on a monster far beyond
-      moderate lifestyle without you having to work.                your capability.
-        Connection and Memento. Roll 1d10, choose,             9. Archaeologists Guild: A map marking the
-      or make up your own.                                          entrance of a distant dungeon.
-                                                               10. Thieves Guild: Blueprints of a bank, casino,
-                                                                    mint, or other rich locale.
-Guildmember Connections
-     1.  Your guild master who occasionally has secret
-          missions for groups which can keep their
-                                                             Hermit
-                                                             You lived for years alone in a remote shrine, cave,
-          mouths shut.
-                                                             monastery, or elsewhere away from the world. Among
-     2. Members of a rival guild who might or might
-                                                             your daily tasks you had lots of time for introspection.
-          not stoop to violence.
-                                                               Why were you alone? Were you performing
-     3. T he master who, recognizing your talent,
-                                                             penance? In exile or hiding? Tending a shrine or
-          risked all to teach you dangerous guild secrets.
-                                                             holy spot? Grieving?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      to guild officer. You gain access to more lucrative
+      contracts. In addition, the guild supports you at a
+      moderate lifestyle without you having to work.
+
+**Connection and Memento**: Roll 1d10, choose,
+      or make up your own.
+
+##### Guildmember Connections
+
+1. Your guild master who occasionally has secret missions for groups which can
+   keep their mouths shut.
+2. Members of a rival guild who might or might not stoop to violence.
+3. The master who, recognizing your talent, risked all to teach you dangerous
+   guild secrets.
+4. The agent of a rival guild who is trying to steal secrets.
+5. The jealous teacher who took credit for your work and got you expelled from
+   the guild.
+6. The guild quartermaster who stocks goods of dubious legality.
+7. The friendly guild officer who always saves you the most interesting
+   assignments.
+8. The rivals who always compete for the same guild jobs.
+9. The noble who owes you big.
+10. Your guild master’s ambitious second-in-command who is recruiting allies for a coup.
+
+##### Guildmember Mementos
+
+ 1–2. Artisans Guild or Entertainers Guild: An
+       incomplete masterpiece which your mentor
+       never finished.
+3. E xplorers Guild: A roll of incomplete maps
+       each with a reward for completion.
+4. L aborers Guild: A badge entitling you to a
+       free round of drinks at most inns and taverns.
+5. Adventurers Guild: A request from a circus
+       to obtain live exotic animals.
+6. Bounty Hunters Guild: A set of manacles
+       and a bounty on a fugitive who has already
+       eluded you once.
+7. M ages Guild: The name of a wizard who
+       has created a rare version of a spell that the
+       guild covets.
+8. M onster Hunters Guild: A bounty, with
+       no time limit, on a monster far beyond
+       your capability.
+9. Archaeologists Guild: A map marking the
+       entrance of a distant dungeon.
+10. Thieves Guild: Blueprints of a bank, casino,
+       mint, or other rich locale.
+
+#### Hermit
+
+You lived for years alone in a remote shrine, cave,
+monastery, or elsewhere away from the world. Among
+your daily tasks you had lots of time for introspection.
+  Why were you alone? Were you performing
+penance? In exile or hiding? Tending a shrine or
+holy spot? Grieving?
 
 </section>
 
 <section class="multi-col" id="pg_87">
 
-  Ability Score Increases: +1 to Wisdom and one
+**Ability Score Increases**: +1 to Wisdom and one
 other ability score.
-                                                         Hermit Mementos
-  Skill Proficiencies: Religion, and either Medicine       1.  T he (possibly unhinged) manifesto, encyclo-
-or Survival.                                                    pedia, or theoretical work that you spent so
-  Tool Proficiencies: Herbalism kit.                            much time on.
-  Suggested Equipment (Cost 13 gold): Healer’s             2. T he faded set of fine clothes you preserved
-satchel, herbalism kit, common clothes, 7 days                  for so many years.
-rations, and a prayer book, prayer wheel, or               3. T he signet ring bearing the family crest that
-prayer beads.                                                   you were ashamed of for years and years.
-     Feature: Inner Voice. You occasionally hear a         4. T he book of forbidden secrets that led you
-   voice — perhaps your conscience, perhaps a higher            to your isolated refuge.
-   power — which you have come to trust. It told           5. T he beetle, mouse, or other small creature
-   you to go into seclusion, and then it advised you            which was your only companion for so long.
-   when to rejoin the world. You think it is leading       6. T he seemingly nonmagical item that your
-   you to your destiny (consult with your Narrator              inner voice says is important.
-   about this feature.)                                    7. T he magic-defying clay tablets you spent
-     Adventures and Advancement. Your inner                     years translating.
-   voice may occasionally prompt you to accept             8. The holy relic you were duty bound to protect.
-   certain adventure opportunities or to avoid             9. The meteor metal you found in a crater the day
-   certain actions. You are free to obey or disobey             you first heard your inner voice.
-   this voice. Eventually however it may lead you          10. Your ridiculous-looking sun hat.
+
+**Skill Proficiencies**: Religion, and either Medicine
+or Survival.
+
+**Tool Proficiencies**: Herbalism kit.
+
+**Suggested Equipment (Cost 13 gold)**: Healer’s
+satchel, herbalism kit, common clothes, 7 days
+rations, and a prayer book, prayer wheel, or
+prayer beads.
+
+**Feature**: Inner Voice. You occasionally hear a
+   voice — perhaps your conscience, perhaps a higher
+   power — which you have come to trust. It told
+   you to go into seclusion, and then it advised you
+   when to rejoin the world. You think it is leading
+   you to your destiny (consult with your Narrator
+   about this feature.)
+
+**Adventures and Advancement**: Your inner
+   voice may occasionally prompt you to accept
+   certain adventure opportunities or to avoid
+   certain actions. You are free to obey or disobey
+   this voice. Eventually however it may lead you
    to a special revelation, adventure, or treasure.
-     Connection and Memento. Roll 1d10,                  Marauder
-   choose, or make up your own.                          You were a member of an outlaw band. You might
-                                                         have been part of a troop of cutthroat bandits, or
-Hermit Connections                                       a resistance movement battling a tyrant, or a pirate
-                                                         fleet. You lived outside of settled lands, and your
-  1.   T he high priest who banished you to the
-                                                         name was a terror to rich travelers.
+
+**Connection and Memento**: Roll 1d10,
+   choose, or make up your own.
+
+##### Hermit Connections
+
+1. The high priest who banished you to the
+
         wilderness until you repent your heresy.
-                                                            How did you join your outlaw band? Why did
-  2. T he inquisitor who hunts you even through
-                                                         you leave it — or did you?
+
+2. The inquisitor who hunts you even through
+
         the most solitary wildlands.
-                                                            Ability Score Increases: +1 to Dexterity and one
-  3. T he supernatural patron whose temptations
-                                                         other ability score.
+
+3. The supernatural patron whose temptations
+
         and gifts you seek to reject.
-                                                            Skill Proficiencies: Survival, and either Intimida-
-  4. The inner voice you only hear in solitude.
-                                                         tion or Stealth.
-  5. T he mentor who trained you in silent
-                                                            Tool Proficiencies: One type of artisan’s tools
+
+4. The inner voice you only hear in solitude.
+
+5. The mentor who trained you in silent
+
         contemplation — until they mysteriously
-                                                         or vehicle.
+
         turned their back on their own teachings.
-                                                            Suggested Equipment (Cost 4 gold): Traveler’s
-  6. T he villain who destroyed the shreds of your
-                                                         clothes, signal whistle, tent (one person).
+
+6. The villain who destroyed the shreds of your
+
         original, worldly life.
-                                                               Feature: Secret Ways. When you navigate while
-  7. T he noble relatives who seek to return you to
-                                                             traveling, pursuers have disadvantage on checks
+
+7. The noble relatives who seek to return you to
+
         the life you rejected.
-                                                             made to track your group. Additionally, you can
-  8. The religious superior whose blasphemies scan-
-                                                             travel stealthily at a normal pace.
-        dalized you into fleeing your religious order.
-                                                               Adventures and Advancement. Allies and
-  9. T he angel who delivered you a prophecy.
-                                                             informants occasionally give you tips about the
-  10. T he mysterious person you glimpsed several
-                                                             whereabouts of poorly-guarded loot. After a few
+
+8. The religious superior whose blasphemies scandalized you into fleeing your religious order.
+
+9. The angel who delivered you a prophecy.
+
+10. The mysterious person you glimpsed several
+
         times from a distance — unless it was a
-                                                             such scores, you may gain the free service of up
+
         hallucination.
-                                                             to 8 bandits.
+
+##### Hermit Mementos
+
+1. The (possibly unhinged) manifesto, encyclopedia, or theoretical work that you spent so
+       much time on.
+2. The faded set of fine clothes you preserved
+       for so many years.
+3. The signet ring bearing the family crest that
+       you were ashamed of for years and years.
+4. The book of forbidden secrets that led you
+       to your isolated refuge.
+5. The beetle, mouse, or other small creature
+       which was your only companion for so long.
+6. The seemingly nonmagical item that your
+       inner voice says is important.
+7. The magic-defying clay tablets you spent
+       years translating.
+8. The holy relic you were duty bound to protect.
+9. The meteor metal you found in a crater the day
+       you first heard your inner voice.
+10. Your ridiculous-looking sun hat.
+
+#### Marauder
+
+You were a member of an outlaw band. You might
+have been part of a troop of cutthroat bandits, or
+a resistance movement battling a tyrant, or a pirate
+fleet. You lived outside of settled lands, and your
+name was a terror to rich travelers.
+   How did you join your outlaw band? Why did
+you leave it — or did you?
+
+**Ability Score Increases**: +1 to Dexterity and one
+other ability score.
+
+**Skill Proficiencies**: Survival, and either Intimidation or Stealth.
+
+**Tool Proficiencies**: One type of artisan’s tools
+or vehicle.
+
+**Suggested Equipment (Cost 4 gold)**: Traveler’s
+clothes, signal whistle, tent (one person).
+
+**Feature**: Secret Ways. When you navigate while
+    traveling, pursuers have disadvantage on checks
+    made to track your group. Additionally, you can
+    travel stealthily at a normal pace.
+
+**Adventures and Advancement**: Allies and
+    informants occasionally give you tips about the
+    whereabouts of poorly-guarded loot. After a few
+    such scores, you may gain the free service of up
+    to 8 bandits.
+
 
 </section>
 
 <section class="multi-col" id="pg_88">
 
-        Connection and Memento. Roll 1d10, choose,
-      or make up your own.                                   Noble
-                                                             You come from a family with hereditary power.
-                                                             Since you’re taking up a life of adventuring, it’s quite
-Marauder Connections                                         likely that you’re a second child or more distant heir
-     1.   Your nemesis: a naval captain or captain of the   with no vast inheritance to look forward to. You’ve
-           guard who thwarted you on several occasions.      got to make your own way in the world with only
-     2. Your mentor: a charismatic pirate captain.           your years of training from armsmasters and private
-     3. T he stylish highway robber who taught you          tutors, your many rich relatives and friends, and your
-           the trade.                                        not inconsiderable personal wealth.
-     4. The local noble who pursues you obsessively.            How rich and powerful is your noble family?
-     5. T he three outlaws who hold the other three         Will the titled head of the family help you out of
-           pieces of your treasure map.                      trouble? What is your family’s coat of arms or
-     6. T he marauder chief who betrayed you and            heraldic symbol?
-           the rest of the gang in exchange for freedom.        Ability Score Increases: +1 to Strength and one
-     7. The child you became an outlaw to protect.           other ability score.
-     8. T he cleric who converted you to a life of law         Skill Proficiencies: Culture, History, and either
-           and faith.                                        Animal Handling or Persuasion.
-     9. T he scholarly old bandit whose inventions             Tool Proficiencies: One gaming set.
-           gave you an edge against the pursuing                Languages: One of your choice.
-           authorities.                                         Suggested Equipment (Cost 16 gold): clothes,
-     10. Your best friend — who is serving a life           signet ring, writ detailing your family tree.
-           sentence for your shared crime.                          Feature: High Society. You know of — or
-                                                                 personally know — most of the noble families for
-Marauder Mementos                                                hundreds of miles. In most settled areas you (and
-                                                                 possibly your companions, if well-behaved) can
-     1.   T he eerie mask by which your victims
-                                                                 find a noble host who will feed you, shelter you,
+**Connection and Memento**: Roll 1d10, choose,
+      or make up your own.
+
+##### Marauder Connections
+
+1. Your nemesis: a naval captain or captain of the
+           guard who thwarted you on several occasions.
+2. Your mentor: a charismatic pirate captain.
+3. The stylish highway robber who taught you
+           the trade.
+4. The local noble who pursues you obsessively.
+5. The three outlaws who hold the other three
+           pieces of your treasure map.
+6. The marauder chief who betrayed you and
+           the rest of the gang in exchange for freedom.
+7. The child you became an outlaw to protect.
+8. The cleric who converted you to a life of law
+           and faith.
+9. The scholarly old bandit whose inventions
+           gave you an edge against the pursuing
+           authorities.
+10. Your best friend — who is serving a life
+           sentence for your shared crime.
+
+##### Marauder Mementos
+
+1. The eerie mask by which your victims
+
            know you.
-                                                                 and offer you a rich lifestyle.
-     2. The one item that you wish you hadn’t stolen.
-                                                                    Adventures and Advancement. Your family
-     3. A signet ring marking you as heir to a
-                                                                 may ask you for one or two little favors: convince
+
+2. The one item that you wish you hadn’t stolen.
+
+3. A signet ring marking you as heir to a
+
            seized estate.
-                                                                 this relative to marry a family-approved spouse,
-     4. A locket containing a picture of the one who
-                                                                 slay that family foe in a duel, serve under a liege
+
+4. A locket containing a picture of the one who
+
            betrayed you.
-                                                                 lord in a battle. If you advance your family’s
-     5. A broken compass.
-                                                                 fortunes, you may earn a knighthood along with
-     6. A love token from the young heir to a fortune.
-                                                                 the free service of a retinue of servants and up
-     7. Half of a torn officer’s insignia.
-                                                                 to 8 guards.
-     8. T he hunter’s horn which members of your
-                                                                    Connection and Memento. Roll 1d10, choose,
+
+5. A broken compass.
+
+6. A love token from the young heir to a fortune.
+
+7. Half of a torn officer’s insignia.
+
+8. The hunter’s horn which members of your
+
            band use to call allies.
-                                                                 or make up your own.
-     9. A wanted poster bearing your face.
-     10. Your unfinished thesis from your previous
-           life as an honest scholar.                        Noble Connections
-                                                               1.  Your perfect elder sibling to whom you never
-                                                                    seem to measure up.
-                                                               2. T he treacherous noble who slaughtered or
-                                                                    scattered your family and is now living in
-                                                                    your ancestral home.
+
+9. A wanted poster bearing your face.
+10. Your unfinished thesis from your previous
+           life as an honest scholar.
+
+#### Noble
+
+You come from a family with hereditary power.
+Since you’re taking up a life of adventuring, it’s quite
+likely that you’re a second child or more distant heir
+with no vast inheritance to look forward to. You’ve
+got to make your own way in the world with only
+your years of training from armsmasters and private
+tutors, your many rich relatives and friends, and your
+not inconsiderable personal wealth.
+   How rich and powerful is your noble family?
+Will the titled head of the family help you out of
+trouble? What is your family’s coat of arms or
+heraldic symbol?
+
+**Ability Score Increases**: +1 to Strength and one
+other ability score.
+
+**Skill Proficiencies**: Culture, History, and either
+Animal Handling or Persuasion.
+
+**Tool Proficiencies**: One gaming set.
+
+**Languages**: One of your choice.
+
+**Suggested Equipment (Cost 16 gold)**: clothes,
+signet ring, writ detailing your family tree.
+
+**Feature**: High Society. You know of — or
+    personally know — most of the noble families for
+    hundreds of miles. In most settled areas you (and
+    possibly your companions, if well-behaved) can
+    find a noble host who will feed you, shelter you,
+    and offer you a rich lifestyle.
+
+**Adventures and Advancement**: Your family
+    may ask you for one or two little favors: convince
+    this relative to marry a family-approved spouse,
+    slay that family foe in a duel, serve under a liege
+    lord in a battle. If you advance your family’s
+    fortunes, you may earn a knighthood along with
+    the free service of a retinue of servants and up
+    to 8 guards.
+
+**Connection and Memento**: Roll 1d10, choose,
+    or make up your own.
+
+##### Noble Connections
+
+1. Your perfect elder sibling to whom you never
+       seem to measure up.
+2. The treacherous noble who slaughtered or
+       scattered your family and is now living in
+       your ancestral home.
+
+
+
 
 </section>
 
 <section class="multi-col" id="pg_89">
 
-                                                        6. A n extremely fashionable and excessively
-                                                             large hat.
-                                                        7. A visible scar earned in battle or in a duel.
-                                                        8. A set of common clothes and a secret
-                                                             commoner identity.
-                                                        9. IOUs of dubious value that were earned in
-                                                             games of chance against other nobles.
-                                                        10. A letter from a friend begging for help.
 
-                                                      Outlander
-                                                      You lived far from the farms and fields of civili-
-                                                      zation. You know the beauties and the dangers of
-                                                      the wilderness.
-                                                        Were you part of a nomadic tribe? A hunter or
-                                                      guide? A lone wanderer or explorer? A guardian
-                                                      of civilization against monsters, or of the old ways
-                                                      against civilization?
- 3. Your family servant, a retired adventurer who      Ability Score Increases: +1 to Constitution and
-      taught you more about battle than any fancy     one other ability score.
-      dueling master.                                   Skill Proficiencies: Survival, and either Athletics
- 4. The foppish friend you carouse with.              or Intimidation.
- 5. T he common-born sweetheart that your              Tool Proficiencies: Herbalism kit.
-      family forbid you from seeing again.              Languages: One of your choice.
- 6. T he fugitive head of your family whose            Suggested Equipment (Cost 11 gold): Traveler’s
-      rebellion caused your family’s lands to be      clothes, waterskin, healer’s satchel, 7 days rations.
-      seized and titles to be redistributed.                Feature: Trader. If you’re in or near the
- 7. Your foe, the heir of a rival house, with whom      wilderness and have a trading relationship with
-      you have dueled twice.                             a tribe, settlement, or other nearby group, you
- 8. T he crime boss to whom your family is in           can maintain a moderate lifestyle for yourself
-      massive debt.                                      and your companions by trading the products
- 9. T he scion of an allied family to whom you          of your hunting and gathering.
-      were betrothed from birth.                            Adventures and Advancement. During your
- 10. T he eccentric knight for whom you trained         travels, wilderness dwellers may come to you for
-      as a squire or page.                               help battling monsters and other dangers. If you
-                                                         succeed in several such adventures, you may earn
-Noble Mementos                                           the freely given aid of up to 8 warriors.
- 1. A shield or tabard bearing your coat of arms.           Connection and Memento. Roll 1d10, choose,
- 2. A keepsake or love letter from a high-born         or make up your own.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Your family servant, a retired adventurer who
+      taught you more about battle than any fancy
+      dueling master.
+4. The foppish friend you carouse with.
+5. The common-born sweetheart that your
+      family forbid you from seeing again.
+6. The fugitive head of your family whose
+      rebellion caused your family’s lands to be
+      seized and titles to be redistributed.
+7. Your foe, the heir of a rival house, with whom
+      you have dueled twice.
+8. The crime boss to whom your family is in
+      massive debt.
+9. The scion of an allied family to whom you
+      were betrothed from birth.
+10. The eccentric knight for whom you trained
+      as a squire or page.
+
+##### Noble Mementos
+
+1. A shield or tabard bearing your coat of arms.
+2. A keepsake or love letter from a high-born
      sweetheart.
- 3. A n heirloom weapon — though it’s not            Outlander Connections
-     magical, it has a name and was used for            1. A tribal chief who owes a favor.
-     mighty deeds.                                      2. T he chief of a band of marauders who has a
- 4. A letter of recommendation to a royal court.            grudge against you.
- 5. Perfumed handkerchiefs suitable for blocking       3. A hag to whom you owe a favor.
-     the smell of commoners.                            4. A n alchemist or wizard who frequently gives
-                                                            you requests for rare herbs or trophies.
+3. An heirloom weapon — though it’s not
+     magical, it has a name and was used for
+     mighty deeds.
+4. A letter of recommendation to a royal court.
+5. Perfumed handkerchiefs suitable for blocking
+     the smell of commoners.
+6. An extremely fashionable and excessively
+        large hat.
+7. A visible scar earned in battle or in a duel.
+8. A set of common clothes and a secret
+        commoner identity.
+9. IOUs of dubious value that were earned in
+        games of chance against other nobles.
+10. A letter from a friend begging for help.
+
+ #### Outlander
+
+ You lived far from the farms and fields of civilization. You know the beauties and the dangers of
+ the wilderness.
+   Were you part of a nomadic tribe? A hunter or
+ guide? A lone wanderer or explorer? A guardian
+ of civilization against monsters, or of the old ways
+ against civilization?
+
+**Ability Score Increases**: +1 to Constitution and
+ one other ability score.
+
+**Skill Proficiencies**: Survival, and either Athletics
+ or Intimidation.
+
+**Tool Proficiencies**: Herbalism kit.
+
+**Languages**: One of your choice.
+
+**Suggested Equipment (Cost 11 gold)**: Traveler’s
+ clothes, waterskin, healer’s satchel, 7 days rations.
+
+**Feature**: Trader. If you’re in or near the
+    wilderness and have a trading relationship with
+    a tribe, settlement, or other nearby group, you
+    can maintain a moderate lifestyle for yourself
+    and your companions by trading the products
+    of your hunting and gathering.
+
+**Adventures and Advancement**: During your
+    travels, wilderness dwellers may come to you for
+    help battling monsters and other dangers. If you
+    succeed in several such adventures, you may earn
+    the freely given aid of up to 8 warriors.
+
+**Connection and Memento**: Roll 1d10, choose,
+    or make up your own.
+
+##### Outlander Connections
+
+1. A tribal chief who owes a favor.
+2. The chief of a band of marauders who has a
+       grudge against you.
+3. A hag to whom you owe a favor.
+4. An alchemist or wizard who frequently gives
+       you requests for rare herbs or trophies.
+
 
 </section>
 
 <section class="multi-col" id="pg_90">
 
-     5. A unicorn you’ve glimpsed but never been              Suggested Equipment (Cost 16 gold): Bottle of ink,
-          able to approach.                                  ink pen, 50 sheets of parchment, common clothes.
-     6. A nother outlander: your former best friend              Feature: Library Privileges. As a fellow or
-          who is now a bitter rival.                            friend of several universities you have visiting
-     7. A wise oracle who knows most of what                   access to the great libraries, most of which are
-          happens in the wilderness and will reveal it          off-limits to the general public. With enough
-          for a price.                                          time spent in a library, you can uncover most of
-     8. A zany prospector who knows the wild lands             the answers you seek (any question answerable
-          almost as well as you.                                with a DC 20 Arcana, Culture, Engineering,
-     9. A circus or arena owner who will pay for live          History, Nature, or Religion check).
-          animals not yet in their menagerie.                     Adventures and Advancement. When you
-     10. A highly civilized poet or painter who has paid       visit libraries and universities you tend to be
-          you to guide them to wild and inspiring locales.      asked for help in your role as a comparatively
-                                                                rough-and-tumble adventurer. After fetching a
-Outlander Mementos                                              few bits of esoteric knowledge and settling a few
-                                                                academic disputes, you may be granted access to
-     1.  A trophy from the hunt of a mighty beast,
-                                                                the restricted areas of the library (which contain
+5. A unicorn you’ve glimpsed but never been
+          able to approach.
+6. A nother outlander: your former best friend
+          who is now a bitter rival.
+7. A wise oracle who knows most of what
+          happens in the wilderness and will reveal it
+          for a price.
+8. A zany prospector who knows the wild lands
+          almost as well as you.
+9. A circus or arena owner who will pay for live
+          animals not yet in their menagerie.
+10. A highly civilized poet or painter who has paid
+          you to guide them to wild and inspiring locales.
+
+##### Outlander Mementos
+
+1. A trophy from the hunt of a mighty beast,
+
           such as a phase monster-horn helmet.
-                                                                darker secrets and deeper mysteries, such as those
-     2. A trophy from a battle against a fierce monster,
-                                                                answerable with a DC 25 Arcana, Culture, Engi-
+
+2. A trophy from a battle against a fierce monster,
+
           such as a still-wriggling troll finger.
-                                                                neering, History, Nature, or Religion check).
-     3. A stone from a holy druidic shrine.
-                                                                  Connection and Memento. Roll 1d10, choose,
-     4. Tools appropriate to your home terrain, such
-                                                                or make up your own.
+
+3. A stone from a holy druidic shrine.
+
+4. Tools appropriate to your home terrain, such
+
           as pitons or snowshoes.
-     5. H and-crafted leather armor, hide armor,
-          or clothing.                                       Sage Connections
-     6. The hand axe you made yourself.                        1.   Your rival who always seems to be one step
-     7. A gift from a dryad or faun.                                 ahead of you in the research race.
-     8. Trading goods worth 30 gold, such as furs or          2. T he college dean who banished you for
-          rare herbs.                                                conduct unbefitting a research fellow.
-     9. A tiny whistle given to you by a sprite.               3. A former student of yours who has become
-     10. An incomplete map.                                          a dangerous wizard.
-                                                               4. The professor who took credit for your research.
-Sage                                                           5. T he rival sage whose cruel nickname for you
-                                                                     has made you a laughingstock.
+5. H and-crafted leather armor, hide armor,
+          or clothing.
+6. The hand axe you made yourself.
+7. A gift from a dryad or faun.
+8. Trading goods worth 30 gold, such as furs or
+          rare herbs.
+9. A tiny whistle given to you by a sprite.
+10. An incomplete map.
+
+#### Sage
+
 You are a seeker of the world’s truths and an expert
-in your chosen field, with esoteric knowledge at               6. T he alchemist who will pay for bizarre
-your fingertips, or at the farthest, in a book you                   monster trophies and other ingredients —
-vaguely remember.                                                    no questions asked.
-  Why have you left the confines of the library                7. T he peer with a competing cosmological
-to explore the wider world? Do you seek ancient                      theory that causes endless friendly bickering.
-wisdom? Power? The answer to a specific question?              8. T he noble who recognized your intelligence
-Reinstatement in your former institution?                            at a young age and sponsored your entrance
-  Ability Score Increases: +1 to Intelligence and                    into academia.
-one other ability score.                                       9. A talented apprentice who ran away after
-  Skill Proficiencies: History, and either Arcana,                   mastering magical power but not the theoret-
-Culture, Engineering, or Religion.                                   ical foundation to control it.
-  Languages: Two of your choice.                               10. T he invading general who burned the library
-                                                                     that was once your home.
+in your chosen field, with esoteric knowledge at
+your fingertips, or at the farthest, in a book you
+vaguely remember.
+  Why have you left the confines of the library
+to explore the wider world? Do you seek ancient
+wisdom? Power? The answer to a specific question?
+Reinstatement in your former institution?
+
+**Ability Score Increases**: +1 to Intelligence and
+one other ability score.
+
+**Skill Proficiencies**: History, and either Arcana,
+Culture, Engineering, or Religion.
+
+**Languages**: Two of your choice.
+
+**Suggested Equipment (Cost 16 gold)**: Bottle of ink,
+ink pen, 50 sheets of parchment, common clothes.
+
+**Feature**: Library Privileges. As a fellow or
+   friend of several universities you have visiting
+   access to the great libraries, most of which are
+   off-limits to the general public. With enough
+   time spent in a library, you can uncover most of
+   the answers you seek (any question answerable
+   with a DC 20 Arcana, Culture, Engineering,
+   History, Nature, or Religion check).
+
+**Adventures and Advancement**: When you
+   visit libraries and universities you tend to be
+   asked for help in your role as a comparatively
+   rough-and-tumble adventurer. After fetching a
+   few bits of esoteric knowledge and settling a few
+   academic disputes, you may be granted access to
+   the restricted areas of the library (which contain
+   darker secrets and deeper mysteries, such as those
+   answerable with a DC 25 Arcana, Culture, Engineering, History, Nature, or Religion check).
+
+**Connection and Memento**: Roll 1d10, choose,
+   or make up your own.
+
+##### Sage Connections
+
+1. Your rival who always seems to be one step
+        ahead of you in the research race.
+2. The college dean who banished you for
+        conduct unbefitting a research fellow.
+3. A former student of yours who has become
+        a dangerous wizard.
+4. The professor who took credit for your research.
+5. The rival sage whose cruel nickname for you
+        has made you a laughingstock.
+6. The alchemist who will pay for bizarre
+        monster trophies and other ingredients —
+        no questions asked.
+7. The peer with a competing cosmological
+        theory that causes endless friendly bickering.
+8. The noble who recognized your intelligence
+        at a young age and sponsored your entrance
+        into academia.
+9. A talented apprentice who ran away after
+        mastering magical power but not the theoretical foundation to control it.
+10. The invading general who burned the library
+        that was once your home.
+
 
 </section>
 
 <section class="multi-col" id="pg_91">
 
-Sage Mementos                                           Sailor
- 1.   A letter from a colleague asking for             You’re an experienced mariner with a keen weather
-       research help.                                   eye and a favorite tavern in every port. Hard voyages
- 2. Your incomplete manuscript.                        have toughened you and the sea’s power has made
- 3. A n ancient scroll in a language that no magic     you humble.
-       can decipher.                                       Were you a deckhand, an officer, or the captain
- 4. A copy of your highly unorthodox theoretical       of your vessel? Did you crew a naval cutter, a
-       work that got you in so much trouble.            fishing boat, a merchant’s barge, a privateering
- 5. A list of the forbidden books that may answer      vessel, or a pirate ship?
-       your equally forbidden question.                    Ability Score Increases: +1 to Constitution and
- 6. A formula for a legendary magic item for           one other ability score.
-       which you have no ingredients.                      Skill Proficiencies: Athletics, and either Acrobatics
- 7. A n ancient manuscript of a famous literary        or Perception.
-       work believed to have been lost; only you           Tool Proficiencies: Navigator’s tools, water vehicles.
-       believe that it is genuine.                         Suggested Equipment (Cost 27 gold): Common
- 8. Your mentor’s incomplete bestiary, encyclo-        clothes, navigator’s tools, 50 feet of hempen rope.
-       pedia, or other work that you vowed to finish.         Feature: Sea Salt. Your nautical jargon and
- 9. Your prize possession: a magic quill pen that          rolling gait mark you unmistakably as a mariner.
-       takes dictation.                                     You can easily enter into shop talk with any
- 10. The name of a book you need for your research         sailors that are not hostile to you, learning
-       that seems to be missing from every library          nautical gossip and ships’ comings and goings.
-       you’ve visited.                                      You also recognize most large ships by sight
-                                                            and by name, and can make a Culture or
-                                                            History check to recall their most recent
-                                                            captain and allegiance.
-                                                              Adventures and Advancement. You and your
-                                                            companions will be able to take passage for free
-                                                            on nearly any commercial ship in exchange for
-                                                            occasional ship duties when all hands are called.
-                                                            In addition, after you have a few naval exploits
-                                                            under your belt your fame makes sailors eager
-                                                            to sail under you. You can hire a ship’s crew at
-                                                            half the usual price.
-                                                              Connection and Memento. Roll 1d10, choose,
-                                                            or make up your own.
+##### Sage Mementos
 
-                                                        Sailor Connections
-                                                          1.  Your first captain: a cheerful merchant ship-
-                                                               master and opportunistic pirate.
-                                                          2. T he cruel naval captain who flogged you out
-                                                               of the service.
-                                                          3. T he scoundrelly shipmate who ran off with
-                                                               the other half of your treasure map.
-                                                          4. T he naval captain who won’t rest until you
-                                                               are caught.
+1. A letter from a colleague asking for
+       research help.
+2. Your incomplete manuscript.
+3. An ancient scroll in a language that no magic
+       can decipher.
+4. A copy of your highly unorthodox theoretical
+       work that got you in so much trouble.
+5. A list of the forbidden books that may answer
+       your equally forbidden question.
+6. A formula for a legendary magic item for
+       which you have no ingredients.
+7. An ancient manuscript of a famous literary
+       work believed to have been lost; only you
+       believe that it is genuine.
+8. Your mentor’s incomplete bestiary, encyclopedia, or other work that you vowed to finish.
+9. Your prize possession: a magic quill pen that
+       takes dictation.
+10. The name of a book you need for your research
+       that seems to be missing from every library
+       you’ve visited.
+
+#### Sailor
+
+You’re an experienced mariner with a keen weather
+eye and a favorite tavern in every port. Hard voyages
+have toughened you and the sea’s power has made
+you humble.
+   Were you a deckhand, an officer, or the captain
+of your vessel? Did you crew a naval cutter, a
+fishing boat, a merchant’s barge, a privateering
+vessel, or a pirate ship?
+
+**Ability Score Increases**: +1 to Constitution and
+one other ability score.
+
+**Skill Proficiencies**: Athletics, and either Acrobatics
+or Perception.
+
+**Tool Proficiencies**: Navigator’s tools, water vehicles.
+
+**Suggested Equipment (Cost 27 gold)**: Common
+clothes, navigator’s tools, 50 feet of hempen rope.
+
+**Feature**: Sea Salt. Your nautical jargon and
+    rolling gait mark you unmistakably as a mariner.
+    You can easily enter into shop talk with any
+    sailors that are not hostile to you, learning
+    nautical gossip and ships’ comings and goings.
+    You also recognize most large ships by sight
+    and by name, and can make a Culture or
+    History check to recall their most recent
+    captain and allegiance.
+
+**Adventures and Advancement**: You and your
+    companions will be able to take passage for free
+    on nearly any commercial ship in exchange for
+    occasional ship duties when all hands are called.
+    In addition, after you have a few naval exploits
+    under your belt your fame makes sailors eager
+    to sail under you. You can hire a ship’s crew at
+    half the usual price.
+
+**Connection and Memento**: Roll 1d10, choose,
+    or make up your own.
+
+##### Sailor Connections
+
+1. Your first captain: a cheerful merchant shipmaster and opportunistic pirate.
+2. The cruel naval captain who flogged you out
+       of the service.
+3. The scoundrelly shipmate who ran off with
+       the other half of your treasure map.
+4. The naval captain who won’t rest until you
+       are caught.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </section>
 
 <section class="multi-col" id="pg_92">
 
-     5. T he mutineers who left you on a                    Skill Proficiencies: Athletics, and either Animal
-          deserted island.                                 Handling or Intimidation.
-     6. T he fisherman with whom you tried to reel          Tool Proficiencies: One type of gaming set.
-          in the King of the Sea.                            Languages: One of your choice.
-     7. A friendly shipmate who is eager to tell            Suggested Equipment (Cost 5 gold): Uniform,
-          everyone the tale of how you saved their life.   common clothes, 7 days rations.
-     8. Your former shipmate, a bent and aged                   Feature: Military Bearing. Soldiers recognize
-          mariner with an eerie gift for foretelling          their own. Off duty soldiers are usually willing to
-          bad weather and other calamities.                   trade tales and gossip with you. On duty soldiers,
-     9. Your retired mentor who first taught you             while not obeying your orders, are likely to answer
-          the difference between a mainbrace and a            your questions and treat you respectfully on the
-          marlinspike.                                        off chance that you’re an unfamiliar officer who
-     10. T he pirate who sunk your ship, leaving you         can get them in trouble.
-          the sole survivor.                                     Adventures and Advancement. You will occa-
-                                                              sionally run into old comrades, some of whom
-Sailor Mementos                                               may need favors. If you perform a few celebrated
-                                                              martial deeds your old military outfit (or a new
-     1.   A dagger with a handle carved from a dragon
-                                                              one) is likely to offer you an officer’s rank. You
+5. The mutineers who left you on a
+          deserted island.
+6. The fisherman with whom you tried to reel
+          in the King of the Sea.
+7. A friendly shipmate who is eager to tell
+          everyone the tale of how you saved their life.
+8. Your former shipmate, a bent and aged
+          mariner with an eerie gift for foretelling
+          bad weather and other calamities.
+9. Your retired mentor who first taught you
+          the difference between a mainbrace and a
+          marlinspike.
+10. The pirate who sunk your ship, leaving you
+          the sole survivor.
+
+##### Sailor Mementos
+
+1. A dagger with a handle carved from a dragon
+
            turtle’s tooth.
-                                                              gain the free service of up to 8 guards. Your new
-     2. A scroll tube filled with nautical charts.
-                                                              commanders will occasionally give you objec-
-     3. A harpoon (treat as a javelin with its butt end
-                                                              tives: you will be expected to act independently
+
+2. A scroll tube filled with nautical charts.
+
+3. A harpoon (treat as a javelin with its butt end
+
            fastened to a rope).
-                                                              in order to achieve these objectives.
-     4. A scar with a famous tale behind it.
-                                                                 Connection and Memento. Roll 1d10, choose,
-     5. A treasure map.
-                                                              or make up your own.
-     6. A codebook which lets you decipher a certain
+
+4. A scar with a famous tale behind it.
+
+5. A treasure map.
+
+6. A codebook which lets you decipher a certain
            faction’s signal flags.
-     7. A necklace bearing a scale, shell, tooth, or      Soldier Connections
-           other nautical trinket.                           1.   Your old commanding officer who still wants
-     8. Several bottles of alcohol.                                you to rejoin.
-     9. A tale of an eerie encounter with a strange         2. T he commander who callously sent your unit
-           monster, a ghost ship, or other mystery.                into a slaughter.
-     10. A half-finished manuscript outlining an            3. Your shady war buddy who can get their
-           untested theory about how to rerig a ship               hands on anything with no questions asked.
-           to maximize speed.                                4. Your best friend who went missing on the
-                                                                   battlefield.
-Soldier                                                      5. T he comrade who saved your life at the risk
-                                                                   of their own.
+7. A necklace bearing a scale, shell, tooth, or
+           other nautical trinket.
+8. Several bottles of alcohol.
+9. A tale of an eerie encounter with a strange
+           monster, a ghost ship, or other mystery.
+10. A half-finished manuscript outlining an
+           untested theory about how to rerig a ship
+           to maximize speed.
+
+#### Soldier
+
 You’re a hard-bitten veteran accustomed to long
-marches, short supplies, and the sight of blood.             6. The ghost who haunts you.
-A career as an adventurer seems like the logical             7. The superior officer you punched (for abusing
-next step.                                                         civilians? For insulting your honor? For
-  Were you a battlefield soldier in a war between                  preventing you from looting?)
-nations? A mercenary or town guard? Were you a               8. T he scary experimental war construct you
-front-line grunt, an officer, or a specialist such as a            accompanied on a dangerous mission.
-medic or a war mage? Did you retire with honor or            9. T he golden-armored knight with ridicu-
-in disgrace, or do you still serve?                                lously good teeth who was always giving
-  Ability Score Increases: +1 to Strength and one                  inspiring speeches.
-other ability score.                                         10. T he enemy officer who captured you.
+marches, short supplies, and the sight of blood.
+A career as an adventurer seems like the logical
+next step.
+  Were you a battlefield soldier in a war between
+nations? A mercenary or town guard? Were you a
+front-line grunt, an officer, or a specialist such as a
+medic or a war mage? Did you retire with honor or
+in disgrace, or do you still serve?
+
+**Ability Score Increases**: +1 to Strength and one
+other ability score.
+
+**Skill Proficiencies**: Athletics, and either Animal
+Handling or Intimidation.
+
+**Tool Proficiencies**: One type of gaming set.
+
+**Languages**: One of your choice.
+
+**Suggested Equipment (Cost 5 gold)**: Uniform,
+common clothes, 7 days rations.
+
+**Feature**: Military Bearing. Soldiers recognize
+   their own. Off duty soldiers are usually willing to
+   trade tales and gossip with you. On duty soldiers,
+   while not obeying your orders, are likely to answer
+   your questions and treat you respectfully on the
+   off chance that you’re an unfamiliar officer who
+   can get them in trouble.
+
+**Adventures and Advancement**: You will occasionally run into old comrades, some of whom
+   may need favors. If you perform a few celebrated
+   martial deeds your old military outfit (or a new
+   one) is likely to offer you an officer’s rank. You
+   gain the free service of up to 8 guards. Your new
+   commanders will occasionally give you objectives: you will be expected to act independently
+   in order to achieve these objectives.
+
+**Connection and Memento**: Roll 1d10, choose,
+   or make up your own.
+
+##### Soldier Connections
+
+1. Your old commanding officer who still wants
+        you to rejoin.
+2. The commander who callously sent your unit
+        into a slaughter.
+3. Your shady war buddy who can get their
+        hands on anything with no questions asked.
+4. Your best friend who went missing on the
+        battlefield.
+5. The comrade who saved your life at the risk
+        of their own.
+6. The ghost who haunts you.
+7. The superior officer you punched (for abusing
+        civilians? For insulting your honor? For
+        preventing you from looting?)
+8. The scary experimental war construct you
+        accompanied on a dangerous mission.
+9. The golden-armored knight with ridiculously good teeth who was always giving
+        inspiring speeches.
+10. The enemy officer who captured you.
 
 </section>
 
 <section class="multi-col" id="pg_93">
 
-                                                             Connection and Memento. Roll 1d10, choose,
-Soldier Mementos                                           or make up your own.
-  1.  A broken horn, tooth, or other trophy
+##### Soldier Mementos
+
+1. A broken horn, tooth, or other trophy
        salvaged from a monster’s corpse.
-  2. A trophy won in a battle (a tattered banner,
-                                                         Trader Connections
-       a ceremonial sword, or similar).                   1.   The parent or relative who wants you to carry
-  3. A gaming set.                                              on the family business.
-  4. A letter from your sweetheart.                       2. T he sibling who inherited the other half of
-  5. An old wound that twinges in bad weather.                  the family business.
-  6. A letter you’re supposed to deliver to a dead       3. T he trading company to which you are
-       comrade’s family.                                        indentured until you pay off a debt.
-  7. A horrifying memory you can’t escape.                4. The powerful merchant who will never forgive
-  8. A horned or plumed helmet.                                 the business coup you pulled off.
-  9. T he sword you broke over your knee rather          5. T he noble whose horse trampled your poor
-       than fight for those bastards another day.               family’s vegetable stall, injuring or killing a
-  10. A medal for valor.                                        relative you dearly loved.
-                                                          6. T he parent or elder sibling who squandered
-Trader                                                          your family fortune.
-                                                          7. The business partner who cheated you.
+2. A trophy won in a battle (a tattered banner,
+
+       a ceremonial sword, or similar).
+3. A gaming set.
+4. A letter from your sweetheart.
+5. An old wound that twinges in bad weather.
+6. A letter you’re supposed to deliver to a dead
+       comrade’s family.
+7. A horrifying memory you can’t escape.
+8. A horned or plumed helmet.
+9. The sword you broke over your knee rather
+       than fight for those bastards another day.
+10. A medal for valor.
+
+#### Trader
+
 You served your apprenticeship among merchants
-                                                          8. T he customs agent who has sworn to catch
+
 and traders. You’ve traveled dusty miles and haggled
-                                                                you red-handed with illicit goods.
+
 under distant skies.
-                                                          9. T he crime boss to whom you wouldn’t pay
+
   Why are you living a life of adventure? Are you
-                                                                protection money.
+
 working off your debt to the company store? Are
-                                                          10. T he smuggler who will pay well for certain
+
 you escorting a caravan through dangerous wilds?
-                                                                commodities.
+
 Are you raising capital to start your own business,
 or trying to restore the fortunes of a ruined trading
 family? Or are you a smuggler, following secret trade
 routes unknown to the authorities?
-  Ability Score Increases: +1 to Charisma and one
+
+**Ability Score Increases**: +1 to Charisma and one
 other ability score.
-  Skill Proficiencies: Persuasion, and either Culture,
+
+**Skill Proficiencies**: Persuasion, and either Culture,
 Deception, or Insight.
-  Tool Proficiencies: One vehicle.
-  Languages: One of your choice.
-  Suggested Equipment (Cost 9 gold): Traveler’s
+
+**Tool Proficiencies**: One vehicle.
+
+**Languages**: One of your choice.
+
+**Suggested Equipment (Cost 9 gold)**: Traveler’s
 clothes, abacus, merchant’s scale.
-      Feature: Supply and Demand. When you buy
-   a trade good and sell it elsewhere to a commu-
-   nity in need of that good, you gain a 10% bonus
+
+**Feature**: Supply and Demand. When you buy
+   a trade good and sell it elsewhere to a community in need of that good, you gain a 10% bonus
    to its sale price for every 100 miles between the
    buy and sell location (maximum of 50%).
-      Adventures and Advancement. Because of
+
+**Adventures and Advancement**: Because of
    your commercial contacts you may be offered
    money to lead or escort trade caravans. You’ll
    receive a fee from each trader that reaches their
    destination safely.
 
+**Connection and Memento**: Roll 1d10, choose,
+  or make up your own.
+
+##### Trader Connections
+
+1. The parent or relative who wants you to carry
+       on the family business.
+2. The sibling who inherited the other half of
+       the family business.
+3. The trading company to which you are
+       indentured until you pay off a debt.
+4. The powerful merchant who will never forgive
+       the business coup you pulled off.
+5. The noble whose horse trampled your poor
+       family’s vegetable stall, injuring or killing a
+       relative you dearly loved.
+6. The parent or elder sibling who squandered
+       your family fortune.
+7. The business partner who cheated you.
+8. The customs agent who has sworn to catch
+       you red-handed with illicit goods.
+9. The crime boss to whom you wouldn’t pay
+       protection money.
+10. The smuggler who will pay well for certain
+       commodities.
+
 </section>
 
 <section class="multi-col" id="pg_94">
 
-                                                            you’ll be able to consult the street network to
-Trader Mementos                                             gather information. If you roll lower than a 15
-     1. The first gold piece you earned.                    on an Investigation check to gather information
-     2. Thousands of shares in a failed venture.            in a city or town, your roll is treated as a 15.
-     3. A letter of introduction to a rich merchant          Connection and Memento. Roll 1d10, choose,
-          in a distant city.                                or make up your own.
-     4. A sample of an improved version of a
+##### Trader Mementos
+
+1. The first gold piece you earned.
+2. Thousands of shares in a failed venture.
+3. A letter of introduction to a rich merchant
+          in a distant city.
+4. A sample of an improved version of a
           common tool.
-     5. S cars from a wound sustained when you
-                                                          Urchin Connections
-          tried to collect a debt from a vicious noble.    1.   T he disreputable thief who taught you
-     6. A love letter from the heir of a rival                  thieving skills.
-          trading family.                                  2. T he saintly orphanage matron who’s so
-     7. A signet ring bearing your family crest,                proud of how you’ve grown.
-          which is famous in the mercantile world.         3. T he miserly and cruel orphanage adminis-
-     8. A contract binding you to a particular                  trator who rounds up urchins and runaways.
-          trading company for the next few years.          4. T he drunken thief who shared with you
-     9. A letter from a friend imploring you to                 what little they could steal.
-          invest in an opportunity that can’t miss.        5. T he fellow urchin who has some power to
-     10. A trusted family member’s travel journals              make “bad stuff” happen to their enemies.
-          that mix useful geographical knowledge           6. T he thieves’ guild contact who will pay well
-          with tall tales.                                       for small folk to wriggle through a window
-                                                                 or chimney to unlock a front door.
-Urchin                                                     7. T he philanthropist (or charlatan?) who took
-                                                                 you in, dressed you properly, and tried to
+5. S cars from a wound sustained when you
+
+          tried to collect a debt from a vicious noble.
+6. A love letter from the heir of a rival
+          trading family.
+7. A signet ring bearing your family crest,
+          which is famous in the mercantile world.
+8. A contract binding you to a particular
+          trading company for the next few years.
+9. A letter from a friend imploring you to
+          invest in an opportunity that can’t miss.
+10. A trusted family member’s travel journals
+          that mix useful geographical knowledge
+          with tall tales.
+
+#### Urchin
+
 You grew up on the streets. You know where to
-                                                                 teach you upper-class manners.
+
 hide and when your puppy dog eyes will earn you
-                                                           8. T he spymaster or detective who sent you on
+
 a hot meal.
-                                                                 investigation missions.
+
   Why were you on the streets? Were you a runaway?
-                                                           9. T he noble whose horse trampled you or
+
 An orphan? Or just an adventurous kid who stayed
-                                                                 a friend.
+
 out late?
-                                                           10. T he rich family you ran away from.
-  Ability Score Increases: +1 to Dexterity and one
+
+**Ability Score Increases**: +1 to Dexterity and one
 other ability score.
-  Skill Proficiencies: Sleight of Hand, and either        Urchin Mementos
-Deception or Stealth.                                      1. A locket containing pictures of your parents.
-  Tool Proficiencies: Disguise kit, thieves’ tools.        2. A set of (stolen?) fine clothes.
-  Suggested Equipment (Cost 26 gold): Common               3. A small trained animal, such as a mouse,
-clothes, disguise kit.                                          parrot, or monkey.
-      Feature: Guttersnipe. When you’re in a town          4. A map of the sewers.
-   or city, you can provide a poor lifestyle for your-     5. T he key or signet ring that was around your
-   self and your companions. Also, you know how                 neck when you were discovered as a foundling.
-   to get anywhere in town without being spotted           6. A battered one-eyed doll.
-   by gangs, gossips, or guard patrols.                    7. A portfolio of papers given to you by a fleeing,
-      Adventures and Advancement. Street kids are               wounded courier.
-   among a settlement’s most vulnerable people,            8. A gold tooth (not yours, and not in
-   especially in cities with lycanthropes, vampires,            your mouth).
-   and other supernatural threats. After you help          9. T he flowers or trinkets that you sell.
-   out a few urchins in trouble, word gets out and         10. A dangerous secret overheard while at play.
+
+**Skill Proficiencies**: Sleight of Hand, and either
+Deception or Stealth.
+
+**Tool Proficiencies**: Disguise kit, thieves’ tools.
+
+**Suggested Equipment (Cost 26 gold)**: Common
+clothes, disguise kit.
+
+**Feature**: Guttersnipe. When you’re in a town
+   or city, you can provide a poor lifestyle for yourself and your companions. Also, you know how
+   to get anywhere in town without being spotted
+   by gangs, gossips, or guard patrols.
+
+**Adventures and Advancement**: Street kids are
+   among a settlement’s most vulnerable people,
+   especially in cities with lycanthropes, vampires,
+   and other supernatural threats. After you help
+   out a few urchins in trouble, word gets out and
+
+  you’ll be able to consult the street network to
+  gather information. If you roll lower than a 15
+  on an Investigation check to gather information
+  in a city or town, your roll is treated as a 15.
+
+**Connection and Memento**: Roll 1d10, choose,
+  or make up your own.
+
+##### Urchin Connections
+
+1. The disreputable thief who taught you
+       thieving skills.
+2. The saintly orphanage matron who’s so
+       proud of how you’ve grown.
+3. The miserly and cruel orphanage administrator who rounds up urchins and runaways.
+4. The drunken thief who shared with you
+       what little they could steal.
+5. The fellow urchin who has some power to
+       make “bad stuff” happen to their enemies.
+6. The thieves’ guild contact who will pay well
+       for small folk to wriggle through a window
+       or chimney to unlock a front door.
+7. The philanthropist (or charlatan?) who took
+       you in, dressed you properly, and tried to
+       teach you upper-class manners.
+8. The spymaster or detective who sent you on
+       investigation missions.
+9. The noble whose horse trampled you or
+       a friend.
+10. The rich family you ran away from.
+
+##### Urchin Mementos
+
+1. A locket containing pictures of your parents.
+2. A set of (stolen?) fine clothes.
+3. A small trained animal, such as a mouse,
+      parrot, or monkey.
+4. A map of the sewers.
+5. The key or signet ring that was around your
+      neck when you were discovered as a foundling.
+6. A battered one-eyed doll.
+7. A portfolio of papers given to you by a fleeing,
+      wounded courier.
+8. A gold tooth (not yours, and not in
+      your mouth).
+9. The flowers or trinkets that you sell.
+10. A dangerous secret overheard while at play.
 
 </section>
 
 <section class="multi-col" id="pg_95">
 
-             Step 4: Destiny
+### Step 4: Destiny
+
 A wizard pores over arcane texts to unearth funda-
-                                                                     Alignment Traits
-mental truths of the universe. A rogue pursues the      Some destinies or class features grant an alignment trait:
-allure of glittering gold, determined to live wealthy   Chaotic, Evil, Good, or Lawful. Alignment represents a
-or die trying. A herald undertakes an impossible        common moral disposition, and some items or spells may
-charge, resolute in defending their king and            affect creatures with an alignment differently. You can
-country from threats of unimaginable scale.             never have two opposed alignment traits (Chaotic and
-  Every hero has something that drives them             Lawful, or Evil and Good).
+
+mental truths of the universe. A rogue pursues the
+allure of glittering gold, determined to live wealthy
+or die trying. A herald undertakes an impossible
+charge, resolute in defending their king and
+country from threats of unimaginable scale.
+
+Every hero has something that drives them
 forward, an inner spark or outward goal that
 compels them to risk everything for a life of
 adventure. Choosing a destiny provides important
@@ -6063,14 +8483,16 @@ thrust upon them by circumstance, or do they have
 a burning desire for a future they wish to claim for
 their own?
 
-Motivation
+#### Motivation
+
 Each destiny has a table of example motivations
 that represents the heart of your character’s desire
 to be an adventurer. Feel free to select a motiva-
 tion, determine one randomly, or create one that
 you feel matches the destiny.
 
-Inspiration
+#### Inspiration
+
 The Narrator awards inspiration, a resource which
 grants you an edge in important moments, when you
 roleplay your character according to your destiny.
@@ -6081,139 +8503,230 @@ tor’s discretion). Additionally, the Narrator can
 award inspiration whenever they feel a character
 has been particularly clever, engaging, or heartfelt
 in their roleplaying.
-  Once you have inspiration, you can save it indef-
+
+Once you have inspiration, you can save it indef-
 initely. Whenever you or an ally you can see makes
 an attack roll, saving throw, or ability check, you
 may spend your inspiration to grant advantage to
 that roll.
-  Alternatively, you can spend inspiration to use the
+
+Alternatively, you can spend inspiration to use the
 inspiration feature unique to your chosen destiny.
+
+             Alignment Traits
+Some destinies or class features grant an alignment trait:
+Chaotic, Evil, Good, or Lawful. Alignment represents a
+common moral disposition, and some items or spells may
+affect creatures with an alignment differently. You can
+never have two opposed alignment traits (Chaotic and
+Lawful, or Evil and Good).
 
 </section>
 
 <section class="multi-col" id="pg_96">
 
-         You either have inspiration or you don’t; if you
+You either have inspiration or you don’t; if you
        already have inspiration and do something worth
-                                                                Chaos
-       rewarding inspiration, you do not gain a second          Those destined for Chaos don’t live by the rules
-       use of inspiration.                                      binding ordinary folk. They clash with authority
-                                                                and tradition all their lives, either in minor acts
+       rewarding inspiration, you do not gain a second
+       use of inspiration.
 
-       Fulfilling Your Destiny                                  of subversion or outright rebellion. Tricksters are
-                                                                rarely mere rulebreakers — their ideology signals
-       Each destiny includes a fulfillment feature that you
-                                                                change for both the meek and mighty.
+
+#### Fulfilling Your Destiny
+
+Each destiny includes a fulfillment feature that you
        gain when you achieve your destiny, a momentous
-                                                                  Source of Inspiration: Chaos. You sow disorder,
        event usually at the end of a major story arc in the
-                                                                play tricks, and subvert tradition. You gain inspi-
        narrative (indicated by the Narrator). Even if your
-                                                                ration whenever you successfully subvert law and
        destiny remains outside of your grasp, it is close
-                                                                order, so long as it benefits your allies or moves the
        enough at hand that you automatically gain its
-                                                                story forward.
        fulfillment feature when you reach 16th level.
-                                                                     Successfully lie to or humiliate an authority
-         If you fulfill your destiny early in a campaign, at
-                                                                     figure, commit a punishable crime, indulge in
+
+If you fulfill your destiny early in a campaign, at
        the Narrator’s discretion you may select an additional
-                                                                     base pleasures to ill-advised extremes.
        destiny. You retain your original destiny’s features
-                                                                  Inspiration Feature: Ingenious Doubletalk.
        and gain the source of inspiration and inspiration
-                                                                Undaunted by momentary setbacks, you twist
        feature of your new destiny. You cannot gain a
-                                                                conversations in any direction with an inspired
        second fulfillment feature.
-                                                                turn of phrase and confusing doubletalk that plays
 
-       Changing Your Destiny                                    off bold lies and impertinent proposals as jokes,
-                                                                obfuscates or redirects accidentally slipped infor-
-       Motives change over time, as do the stories we tell.     mation, or quells outrage with diffusing flattery.
-       Whenever you gain a class level, you may choose to       Whenever you or a friendly creature you can hear
-       change your destiny. You lose any features provided by   fails a Deception or a Persuasion check, you can
-       your current destiny and select a new destiny, gaining   use your reaction to spend your inspiration and
-       its source of inspiration and inspiration features.      undo any consequences of that failed check.
 
-                                                                Fulfilling Your Destiny
-                                                                You fulfill your destiny of Chaos when you overturn
-   Forging Your Own Destiny                                     a world or cosmic order.
-You may want to change a preexisting destiny or create an            Greatly destabilize a nation or extremely
-entirely new one to better fit your character or the campaign        large organization, subvert or trick a deity-
-setting. Adjust or create your own destiny by replacing              level entity, upset the status quo for a vast
-features found in one destiny with those found in another,           number of people.
-so long as your new destiny contains the following:               Fulfillment Feature: Agent of Chaos. The whims
-  • Source of inspiration                                       of chaos flow through you and everything you do.
-  • Inspiration feature                                         Whenever you roll one or more dice to determine the
-                                                                damage of an attack or spell or the random effects
-  • Method for fulfilling your destiny
-                                                                of a spell or feature, you may choose to reroll those
-  • Fulfillment feature                                         dice; if you do you must use the new rolls.
-  Alternatively, work with the Narrator to create some-           In addition, you gain the Chaotic alignment
-thing entirely new! Try to focus on the core motivations        and emit a strong chaotic aura for the purposes of
-of your character. What goal or ideal has pushed them           any feature, spell, or trait that detects or affects
-towards adventuring?                                            Chaotic creatures.
+#### Changing Your Destiny
+
+Motives change over time, as do the stories we tell.
+       Whenever you gain a class level, you may choose to
+       change your destiny. You lose any features provided by
+       your current destiny and select a new destiny, gaining
+       its source of inspiration and inspiration features.
+
+
+
+##### Forging Your Own Destiny
+
+You may want to change a preexisting destiny or create an
+entirely new one to better fit your character or the campaign
+setting. Adjust or create your own destiny by replacing
+features found in one destiny with those found in another,
+so long as your new destiny contains the following:
+- Source of inspiration
+- Inspiration feature
+
+- Method for fulfilling your destiny
+
+- Fulfillment feature
+  Alternatively, work with the Narrator to create some-
+thing entirely new! Try to focus on the core motivations
+of your character. What goal or ideal has pushed them
+towards adventuring?
+
+#### Sample Destinies
+
+##### Chaos
+
+Those destined for Chaos don’t live by the rules
+binding ordinary folk. They clash with authority
+and tradition all their lives, either in minor acts
+of subversion or outright rebellion. Tricksters are
+rarely mere rulebreakers — their ideology signals
+change for both the meek and mighty.
+  Source of Inspiration: Chaos. You sow disorder,
+play tricks, and subvert tradition. You gain inspi-
+ration whenever you successfully subvert law and
+order, so long as it benefits your allies or moves the
+story forward.
+     Successfully lie to or humiliate an authority
+     figure, commit a punishable crime, indulge in
+     base pleasures to ill-advised extremes.
+  Inspiration Feature: Ingenious Doubletalk.
+Undaunted by momentary setbacks, you twist
+conversations in any direction with an inspired
+turn of phrase and confusing doubletalk that plays
+off bold lies and impertinent proposals as jokes,
+obfuscates or redirects accidentally slipped infor-
+mation, or quells outrage with diffusing flattery.
+Whenever you or a friendly creature you can hear
+fails a Deception or a Persuasion check, you can
+use your reaction to spend your inspiration and
+undo any consequences of that failed check.
+
+###### Fulfilling Your Destiny
+
+You fulfill your destiny of Chaos when you overturn
+a world or cosmic order.
+     Greatly destabilize a nation or extremely
+     large organization, subvert or trick a deity-
+     level entity, upset the status quo for a vast
+     number of people.
+  Fulfillment Feature: Agent of Chaos. The whims
+of chaos flow through you and everything you do.
+Whenever you roll one or more dice to determine the
+damage of an attack or spell or the random effects
+of a spell or feature, you may choose to reroll those
+dice; if you do you must use the new rolls.
+  In addition, you gain the Chaotic alignment
+and emit a strong chaotic aura for the purposes of
+any feature, spell, or trait that detects or affects
+Chaotic creatures.
 
 </section>
 
 <section class="multi-col" id="pg_97">
 
-TABLE: CHAOS DESTINY                                         Fulfillment Feature: Returned. With the journey
-                                                           complete, you finally know who you are — or rather
+TABLE: CHAOS DESTINY
+
  D6   MOTIVATION
-                                                           who you became along the way. When you gain
-  1   Freedom: Following orders is akin to slavery.        this feature, you immediately choose the fulfillment
-                                                           feature from another destiny. You gain the chosen
+
+  1   Freedom: Following orders is akin to slavery.
+
   2   Excitement: A day of calm is a day wasted.
-                                                           fulfillment feature, which replaces this one.
+
   3   Exploit: Life is a game and you plan on cheating.
-                                                           TABLE: COMING OF AGE DESTINY
 
-  4   Fun: Life is for living and living well.              D6   MOTIVATION
 
-  5   Liberation: Everyone should be free to choose          1   Room to Grow: You’ve been too cooped up and
-      their own path.                                            want to explore.
+  4   Fun: Life is for living and living well.
 
-  6   Misanthropy: You want to watch the world burn.         2   Prove Yourself: You want to show what you’re
-                                                                 really worth.
+  5   Liberation: Everyone should be free to choose
+      their own path.
 
-Coming of Age                                                3   Curiosity: Mystery knocks at your door and
-                                                                 you’re desperate to answer.
+  6   Misanthropy: You want to watch the world burn.
+
+
+##### Coming of Age
+
 Not all heroes have a clear path ahead of them. Some
-are still finding their footing and are dreaming big all     4   Boredom: You crave adventure and escape from
-the same: of adventure, the open road, a chance to               monotony.
+are still finding their footing and are dreaming big all
+the same: of adventure, the open road, a chance to
 prove one’s worth, and having a life worth living.
-                                                             5   Your Role Model: You’re determined to follow in
+
   Special Feature: Finding Yourself. Sometimes it
-                                                                 the footsteps of your hero.
+
 takes a journey to find yourself. You may exchange
-this destiny for another destiny at any time.                6   Young Love: Adventuring is sure to impress the
-  Source of Inspiration: Yes to Adventure. You                   object of your affections.
+this destiny for another destiny at any time.
+  Source of Inspiration: Yes to Adventure. You
 draw inspiration from setting out with adventure
 in front of you. You gain inspiration whenever you
-achieve a personal milestone.                              Devotion
-     Join a new guild or organization, travel some-        Devotion can be a pure or foolish thing. A beloved,
-     where new and far from home, accept a new             a nation, a cause — anything may be the object of
-     major quest or mission, change worldviews and         your Devotion, but very few are worthy of it. For
-     grow as a person.                                     you the choice is clear: the love at the center of
-  Inspiration Feature: Ready to Learn. You haven’t         your life is worth dying or killing for, and there is
-had training in everything but you’re determined to        no limit to your service and sacrifice on its behalf.
-give it your all anyway. As a bonus action you may            Source of Inspiration: Its Own Reward. You draw
-spend your inspiration to gain proficiency with a          inspiration from seeing your duty through to the end.
-weapon, armor, skill, or tool for the next hour.           You gain inspiration whenever you complete a quest,
-                                                           fulfill a difficult promise, or commit an act of self-
-Fulfilling Your Destiny                                    sacrifice that includes grievous injury to yourself.
-You fulfill your Coming of Age destiny when you                 Complete a quest, keep a promise to your own
-complete the hero’s journey.                                    detriment, keep an innocent safe while seriously
-   Return to your homeland after defeating an                   endangering yourself, commit an act of genuine
-   immense threat, become the leader of an orga-                self-sacrifice.
-   nization you were lowly in, learn the truth of             Inspiration Feature: Selfless Aid. Your aid is a
-   life through great hardship.                            lifeline and a steadying source of resolve. Whenever
-                                                           you take the Help action to aid an ally attacking
-                                                           a creature, you may spend your inspiration. If you
-                                                           do, in addition to the normal benefits of the Help
+achieve a personal milestone.
+     Join a new guild or organization, travel some-
+     where new and far from home, accept a new
+     major quest or mission, change worldviews and
+     grow as a person.
+  Inspiration Feature: Ready to Learn. You haven’t
+had training in everything but you’re determined to
+give it your all anyway. As a bonus action you may
+spend your inspiration to gain proficiency with a
+weapon, armor, skill, or tool for the next hour.
+
+###### Fulfilling Your Destiny
+
+You fulfill your Coming of Age destiny when you
+complete the hero’s journey.
+   Return to your homeland after defeating an
+   immense threat, become the leader of an orga-
+   nization you were lowly in, learn the truth of
+   life through great hardship.
+
+  Fulfillment Feature: Returned. With the journey
+complete, you finally know who you are — or rather
+who you became along the way. When you gain
+this feature, you immediately choose the fulfillment
+feature from another destiny. You gain the chosen
+fulfillment feature, which replaces this one.
+TABLE: COMING OF AGE DESTINY
+ D6   MOTIVATION
+  1   Room to Grow: You’ve been too cooped up and
+      want to explore.
+  2   Prove Yourself: You want to show what you’re
+      really worth.
+  3   Curiosity: Mystery knocks at your door and
+      you’re desperate to answer.
+  4   Boredom: You crave adventure and escape from
+      monotony.
+  5   Your Role Model: You’re determined to follow in
+      the footsteps of your hero.
+  6   Young Love: Adventuring is sure to impress the
+      object of your affections.
+
+##### Devotion
+Devotion can be a pure or foolish thing. A beloved,
+a nation, a cause — anything may be the object of
+your Devotion, but very few are worthy of it. For
+you the choice is clear: the love at the center of
+your life is worth dying or killing for, and there is
+no limit to your service and sacrifice on its behalf.
+   Source of Inspiration: Its Own Reward. You draw
+inspiration from seeing your duty through to the end.
+You gain inspiration whenever you complete a quest,
+fulfill a difficult promise, or commit an act of self-
+sacrifice that includes grievous injury to yourself.
+     Complete a quest, keep a promise to your own
+     detriment, keep an innocent safe while seriously
+     endangering yourself, commit an act of genuine
+     self-sacrifice.
+   Inspiration Feature: Selfless Aid. Your aid is a
+lifeline and a steadying source of resolve. Whenever
+you take the Help action to aid an ally attacking
+a creature, you may spend your inspiration. If you
+do, in addition to the normal benefits of the Help
+
+
 
 </section>
 
@@ -6221,58 +8734,58 @@ complete the hero’s journey.                                    detriment, kee
 
 action, that creature has disadvantage on attack
 rolls against creatures other than you until the
-                                                             Dominion
-start of your next turn.                                     An impostor seated on your throne, a land divided
-                                                             by civil strife, a feckless bureaucracy waiting to be
-                                                             gamed. Those with the Dominion destiny look at
-Fulfilling Your Destiny                                      chaos and see opportunity. Some seek to return to
+
+start of your next turn.
+
+###### Fulfilling Your Destiny
+
 You fulfill your destiny of Devotion when you
-                                                             their hand what is rightfully theirs, but others start
+
 perform an act of selfless devotion.
-                                                             with nothing and wish to accumulate influence and
+
      Die while saving the lives of others, complete
-                                                             power however they may. Through shield and steel
+
      a massive undertaking personally entrusted
-                                                             or cloak and dagger you reach out to claim your
+
      to you, succeed at the cause you devoted your
-                                                             rightful seat of power — or a place in its shadows.
+
      life to.
-                                                             The Dominion destiny is as varied as politics itself.
+
   Fulfillment Feature: Miraculous Revival. Universal
-                                                             Consult with the Narrator to come up with ideas for
+
 forces are often inclined to restore those who die
-                                                             an ambition suitable to the setting and campaign.
+
 heroically for noble causes, blessing their sacrifice by
-                                                               Source of Inspiration: Leadership. You draw
+
 making them better than they were before. As long
-                                                             inspiration from taking charge and directing what
+
 as you have not died of old age, 24 hours after you
-                                                             needs to be done. You gain inspiration whenever you
+
 die (or in 24 hours, if your death triggered gaining
-                                                             lead by example or convince a group of NPCs to act
+
 this feature) you miraculously revive intact with full
-                                                             against their own interests in order to complete a
+
 hit points. You appear after “narrowly surviving”
-                                                             difficult task.
+
 the circumstances that killed you — climbing out of
-                                                                  Settle a vitriolic argument, direct a large
+
 the chasm you fell down, crawling from the rubble
-                                                                  number of nonplayer characters to participate
+
 of the structure that collapsed over you, waking up
-                                                                  in the completion of a task, rally a multitude
+
 from impossibly lethal wounds that prove superfi-
-                                                                  of people to a cause.
+
 cial, or magically transporting from the plane of
-                                                               Inspiration Feature: Studied Deliberation. With
+
 existence you were caught in.
-                                                             a level head and measured logic, you objectively
+
   In addition, the first time you are revived in this
-                                                             determine the best path forward. You may spend
+
 way, you gain a +1 bonus on all future attack rolls,
-                                                             your inspiration and a minute’s deliberation to
+
 ability checks, and saving throws.
-                                                             determine the results of an upcoming plan of
-TABLE: DEVOTION DESTINY                                      action (as the augury spell).
+
+TABLE: DEVOTION DESTINY
  D6      MOTIVATION
 
      1   Love: They come first— above the rest of the
@@ -6293,180 +8806,339 @@ TABLE: DEVOTION DESTINY                                      action (as the augu
      6   Greater Good: Your needs are outweighed by the
          needs of others.
 
+##### Dominion
+
+An impostor seated on your throne, a land divided
+by civil strife, a feckless bureaucracy waiting to be
+gamed. Those with the Dominion destiny look at
+chaos and see opportunity. Some seek to return to
+their hand what is rightfully theirs, but others start
+with nothing and wish to accumulate influence and
+power however they may. Through shield and steel
+or cloak and dagger you reach out to claim your
+rightful seat of power — or a place in its shadows.
+The Dominion destiny is as varied as politics itself.
+Consult with the Narrator to come up with ideas for
+an ambition suitable to the setting and campaign.
+  Source of Inspiration: Leadership. You draw
+inspiration from taking charge and directing what
+needs to be done. You gain inspiration whenever you
+lead by example or convince a group of NPCs to act
+against their own interests in order to complete a
+difficult task.
+     Settle a vitriolic argument, direct a large
+     number of nonplayer characters to participate
+     in the completion of a task, rally a multitude
+     of people to a cause.
+  Inspiration Feature: Studied Deliberation. With
+a level head and measured logic, you objectively
+determine the best path forward. You may spend
+your inspiration and a minute’s deliberation to
+determine the results of an upcoming plan of
+action (as the augury spell).
+
 </section>
 
 <section class="multi-col" id="pg_99">
 
-                                                            attack roll, or saving throw and the final result of
-Fulfilling Your Destiny                                     the d20 roll is a natural 1.
+###### Fulfilling Your Destiny
+
 You fulfill your destiny of Dominion when you
-                                                              Inspiration Feature: Practiced Edge. A perfected
+
 gain a dominion of your own.
-                                                            technique is often the difference between victory and
+
      Become the ruler of a nation, large city, or
-                                                            defeat. After you roll an ability check, attack roll,
+
      other sizable population, become a divine
-                                                            or saving throw but before you know the outcome,
+
      figure with numerous followers, reach the
-                                                            you may spend your inspiration to add a +5 bonus
+
      top of a massive organization.
-                                                            to that roll.
+
   Fulfillment Feature: Absolute Power. Either
 through respect or fear you have become an uncon-
-tested ruler, and most simple orders you give are           Fulfilling Your Destiny
-followed without question. You have advantage on            You fulfill your destiny of Excellence when you
-checks made to influence your subjects.                     perform a crowning achievement in your field.
-  In addition, you gain the Lawful alignment, and               Create a masterpiece, defeat the master of your
-you emit a strong lawful aura for the purposes of               martial art, become famous for a glorious act
-any feature, spell, or trait that detects or affects            of heroism, or become renowned as the best
-Lawful creatures.                                               in your field.
-                                                              Fulfillment Feature: A Technique Perfected: You
+tested ruler, and most simple orders you give are
+followed without question. You have advantage on
+checks made to influence your subjects.
+  In addition, you gain the Lawful alignment, and
+you emit a strong lawful aura for the purposes of
+any feature, spell, or trait that detects or affects
+Lawful creatures.
+
 TABLE: DOMINION DESTINY
-                                                            have achieved the apex in at least some small area
+
  D6   MOTIVATION
-                                                            of mortal ability. Choose an ability score, combat
-  1   Reclamation: A usurper claims what is rightfully      tradition, or school of magic.
-      yours — and you would have it back.                        Ability Score: When you make an ability check
-                                                               using the chosen ability score and can add your
-  2   Justice: It is your duty to overthrow tyrants and        proficiency bonus, you gain an expertise die.
-      let justice prevail.                                       Combat Tradition: Attacks you make using
-  3   Power: All that matters is that you have the             combat maneuvers from this tradition gain a
-      final word.                                              +2 bonus to attack and damage rolls.
-                                                                 School of Magic: When you cast a spell from
-  4   Reform: The current order is irredeemable and            this school of magic, your spell save DC is treated
-      it must be overturned.                                   as 2 higher and you gain a +2 bonus on any spell
-                                                               attack roll it requires.
+
+  1   Reclamation: A usurper claims what is rightfully
+      yours — and you would have it back.
+
+  2   Justice: It is your duty to overthrow tyrants and
+      let justice prevail.
+  3   Power: All that matters is that you have the
+      final word.
+
+  4   Reform: The current order is irredeemable and
+      it must be overturned.
+
   5   Reprisal: Those who oppressed you will suffer
-      under your heel.                                      TABLE: EXCELLENCE DESTINY
+      under your heel.
 
-                                                             D6   MOTIVATION
+
   6   Control: The world is messy and you will craft a
-      better one.                                             1   Expression: Your craft is the ultimate projection
-                                                                  of your inner self.
+      better one.
 
-Excellence                                                    2   Glory: The whole world will know your name.
 
-Some are fated to be the best, the apex, the pinnacle         3   Craftsmanship: You aim to do the best possible.
+##### Excellence
+
+Some are fated to be the best, the apex, the pinnacle
 of their craft that all others aspire to. Such perfection
-                                                              4   Legacy: You would place your name amongst the
+
 demands single-minded determination, unending
-                                                                  legends for generations to come.
+
 resolve and focus, and the luck of innate talent.
-Those destined for Excellence impact the world —              5   Competition: Your story cannot be separated
-often at the cost of countless sacrifices along the way.          from the friendly rivalry or bitter feud at the
-   Source of Inspiration: Failure. Every failed attempt           center of your ambition.
+Those destined for Excellence impact the world —
+often at the cost of countless sacrifices along the way.
+   Source of Inspiration: Failure. Every failed attempt
 is a chance for growth and each time you fall you
-                                                              6   Passion: Your field is your obsession and your life.
+
 stand up stronger. You gain inspiration whenever
 the Narrator calls for you to make an ability check,
+attack roll, or saving throw and the final result of
+the d20 roll is a natural 1.
+  Inspiration Feature: Practiced Edge. A perfected
+technique is often the difference between victory and
+defeat. After you roll an ability check, attack roll,
+or saving throw but before you know the outcome,
+you may spend your inspiration to add a +5 bonus
+to that roll.
+
+###### Fulfilling Your Destiny
+
+You fulfill your destiny of Excellence when you
+perform a crowning achievement in your field.
+    Create a masterpiece, defeat the master of your
+    martial art, become famous for a glorious act
+    of heroism, or become renowned as the best
+    in your field.
+  Fulfillment Feature: A Technique Perfected: You
+have achieved the apex in at least some small area
+of mortal ability. Choose an ability score, combat
+tradition, or school of magic.
+     Ability Score: When you make an ability check
+   using the chosen ability score and can add your
+   proficiency bonus, you gain an expertise die.
+     Combat Tradition: Attacks you make using
+   combat maneuvers from this tradition gain a
+   +2 bonus to attack and damage rolls.
+     School of Magic: When you cast a spell from
+   this school of magic, your spell save DC is treated
+   as 2 higher and you gain a +2 bonus on any spell
+   attack roll it requires.
+TABLE: EXCELLENCE DESTINY
+ D6   MOTIVATION
+  1   Expression: Your craft is the ultimate projection
+      of your inner self.
+  2   Glory: The whole world will know your name.
+  3   Craftsmanship: You aim to do the best possible.
+  4   Legacy: You would place your name amongst the
+      legends for generations to come.
+  5   Competition: Your story cannot be separated
+      from the friendly rivalry or bitter feud at the
+      center of your ambition.
+  6   Passion: Your field is your obsession and your life.
 
 </section>
 
 <section class="multi-col" id="pg_100">
 
- Knowledge                                                 TABLE: KNOWLEDGE DESTINY
+##### Knowledge
 
-                                                            D6   MOTIVATION
+
  You seek the philosopher’s stone, universal truths
- too vast and terrible for mortal minds to compre-           1   Omniscience: Knowledge is its own reward and
- hend, or untold secrets hidden away from inquiring              you want to know it all.
+ too vast and terrible for mortal minds to compre-
+ hend, or untold secrets hidden away from inquiring
  minds. Scholars and seekers of Knowledge research
-                                                             2   Meaning: You long to discover the root or origin
+
  and pry, chipping away at their own ignorance until
-                                                                 of all existence.
+
  they reveal some fundamental truths of reality.
-    Source of Inspiration: Learning. You draw                3   Superiority: Knowledge is power and you’ll have
- inspiration from research, understanding, and                   the ultimate edge.
+    Source of Inspiration: Learning. You draw
+ inspiration from research, understanding, and
  gaining new insights and data. You gain inspiration
- whenever you make an arcane, divine, scholastic,            4   A Cure: Your research will surely bring an end to
+ whenever you make an arcane, divine, scholastic,
 
- or scientific discovery.                                        a terrible affliction.
+ or scientific discovery.
 
-      Closely examine a previously unknown or rare           5   Enigma: A puzzle has occupied your every
-      creature or phenomenon, discover something                 thought and you must find the solution.
+      Closely examine a previously unknown or rare
+      creature or phenomenon, discover something
       thought to be a myth or impossible, learn
-      new information after at least 8 hours studying        6   Vindication: You’ll show them—you’ll show them
-      from a source of knowledge such as a library,              all that you were right all along!
+      new information after at least 8 hours studying
+      from a source of knowledge such as a library,
       book, or powerful artifact.
     Inspiration Feature: Critical Evaluation. Drawing
  upon a lifetime of study, you leap to accurate conclu-
-                                                           Metamorphosis
- sions with only preliminary findings. As a bonus          The trappings of daily life stifle you and the shackles
- action you may spend your inspiration to quickly          of this mortal coil cannot contain you. People whose
- evaluate a creature or item you can see and accurately    destiny is Metamorphosis seek to attain a higher
- determine one objective attribute of your choice.         mode of being. Some search for enlightenment but
-    When evaluating a creature in this way, you may        others turn their ambitions even higher, daring to
- determine its resistances, immunities, vulnerabili-       pursue eternal life in the form of a vampire, a lich,
- ties, what languages it speaks, or its Armor Class.       a demon, or even a god. What will you sacrifice to
-    When evaluating an item in this way, you may           walk this path?
- determine if it is magical, poisonous, cursed, trapped,     Source of Inspiration: Unburdening. When you
- or its approximate value.                                 gain this feature, inform your Narrator of the new
-                                                           form you desire (such as enlightenment, vampirism,
- Fulfilling Your Destiny                                   or godhood). You gain inspiration whenever you
- You fulfill your destiny of Knowledge when you            make sacrifices to attain new lore, contacts, or items
- have a true epiphany.                                     to aid your transformation.
-     Learn the methods to do something thought                  Sever earthly attachments such as wealth or
-     impossible, discover a fundamental cosmic                  comfort, behave appropriately akin to your
-     truth, learn the truth behind an ultimate secret.          pursued form, spend inordinate time in your
-   Fulfillment Feature: Converging Theories. Your               transformation’s pursuit.
- understanding has bridged the gaps and you join             Inspiration Feature: Unearthly Diplomacy. Your
- what once was disparate into a unified scientific and     unearthly aspirations grant you insights into the
- spiritual theory. Your Intelligence, Wisdom, and          minds of even utterly alien beings. As an action, you
- Charisma scores each increase by 2 and their              may spend your inspiration to form a connection
- maximums each become 22.                                  with a non-humanoid creature you can see that has
-                                                           a CR equal to or less than your level. You commu-
-                                                           nicate freely, even if you do not share a language or
+
+ sions with only preliminary findings. As a bonus
+ action you may spend your inspiration to quickly
+ evaluate a creature or item you can see and accurately
+ determine one objective attribute of your choice.
+    When evaluating a creature in this way, you may
+ determine its resistances, immunities, vulnerabili-
+ ties, what languages it speaks, or its Armor Class.
+    When evaluating an item in this way, you may
+ determine if it is magical, poisonous, cursed, trapped,
+ or its approximate value.
+
+###### Fulfilling Your Destiny
+
+You fulfill your destiny of Knowledge when you
+ have a true epiphany.
+     Learn the methods to do something thought
+     impossible, discover a fundamental cosmic
+     truth, learn the truth behind an ultimate secret.
+   Fulfillment Feature: Converging Theories. Your
+ understanding has bridged the gaps and you join
+ what once was disparate into a unified scientific and
+ spiritual theory. Your Intelligence, Wisdom, and
+ Charisma scores each increase by 2 and their
+ maximums each become 22.
+
+TABLE: KNOWLEDGE DESTINY
+ D6   MOTIVATION
+  1   Omniscience: Knowledge is its own reward and
+      you want to know it all.
+  2   Meaning: You long to discover the root or origin
+      of all existence.
+  3   Superiority: Knowledge is power and you’ll have
+      the ultimate edge.
+  4   A Cure: Your research will surely bring an end to
+      a terrible affliction.
+  5   Enigma: A puzzle has occupied your every
+      thought and you must find the solution.
+  6   Vindication: You’ll show them—you’ll show them
+      all that you were right all along!
+
+##### Metamorphosis
+
+The trappings of daily life stifle you and the shackles
+of this mortal coil cannot contain you. People whose
+destiny is Metamorphosis seek to attain a higher
+mode of being. Some search for enlightenment but
+others turn their ambitions even higher, daring to
+pursue eternal life in the form of a vampire, a lich,
+a demon, or even a god. What will you sacrifice to
+walk this path?
+  Source of Inspiration: Unburdening. When you
+gain this feature, inform your Narrator of the new
+form you desire (such as enlightenment, vampirism,
+or godhood). You gain inspiration whenever you
+make sacrifices to attain new lore, contacts, or items
+to aid your transformation.
+     Sever earthly attachments such as wealth or
+     comfort, behave appropriately akin to your
+     pursued form, spend inordinate time in your
+     transformation’s pursuit.
+  Inspiration Feature: Unearthly Diplomacy. Your
+unearthly aspirations grant you insights into the
+minds of even utterly alien beings. As an action, you
+may spend your inspiration to form a connection
+with a non-humanoid creature you can see that has
+a CR equal to or less than your level. You commu-
+nicate freely, even if you do not share a language or
+
 
 </section>
 
 <section class="multi-col" id="pg_101">
 
-the creature would be normally unable to speak.          the exact nature of your metamorphosis and if your
-You have no control over a creature you connect          adventurer would still choose to remain adventuring
-with in this way but you gain an expertise die on        after transformation.
-checks made to influence it. The knowledge and             If your character would remain an adventurer,
-awareness of a creature is limited by its intellect or   you may choose and become an appropriate crea-
-perceptions, but most give you information about         ture with a CR equal to or lower than your class
-nearby locations, monsters in the area, and knowl-       level -2 (as per the spell true polymorph, except
-edge of whatever it perceived within the past day.       that this transformation is permanent and cannot
-  This connection lasts for up to 1 hour or until        be dispelled.)
-you use an action to end it.                               If your character would not remain an adventurer,
-                                                         you may use a portion of your new power however
-Fulfilling Your Destiny                                  you see fit (as the wish spell) before ascending.
-You fulfill your destiny of Metamorphosis when           TABLE: METAMORPHOSIS DESTINY
-you fully change into your desired form. Unlike           D6   MOTIVATION
+the creature would be normally unable to speak.
+You have no control over a creature you connect
+with in this way but you gain an expertise die on
+checks made to influence it. The knowledge and
+awareness of a creature is limited by its intellect or
+perceptions, but most give you information about
+nearby locations, monsters in the area, and knowl-
+edge of whatever it perceived within the past day.
+  This connection lasts for up to 1 hour or until
+you use an action to end it.
+
+###### Fulfilling Your Destiny
+
+You fulfill your destiny of Metamorphosis when
+you fully change into your desired form. Unlike
 other destinies, you may choose not to gain your
-fulfillment feature until after 16th level.                1   Apotheosis: You will develop beyond your limits
-     Achieve a level of divinity, become immortal,             and become something greater.
-     access primal knowledge, permanently tran-            2   Enlightenment: You chase after a true awareness
-     scend your natural state.                                 of the cosmos and your place in it.
+fulfillment feature until after 16th level.
+     Achieve a level of divinity, become immortal,
+     access primal knowledge, permanently tran-
+     scend your natural state.
    Fulfillment Feature: Forever Changed. You have
-finally reached the apex and have become something         3   Immortality: Forbidden powers and blasphemies
-greater than your previous self could imagine. When            against the gods might offer you the chance to
-you gain this feature, consult with the Narrator about         cling to a wretched semblance of everlasting life.
+finally reached the apex and have become something
+greater than your previous self could imagine. When
+you gain this feature, consult with the Narrator about
+the exact nature of your metamorphosis and if your
+adventurer would still choose to remain adventuring
+after transformation.
+  If your character would remain an adventurer,
+you may choose and become an appropriate crea-
+ture with a CR equal to or lower than your class
+level -2 (as per the spell true polymorph, except
+that this transformation is permanent and cannot
+be dispelled.)
+  If your character would not remain an adventurer,
+you may use a portion of your new power however
+you see fit (as the wish spell) before ascending.
+TABLE: METAMORPHOSIS DESTINY
+ D6   MOTIVATION
+  1   Apotheosis: You will develop beyond your limits
+      and become something greater.
+  2   Enlightenment: You chase after a true awareness
+      of the cosmos and your place in it.
+  3   Immortality: Forbidden powers and blasphemies
+      against the gods might offer you the chance to
+      cling to a wretched semblance of everlasting life.
+ 4    Godhood: Your ambitions would challenge the
+      law of the gods. If you can’t beat them, join them.
+  5   Admiration: There is nothing you would not give
+      to become like an aberration, angel, dragon,
+      elemental, or other creature you adore.
+ 6    Transformation: Your body has too many limits.
+      You’ll escape this prison and attain a new form,
+      one better suited to your desires.
 
-                                                          4    Godhood: Your ambitions would challenge the
-                                                               law of the gods. If you can’t beat them, join them.
+##### Revenge
 
-                                                           5   Admiration: There is nothing you would not give
-                                                               to become like an aberration, angel, dragon,
-                                                               elemental, or other creature you adore.
+Someone or something has wronged you, and even
+the gods cannot shield them from your retribution.
+Your burning desire for Revenge fuels your plans
+and kindles your destiny. Was your ire sparked by a
+grave misunderstanding, a callous uncaring cruelty,
+or a wicked and personal transgression?
+  Source of Inspiration: Served Cold. You draw
+inspiration from the wails of those who have wronged
+you. You gain inspiration whenever you outwit a foe
+without the use of Deception or Persuasion checks.
 
-                                                          6    Transformation: Your body has too many limits.
-                                                               You’ll escape this prison and attain a new form,
-                                                               one better suited to your desires.
 
-                                                         Revenge
-                                                         Someone or something has wronged you, and even
-                                                         the gods cannot shield them from your retribution.
-                                                         Your burning desire for Revenge fuels your plans
-                                                         and kindles your destiny. Was your ire sparked by a
-                                                         grave misunderstanding, a callous uncaring cruelty,
-                                                         or a wicked and personal transgression?
-                                                           Source of Inspiration: Served Cold. You draw
-                                                         inspiration from the wails of those who have wronged
-                                                         you. You gain inspiration whenever you outwit a foe
-                                                         without the use of Deception or Persuasion checks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </section>
 
@@ -6482,8 +9154,9 @@ you gain this feature, consult with the Narrator about         cling to a wretch
  reaction to spend your inspiration and undo any
  consequences of that failed check.
 
- Fulfilling Your Destiny
- You fulfill your destiny of Revenge when you
+###### Fulfilling Your Destiny
+
+You fulfill your destiny of Revenge when you
  achieve vengeance.
      Kill, imprison, or dethrone whatever entity
      that you believe wronged you, come to terms
@@ -6495,108 +9168,181 @@ you gain this feature, consult with the Narrator about         cling to a wretch
  fear you. While you are not incapacitated, you can
  use a bonus action to direct a threatening stare at any
  hostile creature within 20 feet of you. The creature
-                                                            Underdog
- makes a Wisdom saving throw with a DC equal to             Some people strive towards their destiny while others
- your passive Intimidation score. On a failure, the         are dragged there. Those fated to be Underdogs
- creature is frightened until the end of its next turn. A   must battle adversity and survive against long odds,
- creature that succeeds on its saving throw is immune       gradually growing into the heroes they never sought
- to your Retaliatory Reputation for the next 24 hours.      to become.
-                                                              Source of Inspiration: Defiance. You draw inspi-
+
+ makes a Wisdom saving throw with a DC equal to
+ your passive Intimidation score. On a failure, the
+ creature is frightened until the end of its next turn. A
+ creature that succeeds on its saving throw is immune
+ to your Retaliatory Reputation for the next 24 hours.
+
  TABLE: REVENGE DESTINY
-                                                            ration from striking out against oppression, defying
-  D6   MOTIVATION                                           long odds, and placing hope in the impossible. You
+
+  D6   MOTIVATION
    1   Lost Loved One: You’ll kill the monster that stole
-                                                            gain inspiration whenever you score a critical hit
+
        them away from you.
-                                                            against a creature larger than you are, roll a natural
-                                                            20 on a death saving throw, openly defy a powerful
-   2   Ravaged Home: Nothing remains but ashes and          being, or succeed after taking a risk with long odds.
-       your burning hatred.                                      Loudly refuse the orders of a tyrant, follow
-                                                                 through with a convoluted or risky plan,
+
+
+   2   Ravaged Home: Nothing remains but ashes and
+       your burning hatred.
+
    3   Restoration: Much was taken from you and you’ll
-                                                                 succeed at something you were extremely
+
        see it restored by any means.
-                                                                 likely to fail.
-   4   Dishonored: Cast aside and tarnished, you’ll see       Inspiration Feature: A Nose for Trouble. Get
-       your title shine again.                              kicked around long enough and you start to know
-                                                            when trouble’s brewing. Whenever you or an ally
+
+   4   Dishonored: Cast aside and tarnished, you’ll see
+       your title shine again.
+
    5   Oppressed: It was nothing personal to them—
-                                                            you can see fails an Insight check, you can use your
+
        but you’ll make it personal.
-                                                            reaction to spend your inspiration and learn any
-   6   Family Ties: You are determined to prune away        information that would have been gained by a
-       the rot from your family tree.                       successful Insight check.
+
+   6   Family Ties: You are determined to prune away
+       the rot from your family tree.
+
+
+##### Underdog
+
+Some people strive towards their destiny while others
+are dragged there. Those fated to be Underdogs
+must battle adversity and survive against long odds,
+gradually growing into the heroes they never sought
+to become.
+  Source of Inspiration: Defiance. You draw inspi-
+ration from striking out against oppression, defying
+long odds, and placing hope in the impossible. You
+gain inspiration whenever you score a critical hit
+against a creature larger than you are, roll a natural
+20 on a death saving throw, openly defy a powerful
+being, or succeed after taking a risk with long odds.
+     Loudly refuse the orders of a tyrant, follow
+     through with a convoluted or risky plan,
+     succeed at something you were extremely
+     likely to fail.
+  Inspiration Feature: A Nose for Trouble. Get
+kicked around long enough and you start to know
+when trouble’s brewing. Whenever you or an ally
+you can see fails an Insight check, you can use your
+reaction to spend your inspiration and learn any
+information that would have been gained by a
+successful Insight check.
 
 </section>
 
 <section class="multi-col" id="pg_103">
 
-                                                             Inspiration Feature: Everyone Has a Price. You
-Fulfilling Your Destiny                                    can see the glint in people’s hungry eyes as they
+###### Fulfilling Your Destiny
+
 You fulfill your Underdog’s destiny when you finally
-                                                           watch money change hands and can perfectly name
+
 overcome the odds.
-                                                           their price. As a bonus action you may spend your
+
      Succeed at a nearly unattainable and grand
-                                                           inspiration to accurately determine if a creature you
+
      task, complete a supposedly impossible quest,
-                                                           see will take a bribe and what price they’ll accept.
+
      defeat an insurmountable foe, succeed at a dire
      endeavor where failure was all but guaranteed.
-   Fulfillment Feature: Expendable and Invulner-           Fulfilling Your Destiny
-able. While being kicked around and batted from            You fulfill your destiny of Wealth when you
-adventure to adventure, somehow you always seem            become obscenely wealthy.
-to scramble out of the rubble. Whenever you would               Become the head of a large and successful
-make a saving throw you may spend your inspira-                 business, amass at least 100,000 gold,
-tion to automatically succeed instead.                          obtain a legendary magic item, acquire a
-                                                                priceless treasure.
+   Fulfillment Feature: Expendable and Invulner-
+able. While being kicked around and batted from
+adventure to adventure, somehow you always seem
+to scramble out of the rubble. Whenever you would
+make a saving throw you may spend your inspira-
+tion to automatically succeed instead.
+
 TABLE: UNDERDOG DESTINY
-                                                              Fulfillment Feature: Wise Investments. The
+
  D6   MOTIVATION
-                                                           fabulously wealthy stay wealthy by creating
-  1   Conscripted: Your choices were fight or die—you      businesses or investing wisely — then the engine
-      opted for life.                                      of industry works tirelessly to keep the vaults full.
-                                                           You have a rich lifestyle (see page 347 for rules on
-  2   Swept Up: Your life spiraled out of control as you   lifestyle expenses).
-      struggled against a plethora of sudden changes.         In addition, living lavishly can be reinvigorating.
+
+  1   Conscripted: Your choices were fight or die—you
+      opted for life.
+
+  2   Swept Up: Your life spiraled out of control as you
+      struggled against a plethora of sudden changes.
   3   Lost: Your safe home is far gone and you’re mak-
-                                                           You can lavish yourself and any number of other
+
       ing the best of the here and now.
-                                                           creatures with luxuries whenever you start a long
-                                                           rest at the cost of 100 gold per creature. Each
- 4    Put Upon: Heavy obligations fell on your plate       creature lavished in this way is cured of all diseases
-      and you’re handling it as best you can.              and poison, becomes immune to poison and being
-                                                           frightened, and makes all Wisdom saving throws
+
+
+ 4    Put Upon: Heavy obligations fell on your plate
+      and you’re handling it as best you can.
+
   5   Striving: Odds of success are slim but you would
-                                                           with advantage. A creature’s hit point maximum also
+
       rather die than give up now.
-                                                           increases by 2d10, and it gains the same number of
- 6    Survival: Dangers abound and you’re just hoping      hit points. These benefits last for 24 hours.
+
+ 6    Survival: Dangers abound and you’re just hoping
       to see the next sunrise.
-                                                           TABLE: WEALTH DESTINY
 
-                                                            D6   MOTIVATION
 
-Wealth                                                       1   Safety: Riches can be a powerful bulwark for
-Glittering gold holds the promise of luxuries and                generations to come.
+
+
+##### Wealth
+
+Glittering gold holds the promise of luxuries and
 freedom from want, all wrapped with the exhila-
-                                                             2   Greed: You simply want more.
+
 rating rush of acquisition. Of the countless people
-who spend their lives in pursuit of Wealth some              3   Respect: You’ll rise through the ranks and make
-are just shrewd, clever, or brave enough to achieve              them all look up to you at any cost.
+who spend their lives in pursuit of Wealth some
+are just shrewd, clever, or brave enough to achieve
 their destiny.
-                                                             4   Luxury: You crave an easy life spiced with
+
   Source of Inspiration: Profits. You draw inspi-
-                                                                 every vice.
+
 ration from spoils both easily gained and hard
-fought. You gain inspiration whenever you acquire            5   Possessions: Monetary value is not so important
-substantial wealth.                                              as collecting the things you love.
+fought. You gain inspiration whenever you acquire
+substantial wealth.
      Gain currency or property worth at least 100
-                                                             6   Change: You demand a revolution that only
+
      times your character level in gold, receive a
-                                                                 wealth can enact.
+
      magic item that is uncommon or rarer without
      purchasing it.
+
+  Inspiration Feature: Everyone Has a Price. You
+can see the glint in people’s hungry eyes as they
+watch money change hands and can perfectly name
+their price. As a bonus action you may spend your
+inspiration to accurately determine if a creature you
+see will take a bribe and what price they’ll accept.
+
+###### Fulfilling Your Destiny
+
+You fulfill your destiny of Wealth when you
+become obscenely wealthy.
+     Become the head of a large and successful
+     business, amass at least 100,000 gold,
+     obtain a legendary magic item, acquire a
+     priceless treasure.
+   Fulfillment Feature: Wise Investments. The
+fabulously wealthy stay wealthy by creating
+businesses or investing wisely — then the engine
+of industry works tirelessly to keep the vaults full.
+You have a rich lifestyle (see page 347 for rules on
+lifestyle expenses).
+   In addition, living lavishly can be reinvigorating.
+You can lavish yourself and any number of other
+creatures with luxuries whenever you start a long
+rest at the cost of 100 gold per creature. Each
+creature lavished in this way is cured of all diseases
+and poison, becomes immune to poison and being
+frightened, and makes all Wisdom saving throws
+with advantage. A creature’s hit point maximum also
+increases by 2d10, and it gains the same number of
+hit points. These benefits last for 24 hours.
+TABLE: WEALTH DESTINY
+ D6   MOTIVATION
+  1   Safety: Riches can be a powerful bulwark for
+      generations to come.
+  2   Greed: You simply want more.
+  3   Respect: You’ll rise through the ranks and make
+      them all look up to you at any cost.
+  4   Luxury: You crave an easy life spiced with
+      every vice.
+  5   Possessions: Monetary value is not so important
+      as collecting the things you love.
+  6   Change: You demand a revolution that only
+      wealth can enact.
 
 </section>
 
@@ -6750,6 +9496,7 @@ Druid       A secretive sage who       115 gold   d8    Wisdom         Strength,
 <section class="multi-col" id="pg_107">
 
 ### Adept
+
                                                            Masters and Students
                                                            The art of the adept is old and personal, often
                                                            taught by one master to a single student, and though
@@ -9183,6 +11930,7 @@ equal to your Constitution modifier and do not lose
  successful save.
 
 ### Cleric
+
     Sparks ricochet off the edge of the screaming
     woman’s axe as she swings it against the
     shield of her grinning, fiendish adversary.
@@ -9391,7 +12139,8 @@ Cleric Archetype                                         At 1st level you gain a
 Your holy vocation comes to the fore through your      features at 2nd, 6th, 8th, and 17th level.
 choice of a Cleric Archetype. Choose one of the
 following archetypes: Healer, Oracle, Sun Priest, or
-Warpriest. This choice represents how you wish to
+
+**Warpriest**. This choice represents how you wish to
                                                             Archetype Spells
                                                             With your archetype you gain access to a list
 communicate your values and ideals to the world
@@ -15149,7 +17898,8 @@ the start of your next short or long rest.
                                                             Action when they’d normally take an action.
   This poison can be applied to a weapon or
 piece of ammunition before combat or as a Cunning
-Action. The first time a poisoned weapon or ammu-           Adept Researcher
+
+**Action**. The first time a poisoned weapon or ammu-           Adept Researcher
 nition deals damage, it deals an additional 3d6             Starting at 3rd level, you have advantage on rolls
 poison damage.                                              made to perform the Research downtime activity.
 
@@ -16787,7 +19537,8 @@ the following list: Agonizing Blast, Eldritch Bind,      Agonizing Blast
 Eldritch Elementalism, Eldritch Grasp, Eldritch Prism,   When you use your Eldritch Blast, you deal extra
 Eldritch Riposte, Eldritch Severance, Eldritch Spear,    damage equal to your spellcasting ability modifier.
 Eldritch Squall, Eldritch Tentacle, Repelling Blast,
-Versatile Blast.                                         Arcane Appropriation
+
+**Versatile Blast**.                                         Arcane Appropriation
   You gain another bonus invocation in this way at
                                                          Prerequisite: 5th level
 12th level and again at 18th level. When you gain a
@@ -18063,7 +20814,8 @@ Swift Signature                                           one of the following b
                                                                Lengthened Detect Magic. The duration of
 At 19th level, you’re especially efficient with your
                                                              detect magic is increased by 10 minutes.
-Signature Spells. When you cast a spell that has a
+
+**Signature Spells**. When you cast a spell that has a
                                                                Extended Detect Magic. The detection radius
 casting time of 1 action using your Signature Spell
                                                              of detect magic is increased by 30 feet.
@@ -20259,7 +23011,8 @@ traps, or by 4 for masterwork hunting traps).
                                                                      radius). Dimmer than a normal torch, it sheds
                                                                      bright light in a 10-foot radius and dim light
                                                                      for an additional 10 feet.
-Bulky. A bulky item weighs 40 pounds or more (for example
+
+**Bulky**. A bulky item weighs 40 pounds or more (for example
 a bag with 2,000 or more gold coins) or is greater than 4         Containers
 feet in any direction (like a large ornate rug). Any creature
                                                                   Adventuring means surviving the elements, desper-
@@ -22692,7 +25445,8 @@ soldiers.                                              gold. In exchange, you ge
    you heal 1 additional Hit Die.
                                                                  unknown language, you have advantage on
                                                                  Intelligence checks to comprehend that language.
-Diviner                                                            Inexperienced. Choose two languages. Your
+
+**Diviner                                                            Inexperienced**. Choose two languages. Your
 Whether drawn to adventurers by fate and prophecy,               interpreter is proficient in these languages.
 unusual circumstance, or coin for promoting their                  Seasoned. Your interpreter can translate all
 faith a diviner brings a touch of the beyond with them.          languages currently spoken on the Material Plane.
@@ -22735,7 +25489,8 @@ A footpad is a low-level thief.                                  proficient in, 
    made.
                                                               tains or into dungeons.
                                                                    Inexperienced. Your porter can carry 10 Supply.
-Healer                                                             Seasoned. Your porter can carry 20 Supply.
+
+**Healer                                                             Seasoned**. Your porter can carry 20 Supply.
 A healer is able to tend wounds.                                   Expert. Your porter can carry 30 Supply.
      Inexperienced. Once per day, the healer
    restores 1d8+2 hit points.
@@ -22812,13 +25567,13 @@ manage the feeding and grooming of pack animals.         3. Clumsily fumbles fra
                                                          10. Has terrible eyesight.
 Torchbearer                                              11. Loves to taste new foods.
 Also known as a lantern bearer or linkboy, torch-        12. Taps their fingers on walls and furniture.
-bearers provide light during expeditions to dark         13. Superstitiously avoids things that cause
+bearers provide light during expeditions to dark         13.  Superstitiously avoids things that cause
 places, freeing their employers’ hands for other              bad luck.
-purposes.                                                14. Possesses an inexplicable knowledge of
+purposes.                                                14.  Possesses an inexplicable knowledge of
      Inexperienced. The torchbearer provides                  fine wine.
-   bright light in a 40-foot radius and dim light        15. Collects commonly found items (rocks,
+   bright light in a 40-foot radius and dim light        15.  Collects commonly found items (rocks,
    for an additional 20 feet.                                 feathers, bones, and so on).
-                                                         16. Plays dangerous games with a small knife
+                                                         16.  Plays dangerous games with a small knife
 Follower Personalities and Backgrounds                        when bored.
                                                          17. Hums random songs without realizing.
 Followers should be memorable and have personality,
@@ -22832,30 +25587,30 @@ for inspiration to aid in the quick creation of a
 follower, but you should not feel restricted by them.   Background Motivation (d8)
                                                          1. Owes money to the wrong people.
 Personality (d8)                                         2. Has always wanted to be a real adventurer.
-                                                         3. A loved family member died and now they
+                                                         3.  A loved family member died and now they
   1. Eager. Always strives to please their employer.
                                                              have nothing to live for.
-  2. Fatalistic. Believes they are helpless to enact
-                                                         4. Loves gold and sees adventuring as a quick
+  2.  Fatalistic. Believes they are helpless to enact
+                                                         4.  Loves gold and sees adventuring as a quick
       real change.
                                                              way to make money.
   3. Stoic. Impassive and difficult to provoke.
-                                                         5. A ngered a local authority figure and fears
-  4. Sarcastic. Prone to wisecracks and mocking
+                                                         5.  A ngered a local authority figure and fears
+  4.  Sarcastic. Prone to wisecracks and mocking
                                                              they might seek revenge.
       criticism.
-                                                         6. A relationship ended spectacularly and now
-  5. E xcitable. Thrilled by new sights and
+                                                         6.  A relationship ended spectacularly and now
+  5.  E xcitable. Thrilled by new sights and
                                                              they want to leave town.
       experiences.
                                                          7. Is a massive fan of yours.
-  6. O ptimistic. Possesses a happy-go-lucky
-                                                         8. Firmly believes that a folktale or other myth
+  6.  O ptimistic. Possesses a happy-go-lucky
+                                                         8.  Firmly believes that a folktale or other myth
       attitude regardless of the situation.
                                                              demands that they venture across the world.
-  7. Dull-witted. Slow to react or process new
+  7.  Dull-witted. Slow to react or process new
       information.
-  8. Aggressive. Always first to act or suggest a
+  8.  Aggressive. Always first to act or suggest a
       response.
 
 </section>
@@ -24904,13 +27659,13 @@ holy symbols, gods, morality, prophecy, undead.         tracking, wayfinding.
   10 Maneuver quickly through a light crowd; rappel
      safely down a rope                                      Deception is usually contested by a creature’s
   15   Do a standing flip; keep your balance in a sudden,    passive Insight.
-       strong earthquake                                      -2	Victim wants to believe the lie, as it’s convenient
+       strong earthquake                                      -2	 Victim wants to believe the lie, as it’s convenient
   18   Balance along a tightrope; swing from a chandelier         or beautiful
   20 Contort into a space too narrow for your body to         -2 Victim trusts the liar deeply and implicitly
      fit through; escape basic shackles                       +2 Victim stands to lose something from the lie
 
  Animal Handling                                              +4 Victim is undertaking serious risk by believing the lie
-  10 Calm a warhorse startled in battle; de-escalate          +10	Lie is far-fetched, and the victim would be a fool to
+  10 Calm a warhorse startled in battle; de-escalate          +10	 Lie is far-fetched, and the victim would be a fool to
      aggressive urban wildlife                                     take it at face value
   15   Calm a riding or draft horse startled by battle;
        de-escalate territorial wildlife
@@ -24999,10 +27754,10 @@ Nature                                                         15   Make an obje
                                                               ception of the creature you’re hiding from. The following
  20 Anticipate natural disasters from local animal            modifiers are appropriate.
     behavior; assess the long-term health of a natural
-                                                               -2	The hider is wearing distinctive or bright garments
+                                                               -2	 The hider is wearing distinctive or bright garments
     environment from a short examination
-                                                               -2	The area is still and there’s little movement otherwise
-Perception                                                     +2	The hider is wearing common or subdued garments
+                                                               -2	 The area is still and there’s little movement otherwise
+Perception                                                     +2	 The hider is wearing common or subdued garments
 Also see Sleight of Hand and Stealth.                          +2 The area is active and there are distractions
  10   Spot a hunter’s trap before bumbling into it; notice
       signs of a recent campsite                              Survival
@@ -25024,7 +27779,7 @@ Performance                                                    20 Light a campfi
  15   Give a performance that catches the attention of a
                                                               Treasure for more information on tracking.
       potential patron; show off for a minor noble
-                                                                -2	The quarry traveled on a commonly used path
+                                                                -2	 The quarry traveled on a commonly used path
  18   Draw a substantial crowd through busking; cause a
       massive distraction                                       -2 Firm ground with faint tracks
  20 Give a performance worthy of a lavish party; win             +2 The quarry used a new path or none at all
@@ -25036,18 +27791,18 @@ Performance                                                    20 Light a campfi
 <section class="multi-col" id="pg_414">
 
                                                                2.
- Ability Check Criticals                                            Break Device. The activated item gains the
+ Ability Check Criticals                                             Break Device. The activated item gains the
                                                                       broken condition or, in the case of a scroll it
  When you roll a natural 20 and succeed on an                         is destroyed entirely.
- ability check, or when you roll a natural 1 and fail          3.     Delayed Activation. At some point within the
+ ability check, or when you roll a natural 1 and fail          3.      Delayed Activation. At some point within the
  on an ability check, if you’re using a skill roll 1d6 to              next 1d12 hours, the magic device randomly
  determine what special effect occurs. Because of the                  activates. The target is chosen by the Narrator.
- benefits of ability check criticals, some players may         4.    Misaligned Aiming. The device activates, but
+ benefits of ability check criticals, some players may         4.     Misaligned Aiming. The device activates, but
  try a variety of easy ability checks to get a critical                the target of the item’s effect or spell changes
  effect. The Narrator is always the arbiter of these                   to a target of the Narrator’s choosing.
- critical effects and can rule that if an ability check        5.      Unlucky Magic. You are rattled for the next
+ critical effects and can rule that if an ability check        5.       Unlucky Magic. You are rattled for the next
  is superfluous or insignificant, any resulting natural                 2d4 hours.
- 20s and natural 1s have no special effect.                    6.    Wasteful Usage. If activating an item with
+ 20s and natural 1s have no special effect.                    6.     Wasteful Usage. If activating an item with
     Tool Kits. Whether or not a tool kit is appropriate                 charges (such as a wand), you use 5 charges
  for an Ability Check Critical and for which type it                    (even if the device does not activate).
  qualifies is at the Narrator’s discretion.
@@ -25058,31 +27813,31 @@ Performance                                                    20 Light a campfi
  effect is involved. This might be the response to a         and Survival.
  counterspell or dispel magic, the curious activation
  of a specific magic item, or interaction with a ritual      Critical Success
- or permanent enchantment. When an arcane critical             1.  Doctorate. This subject is one of your areas
+ or permanent enchantment. When an arcane critical             1.   Doctorate. This subject is one of your areas
  success or critical failure would not apply to the effect          of study and some of it is coming back to you.
  that activated it, reroll.                                         For the next 24 hours, you gain an expertise
                                                                     die on ability checks using this skill so long
  Critical Success                                                   as the check is for similar subjects.
-   1. A rcane Surge. You gain temporary hit                   2. Forgotten Language. Choose the language
+   1.  A rcane Surge. You gain temporary hit                   2.  Forgotten Language. Choose the language
        points equal to your proficiency bonus.                      most closely associated with the target (if
        These temporary hit points last 1 hour.                      none or if you already know the language,
-   2. Comfort in the Arcane. You may take 10 on                    roll again). If this is your first time getting
+   2.  Comfort in the Arcane. You may take 10 on                    roll again). If this is your first time getting
        Arcana checks for the next 24 hours, even if                 a critical success with that language, you
        it is not normally allowed.                                  remember that you studied it long ago. Write
-   3. Expanded Use. If the magic item or effect                    down the language. The next time you roll this
+   3.  Expanded Use. If the magic item or effect                    down the language. The next time you roll this
        targets a set number of targets, you may add                 result, you permanently learn the language.
-       one additional target within range.                     3. Moment of Revelation. You gain the benefits
-   4. Free Use. If activating a scroll or item with                of a single augury spell (although no magic
+       one additional target within range.                     3.  Moment of Revelation. You gain the benefits
+   4.  Free Use. If activating a scroll or item with                of a single augury spell (although no magic
        charges (such as a wand), you do not use the                 is involved).
-       scroll or any charges.                                  4. R elated Expertise. For the next hour, you
-   5. Lucky Magic. You gain an expertise die on                    may add half your proficiency bonus to any
+       scroll or any charges.                                  4.  R elated Expertise. For the next hour, you
+   5.  Lucky Magic. You gain an expertise die on                    may add half your proficiency bonus to any
        Arcana checks for the next 24 hours.                         Intelligence or Wisdom check that doesn’t
-   6. Metamagic Use. Choose one minor metam-                       already include your proficiency bonus.
-       agic from those found in the sorcerer class             5. Relevant Tidbit. You recall some important
+   6.  Metamagic Use. Choose one minor metam-                       already include your proficiency bonus.
+       agic from those found in the sorcerer class             5.  Relevant Tidbit. You recall some important
        and apply it to the spell.                                   bit of information relevant to the target.
-                                                               6. View Auras. For 1 minute, you gain the
+                                                               6.  View Auras. For 1 minute, you gain the
  Critical Failure                                                   benefits of detect magic against targets
-   1.   Arcane Feedback. You take 1 point of damage                related to your check.
+   1.    Arcane Feedback. You take 1 point of damage                related to your check.
          per spell level.
 
 </section>
@@ -25090,46 +27845,46 @@ Performance                                                    20 Light a campfi
 <section class="multi-col" id="pg_415">
 
 Critical Failure                                          Critical Failure
- 1.    Aggressive Handling. If you are examining          1.     A mputate Toe. You accidentally amputate
+ 1.     Aggressive Handling. If you are examining          1.      A mputate Toe. You accidentally amputate
         something, you either break it or worsen a                 the patient’s little toe (or similar non-vital
         creature’s attitude towards you (as Gossip,                extremity). Now, how did you do that?
-        page 416). When this does not apply, reroll.       2.      Disgusting Procedure. You and the target
- 2.   A rcane Fatigue. You lose one of your                        are poisoned for 1 minute.
-        highest level spell slots. When this does not      3.    Harm. The target takes 1d4 bludgeoning,
+        page 416). When this does not apply, reroll.       2.       Disgusting Procedure. You and the target
+ 2.    A rcane Fatigue. You lose one of your                        are poisoned for 1 minute.
+        highest level spell slots. When this does not      3.     Harm. The target takes 1d4 bludgeoning,
         apply, reroll.                                              piercing, or slashing damage.
- 3.     Boring Topic. You find this topic incredibly      4.       Infect Wound. The target must make a DC
+ 3.      Boring Topic. You find this topic incredibly      4.        Infect Wound. The target must make a DC
          boring. For the next 24 hours, you take a -2                12 Constitution saving throw or becomes
          penalty on checks against similar targets.                  infected with sewer plague (Chapter 7:
- 4.    Earworm. You are trying to concentrate but                   Maladies in Trials & Treasures).
-         all you can remember is an advertising jingle.    5.   O pen Wound. The target takes 1 ongoing
+ 4.     Earworm. You are trying to concentrate but                   Maladies in Trials & Treasures).
+         all you can remember is an advertising jingle.    5.    O pen Wound. The target takes 1 ongoing
          For the next hour, you cannot gain expertise                damage for 1 minute. Each turn the target
          dice on Intelligence and Wisdom checks.                     can use its bonus action to make a Constitu-
- 5.      Frightening Revelation. You become fright-                 tion saving throw (DC 20 – 1 per previous
+ 5.       Frightening Revelation. You become fright-                 tion saving throw (DC 20 – 1 per previous
           ened for 1d4+1 rounds. There is no direct                  save) to stop the bleeding. Any amount of
           source of your fear.                                       magical healing also stops the bleeding.
- 6.   Misinformation. You are positive of the             6.        Organ Damage. The target suffers one level
+ 6.    Misinformation. You are positive of the             6.         Organ Damage. The target suffers one level
           veracity of some false bit of information.                  of fatigue (Narrator’s choice).
 
 Medicine
 Critical Success
- 1.  Buffer. The target gains a number of tempo-
+ 1.   Buffer. The target gains a number of tempo-
       rary hit points equal to your proficiency bonus.
       These temporary hit points last 1 hour.
- 2. Comprehensive Checkup. The target heals
+ 2.  Comprehensive Checkup. The target heals
       1 level of fatigue or strife (reroll if neither
       applies).
- 3. E xpertise. You may take 10 on Medicine
+ 3.  E xpertise. You may take 10 on Medicine
       checks for the next 24 hours, even if it is
       not normally allowed.
- 4. R epeat the Procedure. You may treat your
+ 4.  R epeat the Procedure. You may treat your
       next Medicine check as a natural 20 so long
       as it is made before you complete a long rest.
       This does not result in a critical success.
- 5. Spur Natural Healing. The target’s natural
+ 5.  Spur Natural Healing. The target’s natural
       healing improves dramatically. For the next 24
       hours, double the hit points the target regains
       from spending Hit Dice during a short rest.
- 6. Superb Healing. The target regains additional
+ 6.  Superb Healing. The target regains additional
       hit points equal to your proficiency bonus.
 
 </section>
@@ -25141,41 +27896,41 @@ Critical Success
  of Hand, and Stealth.                                      Insight, Intimidation, Performance, and Persuasion.
                                                             Special: When using a disguise kit, the effect of the
  Critical Success                                           natural 20 or natural 1 is “stored” until a particu-
-   1.  Cool Confidence. You may take 10 on these           larly opportune or inopportune time.
+   1.   Cool Confidence. You may take 10 on these           larly opportune or inopportune time.
         skill checks for the next 24 hours, even if it
         is not normally allowed.                            Critical Success
-   2. Impressive Success. You impress others                 1.  Clever Banter. Improve the target’s attitude
+   2.  Impressive Success. You impress others                 1.   Clever Banter. Improve the target’s attitude
         with your physical feat. For the next hour,                toward you — someone that was put off might
         you gain an expertise die on Intimidation                  become apathetic, and an apathetic person
         and Persuasion checks against targets who                  might become friendly.
-        saw your success.                                     2. Friendly Crowd. The target calls over some
-   3. L ead the Way. Your allies who attempt a                    friends that are friendly to you and interested
+        saw your success.                                     2.  Friendly Crowd. The target calls over some
+   3.  L ead the Way. Your allies who attempt a                    friends that are friendly to you and interested
         similar check in the next 5 minutes gain an                in what you are doing.
-        expertise die.                                        3. Gift. The target wants to give you some small
-   4. Like Wearing Nothing at All. For the next                   gift outside the scope of this conversation.
-        hour, you ignore any disadvantage to Stealth          4. Good Reputation. After this conversation, the
+        expertise die.                                        3.  Gift. The target wants to give you some small
+   4.  Like Wearing Nothing at All. For the next                   gift outside the scope of this conversation.
+        hour, you ignore any disadvantage to Stealth          4.  Good Reputation. After this conversation, the
         checks gained from wearing armor.                          attitudes of the target’s closest allies improve
-   5. Satisfying Exhaustion. You’ll sleep well                    towards you (as Clever Banter).
-        tonight. For the next 24 hours, double the            5. Loose Lips. The target accidentally reveals a
+   5.  Satisfying Exhaustion. You’ll sleep well                    towards you (as Clever Banter).
+        tonight. For the next 24 hours, double the            5.  Loose Lips. The target accidentally reveals a
         hit points you regain from spending Hit Dice               useful piece of information.
-        during a short rest.                                  6. L ove Interest. The target may become
-   6. Speedy. You can immediately use your reaction               romantically interested with you.
+        during a short rest.                                  6.  L ove Interest. The target may become
+   6.  Speedy. You can immediately use your reaction               romantically interested with you.
         to move half your Speed.
                                                             Critical Failure
- Critical Failure                                             1.   A ccidental Reveal. You accidentally reveal
-   1.    Fumble. An item held in your hands (Narra-                  a piece of information best kept hidden.
-          tor’s choice) gains the broken condition.           2.     Escalating Tension. The target calls over some
-   2.   Jam. You jam your fingers or toes, and for                   friends that are not fans of you and your cause.
-          the next 10 minutes your melee attack bonus         3.      False Negative. You believe something truthful
+ Critical Failure                                             1.    A ccidental Reveal. You accidentally reveal
+   1.     Fumble. An item held in your hands (Narra-                  a piece of information best kept hidden.
+          tor’s choice) gains the broken condition.           2.      Escalating Tension. The target calls over some
+   2.    Jam. You jam your fingers or toes, and for                   friends that are not fans of you and your cause.
+          the next 10 minutes your melee attack bonus         3.       False Negative. You believe something truthful
           or AC are reduced by -1 (Narrator’s choice).                 that the target says to be a lie.
-   3.     Loosened Latch. Something you are wearing          4.       Gossip. After this conversation, the attitudes
+   3.      Loosened Latch. Something you are wearing          4.        Gossip. After this conversation, the attitudes
            inexplicably gains the broken condition                      of the target’s close allies worsen towards
            (Narrator’s choice).                                         you. Someone who was apathetic might be
    4.      Off Balance. You fall prone.                                 put off, and someone put off might become
-   5.      Pull a Ligament. Your Speed is reduced by                   borderline hostile.
-            5 feet for the next hour.                         5.    Suspicious. The target believes something
-   6.       Pushed Too Hard. You suffer 2 levels of                    truthful to be a lie.
-             fatigue. After 1 round one of these levels       6.        Unfriendly Banter. Worsen the target’s attitude
+   5.       Pull a Ligament. Your Speed is reduced by                   borderline hostile.
+            5 feet for the next hour.                         5.     Suspicious. The target believes something
+   6.        Pushed Too Hard. You suffer 2 levels of                    truthful to be a lie.
+             fatigue. After 1 round one of these levels       6.         Unfriendly Banter. Worsen the target’s attitude
              of fatigue is removed, and the other is gone                toward you by one step (as Gossip).
              after 1 hour.
 
@@ -25188,7 +27943,7 @@ Critical Success
 • The elven rogue flits through the city
   streets, stopping occasionally to speak
   to an urchin or street trader, carefully
-                                               T     he world is vast and full of danger. From the
+                                               The world is vast and full of danger. From the
                                                      cramped and darkened tunnels of a subterra-
                                                nean labyrinth to the wide open expanse of the
   gathering crucial information about          plains, the worlds you explore are bound to be full
@@ -25869,7 +28624,7 @@ TABLE: ENGINEERING TIME
         Heavy armor                        4 weeks                          At the Narrator’s discretion, these points can
                                                                           also be spent to introduce a small fact to the story.
         Tool or equipment                  2 per week                     Perhaps a character learns of a friendly bartender
-        * Rare weapons may require longer crafting times                 while Gathering Information about the next
+        *  Rare weapons may require longer crafting times                 while Gathering Information about the next
            determined by the Narrator.                                    town or discovers a potentially safe cavern while
                                                                           Researching the dungeon they plan to enter.
 
@@ -26320,7 +29075,7 @@ one side is victorious.
                                                             athlete sprints ahead before the start of the race and
                                                             the other racers catch on. A noble suddenly draws
 Set-Up                                                      her sword and lunges at the king.
-  a. Set the Scene. The Narrator decides where
+  a.  Set the Scene. The Narrator decides where
                                                               If some participants are unaware of others due
       everyone is located, the appropriate amount
                                                             to successful attempts to be stealthy, they begin
@@ -26328,27 +29083,27 @@ Set-Up                                                      her sword and lunges
                                                             the encounter surprised. The Narrator calls for
       conditions of the engagement.
                                                             appropriate ability checks to determine whether
-  b. Surprise. If any characters intend to act before      participants are aware of each other. Surprised
+  b.  Surprise. If any characters intend to act before      participants are aware of each other. Surprised
       all participants are aware of the encounter,          creatures are unable to move or take an action
       the Narrator calls for ability checks to deter-       on their first turn, and are unable to use a reac-
       mine if any combatants are surprised.                 tion until after their first turn.
-  c. Roll Initiative. The remaining participants             Sometimes all participants are aware of each other
+  c.  Roll Initiative. The remaining participants             Sometimes all participants are aware of each other
       roll initiative and determine the turn order.         at the beginning of an encounter, but one side takes
                                                             an action or launches an attack while others’ guards
 Initiative Rounds                                           are down. In this case, no one is surprised, but the
-  1.   World Actions. If the environment features          Narrator may allow the instigating creature or party
+  1.    World Actions. If the environment features          Narrator may allow the instigating creature or party
         any world bonuses or penalties with an active       to roll initiative (see below) with advantage.
         element, it occurs at the start of a round before     If nobody is trying to be sneaky, combat begins
         the participants take their turns.                  normally with initiative as described below.
 
-  2. On Your Turn. The active character moves
+  2.  On Your Turn. The active character moves
       and uses their available actions.
-  3. Off Your Turn. The inactive characters plan
+  3.  Off Your Turn. The inactive characters plan
       their next turn and prepare to react to the
                                                                                 Hidden Attacker
       active character’s actions.                                  When you are hidden from a target, you gain advantage on
                                                                    your first attack roll against it. After your first attack roll,
-  4. End of Round. When everyone has taken
+  4.  End of Round. When everyone has taken
                                                                    unless you are invisible or your target is otherwise unable
       their turn, the initiative round repeats at
                                                                    to see you, you are no longer hidden.
@@ -26389,18 +29144,18 @@ Initiative Rounds                                           are down. In this ca
   (Deception)       taking action                             responsibilities to keep track of within an encounter
                                                               in between taking actions.
   Wisdom            Noticing when an unassuming
-                                                                1.   Plan your actions so you’re ready when your
+                                                                1.    Plan your actions so you’re ready when your
   (Insight)         participant is about to take action
                                                                       turn comes. Creatures who carry long lists
   Dexterity         Participating in a wagon race                     of spells especially have a lot of options to
   (Land Vehicles)                                                     manage, and you might not want to spend your
                                                                       precious 6 seconds flipping through a book.
-                                                                2. Pay attention to the encounter beyond events
+                                                                2.  Pay attention to the encounter beyond events
  World Actions                                                      that involve you. The priorities of you and
  The raging storm howls and a bolt of lightning splits              your allies can change in the blink of an
  the ground in front of the adventurers. Souls lost to              eye, and the actions you were planning can
  the sea manifest amid the fervor of the fishing compe-             become inappropriate for the task.
- tition for another chance at the perfect catch. The            3. Be prepared to use your reaction. Reactions
+ tition for another chance at the perfect catch. The            3.  Be prepared to use your reaction. Reactions
  battlefield itself can be as active a participant in Turn-         have specific conditions that can occur at any
  Based Action as the characters are, and its actions can            time and you don’t want to let a golden oppor-
  have serious consequences for everyone involved.                   tunity escape your grasp.
@@ -26709,7 +29464,7 @@ a Wisdom (Perception) check or an Intelligence               • Attacks against
  rolling past. Make a Dexterity saving throw against      a bow, or a spell attack. If it ever needs to be deter-
  the target’s combat maneuver DC. On a success, you       mined whether an action counts as an attack, it is
  can move through the hostile creature’s space once       an attack if you are making an attack roll.
- this turn. If you have proficiency with Acrobatics,        1.   Select a Target: Choose a target within your
+ this turn. If you have proficiency with Acrobatics,        1.    Select a Target: Choose a target within your
  you gain an expertise die on the save (or you gain               attack’s reach or range: a creature, an object,
  a 1d6 expertise die if you also have the tumbling                or a location in space. Generally, you must
  specialty.) The creature can choose to just let you              have line of sight and line of effect to attack
@@ -26718,7 +29473,7 @@ a Wisdom (Perception) check or an Intelligence               • Attacks against
  advantage. If you are larger than the target, you                a sword at where you assume a hidden target
  have disadvantage (though if you are two or more                 is located).
  sizes larger than the target, you can move through
-                                                            2. Apply Modifiers: The Narrator determines
+                                                            2.  Apply Modifiers: The Narrator determines
  the hostile creature’s space without making a check).
                                                                 whether the target has cover and if you have
  You still provoke opportunity attacks if you move
@@ -26727,7 +29482,7 @@ a Wisdom (Perception) check or an Intelligence               • Attacks against
                                                                 roll. Certain abilities, spells, or effects can
                                                                 apply additional modifiers or expertise dice
  Use a Basic Maneuver                                           to your attack roll.
- You can always choose to Disarm, Grapple, Knock-           3. Resolve the Attack: You make your attack
+ You can always choose to Disarm, Grapple, Knock-           3.  Resolve the Attack: You make your attack
  down, Overrun, or Shove as a basic maneuver instead            roll, rolling a d20 and applying your modifier
  of making an attack. See Chapter 9: Combat Maneu-              with the bonuses or penalties from above.
  vers for the rules that govern basic maneuvers.                On a hit, you roll damage and apply any
@@ -26885,7 +29640,8 @@ damage and their hit points decrease.                          deal cold damage.
   Loss of hit points has no effect on a creature’s                Fire. A hot stove, a burning building, a conjured
 capabilities until it drops to 0 hit points.                   flame, and the inferno of a red dragon’s breath
                                                                all deal fire damage.
-Damage Rolls                                                      Force. Pure magical energy focused to strike
+
+**Damage Rolls                                                      Force**. Pure magical energy focused to strike
                                                                at the enemy, force damage is supernatural and
 Weapons, spells, and monster attacks specify the
                                                                dealt mostly by spells (including magic missile
@@ -26920,7 +29676,8 @@ fireball, the spell’s damage is rolled once for all
 creatures caught in its area of effect.
                                                                attacks on the mind itself by illusion or enchant-
                                                                ment magic deal psychic damage.
-Critical Hits                                                     Radiant. An angel’s smiting weapon or a divine
+
+**Critical Hits                                                     Radiant**. An angel’s smiting weapon or a divine
 When you score a critical hit, you double the attack’s         guiding bolt deal radiant damage, burning flesh
 damage against the target (including static modifiers).        and searing the spirit with raw power.
 A critical hit can be turned into a regular hit by sacri-         Slashing. Cuts and swipes — whether from
@@ -27228,35 +29985,41 @@ and effects that originate on the other side of it.
                                                            Uneven Footing. Area hazard that counts as
 FURNISHED
                                                             difficult terrain.
-Chandelier. Obstacle can be swung from with a
+
+**Chandelier**. Obstacle can be swung from with a
   DC 12 Dexterity (Acrobatics) check, or knocked           WORLD ACTIONS
   down dealing 2d6 bludgeoning damage to any               Falling Rocks (Recharge 5–6). Participants near
   creatures underneath (each makes a DC 12                   a treacherous cliffside make a DC 15 Dexterity
   Dexterity saving throw to negate the damage).              saving throw or take 2d6 bludgeoning damage.
-Clutter. Area hazard that counts as difficult
+
+**Clutter**. Area hazard that counts as difficult
   terrain. If a participant uses the Dash action
   to move through the area, they make a DC 10
                                                            STORMY
   Dexterity saving throw or fall prone.                    Heavy Precipitation. The area counts as
-Mirror. A participant using this Medium-sized object        difficult terrain.
+
+**Mirror**. A participant using this Medium-sized object        difficult terrain.
   as cover can use their reaction to reflect a 1st-level   Loud Winds. All participants can only hear
   spell or cantrip targeting them, turning it back onto     sounds within 15 feet of them (except for loud,
   the spellcaster by succeeding on a Dexterity check        explosive noises).
   opposed by a spellcasting ability check (on a failure,
   the spell hits a randomly determined unoccupied          WORLD ACTIONS
   square). The mirror then breaks.                         Forceful Gale. A single participant makes a DC 12
-Tables. Obstacles that can be pushed over as an              Strength saving throw or they are pushed 15 feet
+
+**Tables**. Obstacles that can be pushed over as an              Strength saving throw or they are pushed 15 feet
   action to provide half cover.                              in one direction. This movement does not provoke
                                                              opportunity attacks.
                                                            Lightning Strike (Recharge 5–6). A single participant
 HAZY
                                                              makes a DC 10 Dexterity saving throw or they take
-Blanketed Ground. Area hazard that may conceal               4d6 lightning damage. They cannot be targeted by
+
+**Blanketed Ground**. Area hazard that may conceal               4d6 lightning damage. They cannot be targeted by
   potholes, traps, and other hazards. Participants
                                                              this action again until Turn-Based Action ends.
   can perceive what’s under the fog by making a
   DC 12 Wisdom (Perception) check.
-Thick Fog. The area is heavily obscured.                   SWAMPY
+
+**Thick Fog**. The area is heavily obscured.                   SWAMPY
                                                            Thick Trudge. Area hazard that counts as diffi-
 WORLD ACTIONS
                                                              cult terrain.
@@ -27268,19 +30031,22 @@ Shadow Puppet (Recharge 6). A shadow that looks
                                                              saving throw or are restrained until the end of
   20). The shadow can see through the fog clearly.
                                                              their next turn. They can use their action to break
-Twisting Haze. All participants in the haze move
+
+**Twisting Haze**. All participants in the haze move
   into randomly determined unoccupied spaces                 free of this effect.
   within 5 feet.
                                                            WORLD ACTIONS
                                                            Swamp Gas. Participants in mud make a DC 10
 ROCKY                                                        Constitution saving throw or are poisoned until
-Boulder. Obstacle can be dislodged and made to roll          the end of their next turn.
+
+**Boulder**. Obstacle can be dislodged and made to roll          the end of their next turn.
  with a DC 15 Strength (Athletics) check, dealing          Leeches (Recharge 6). A swarm of insects (leeches)
  2d10 bludgeoning damage to any creatures in its             rises out of the swamp to attack any creature in
                                                              the marsh.
  way (each makes a DC 12 Dexterity saving throw
  to negate the damage).
-Loose Rocks. Object can be used for a thrown
+
+**Loose Rocks**. Object can be used for a thrown
  weapon attack (1d4 bludgeoning, range 15/30 feet).
 
 </section>
@@ -27311,23 +30077,23 @@ Loose Rocks. Object can be used for a thrown
  same goal.
                                                          have their movement suspended vertically from any
    For group ability checks:                             ground. The conditions of this suspension depend
-   1.   Roll the ability check for one member of        on the environment.
+   1.    Roll the ability check for one member of        on the environment.
          the group.
                                                             While participants are suspended in a large
-   2. For Strength group ability checks, add +1            body of water:
+   2.  For Strength group ability checks, add +1            body of water:
        for every other member of the group.
                                                              • Bludgeoning and fire damage are halved.
    For group attack rolls:                                   • Ranged weapon attacks beyond the weapon’s
-   1.   T he attack roll becomes a Dexterity saving           normal range automatically miss their target.
+   1.    The attack roll becomes a Dexterity saving           normal range automatically miss their target.
          throw made by the target. If the attack is          • Unless the weapon is thrown, attacks made
          already based on a saving throw, skip step 2.         with ranged weapons have disadvantage.
-   2. The DC of the Dexterity saving throw equals           • Dexterity ability checks and melee weapon
+   2.  The DC of the Dexterity saving throw equals           • Dexterity ability checks and melee weapon
        8 + the highest attack bonus among creatures            attacks have disadvantage unless the attacker
        in the group. On a failure the target takes the         has a swim speed.
        attack's damage and any additional effects,
        or half damage and no additional effects on          While participants are aloft in the sky:
        a success.                                            • When a creature is knocked prone, restrained,
-   3. Add +1 to the DC and damage for every                   or otherwise has no fly speed it automatically
+   3.  Add +1 to the DC and damage for every                   or otherwise has no fly speed it automatically
        other member of the group.                              begins to fall.
                                                              • Willing movement made vertically downward
                                                                costs half the distance (in feet) that it normally
@@ -27548,7 +30314,8 @@ the use of other class features), and if you are unable   1 minute per expended 
 
 gory larger than you. The target makes a Strength
 or Dexterity saving throw against your maneuver
-DC. On a failure, you deal basic melee damage
+
+**DC**. On a failure, you deal basic melee damage
 and the target becomes grappled (see Appendix A:
 Conditions on page 616). In addition to things that
 end the condition, you can release the target at any
@@ -27594,7 +30361,8 @@ creature’s space by forcing your way past. Make a
                                                        or diagonally away).
 Strength saving throw against the target’s maneuver
                                                          A creature that is shoved off of a precipice is
-DC. On a success, you deal basic melee damage and
+
+**DC**. On a success, you deal basic melee damage and
                                                        propelled off of whatever it is standing on — it does
 can move through the hostile creature’s space once
                                                        not receive any saving throw or ability check to grab
@@ -31294,7 +34062,8 @@ Components: V, S, M (a 10-foot cube of air, earth,
    fire, or water as appropriate)                             1 inch wide without squeezing.
 Duration: Concentration (1 hour)                            Insubstantial (Air and Fire Only). The elemental
    You summon a creature from the Elemental                   cannot be grappled, knocked prone, or restrained.
-Planes. This creature uses the statistics of a conjured
+
+**Planes**. This creature uses the statistics of a conjured
                                                             ACTIONS
 elemental creature (detailed below) with certain            Multiattack. The elemental makes two slam attacks.
 traits determined by your choice of its type: air,          Slam. Melee Weapon Attack: your spell attack bonus
@@ -31428,7 +34197,8 @@ Challenge —; Proficiency your proficiency bonus             determined by your
 Amorphous Form (Air, Fire, and Water Only). The             satyr, or sprite. If you summon only 2 creatures with
   elemental can move through a space as narrow as           this spell, increase its effective slot level by 1 when
   1 inch wide without squeezing.                            determining the minor woodland being’s statistics,
-Death Burst. The minor elemental explodes when it           and if you summon a single creature with this spell
+
+**Death Burst**. The minor elemental explodes when it           and if you summon a single creature with this spell
   dies. Each creature within 5 feet of it must make a       its effective slot level is increased by 2 instead.
   Dexterity saving throw against your spell save DC,           The summoned creatures are friendly to you and
   taking 7 (2d6) bludgeoning damage (or fire damage
@@ -31443,7 +34213,8 @@ Insubstantial (Air and Fire Only). The minor elemental
                                                             Without such commands, a summoned creature
 ACTIONS
                                                             only defends itself.
-Slam. Melee Weapon Attack: your spell attack bonus to
+
+**Slam**. Melee Weapon Attack: your spell attack bonus to
                                                                The summoned creature disappears when
  hit, reach 5 ft., one target. Hit: 4 (1d6+1) bludgeoning
                                                             reduced to 0 hit points. If your concentration is
@@ -32313,7 +35084,7 @@ Saving Throw: Wisdom negates
  trance at any time, ending the spell. The target
                                                                     effect must fit in a 5-foot cube.
  remembers the dream in perfect detail when it
-                                                                 • You instantly ignite or extinguish a candle,
+                                                                 •  You instantly ignite or extinguish a candle,
  wakes. The messenger knows if the target is awake
                                                                     torch, smoking pipe, or small campfire.
  when you cast the spell and can either end the trance
@@ -33093,7 +35864,7 @@ throws. Other creatures have disadvantage on attack      through any opening lar
 rolls against the target.                                plant. The swarm can’t regain hit points from spells
                                                          or potions, and it cannot gain temporary hit points.
 
-Forest Army                                             Titanic. The swarm fills a 100-foot radius circle and
+**Forest Army                                             Titanic**. The swarm fills a 100-foot radius circle and
                                                          ignores difficult terrain.
 9th-level (conjuration; nature, plants)
 Classes: Druid                                          ACTIONS
@@ -35116,20 +37887,20 @@ Target: Up to six creatures that are not constructs
  purpose and effect. For each target in the area, roll     or a sphere. If the wall intersects a space occupied by
  a d8 to determine the ray that affects it.                a creature the spell fails, you lose your action, and
        1—Red: The target takes 10d6 fire damage.           the spell slot is wasted.
-       2—Orange: The target takes 10d6                      When a creature that can see the barrier moves
+       2— Orange: The target takes 10d6                      When a creature that can see the barrier moves
            acid damage.                                    within 20 feet of the area or starts its turn within
-       3—Yellow: The target takes 10d6                    20 feet of the area, it makes a Constitution saving
+       3— Yellow: The target takes 10d6                    20 feet of the area, it makes a Constitution saving
            lightning damage.                               throw or it is blinded for 1 minute.
-       4—Green: The target takes 10d6                       The wall has 7 layers, each layer of a different
+       4— Green: The target takes 10d6                       The wall has 7 layers, each layer of a different
            poison damage.                                  color in order from red to violet. Once a layer is
        5—Blue: The target takes 10d6 cold damage.          destroyed, it is gone for the duration of the spell.
-       6—Indigo: The target is restrained and at the      To pass or reach through the barrier a creature does
+       6— Indigo: The target is restrained and at the      To pass or reach through the barrier a creature does
            end of each of its turns it makes a Consti-     so one layer at a time and must make a Dexterity
            tution saving throw. Once it accumulates        saving throw for each layer or be subjected to that
            two failed saves it permanently turns to        layer’s effects. On a successful save, any damage
            stone, or when it accumulates two               taken from a layer is reduced by half.
            successful saves the effect ends.                 A rod of cancellation can destroy a prismatic
-       7—Violet: The target is blinded. At the start of   wall, but an antimagic field has no effect.
+       7— Violet: The target is blinded. At the start of   wall, but an antimagic field has no effect.
           your next turn, the target makes a Wisdom                Red: The creature takes 10d6 fire damage.
           saving throw, ending the effect on a success.        While active, nonmagical ranged attacks can’t
           On a failed save, the target is banished to          penetrate the barrier. The layer is destroyed by
@@ -35138,7 +37909,7 @@ Target: Up to six creatures that are not constructs
           it returns there, while other creatures are          damage. While active, magical ranged attacks
           generally cast into the Astral Plane or              can’t penetrate the barrier. The layer is
           Ethereal Plane.                                      destroyed by strong winds.
-       8—Special: The target is hit by two rays.                 Yellow: The creature takes 10d6 lightning
+       8— Special: The target is hit by two rays.                 Yellow: The creature takes 10d6 lightning
            Roll a d8 twice to determine which rays,            damage. This layer is destroyed by 60 force
            rerolling any 8s.                                   damage.
                                                                   Green: The creature takes 10d6 poison
@@ -35437,7 +38208,8 @@ target. On a hit, the target is weakened and only
                                                              transformation)
 deals half damage with weapon attacks that use
                                                            Classes: Druid
-Strength.
+
+**Strength**.
                                                            Casting Time: 1 hour
    At the end of each of the target’s turns, it can make
                                                            Range: Touch
@@ -35737,7 +38509,8 @@ Components: V, S, M (chest 3 feet by 2 feet by 2              bomb makes a Const
    materials worth at least 50 gold)                          pointy needles. The area affected by the
 Duration: Instantaneous                                       exploding seed bomb becomes difficult
    You stash a chest and its contents on the Ethereal         terrain for the next minute.
-Plane. To do so, you must touch the chest and its                Tumbleweed. The weeds unravel to latch
+
+**Plane**. To do so, you must touch the chest and its                Tumbleweed. The weeds unravel to latch
 Tiny replica. The chest can hold up to 12 cubic feet          around creatures. A creature in the area of the
 of nonliving matter. Food stored in the chest spoils          exploding seed bomb makes a Dexterity saving
 after 1 day.                                                  throw or it becomes grappled until the end of
@@ -37431,8 +40204,6 @@ your skin.
 
 <section class="multi-col" id="pg_617">
 
-
-
                                                             • Any attack that hits a paralyzed creature is
 Frightened                                                    a critical hit if the attacker is within 5 feet.
     • A frightened creature has disadvantage on
@@ -37558,8 +40329,6 @@ Paralyzed                                                Rattled
 
 <section class="multi-col" id="pg_619">
 
-
-
 TABLE: FATIGUE                                             TABLE: STRIFE
 
  LEVEL   EFFECTS                                            LEVEL   EFFECTS
@@ -37607,7 +40376,8 @@ mental factors which gradually undo a creature’s
 very soul. A creature which reaches the 7th level of       The Narrator may decide that a particular encounter
 the strife track suffers a special, permanent effect,      that goes badly can leave a lasting impact on adven-
 which is either randomly selected or decided by the        turers. Alternatively, if these options are discussed
-Narrator. This might involve the creature shutting         during character creation a player may decide that
+
+**Narrator**. This might involve the creature shutting         during character creation a player may decide that
 down completely, or being impacted in such a way           an event in their past provides sufficient mental
 that it is forever changed.                                stress to bring about a change in their character.
                                                            These effects provide options for short- and long-
@@ -37689,8 +40459,6 @@ of strife it gains a long-term mental stress effect.                            
 </section>
 
 <section class="multi-col" id="pg_621">
-
-
 
                                                            sudden noise). A terrorized creature has advantage
 Musical                                                    on Perception checks and any Strength, Dexterity,
@@ -37798,8 +40566,6 @@ the Dash action to escape to safety or retreat from a                 10        
 </section>
 
 <section class="multi-col" id="pg_623">
-
-
 
 Indefinite Mental Stress                                  Roleplay
                                                           In the same way that danger sometimes passes
@@ -37920,8 +40686,6 @@ overwhelming events.
 
 <section class="multi-col" id="pg_625">
 
-
-
 worshiping them? Was it miracles, visionary proph-                   Serafina the Silver-Tongued is one of the better
 ecies, or were they already on the divine pedestal                documented gods out of the five, for she was a member of
 in life? How did becoming a god affect who they                   a major elven noble family in life. She is linked with the
@@ -38011,8 +40775,6 @@ are, how they act, and what they think?                           third day of t
 </section>
 
 <section class="multi-col" id="pg_627">
-
-
 
 history regarding cosmic war? Is the Material Plane        the primary philosophers, and what influenced them
 born from the blood and bones of slain gods, or is it      to form this school of thought? What effect did they
@@ -38128,8 +40890,6 @@ doing one of the following:
 </section>
 
 <section class="multi-col" id="pg_629">
-
-
 
 a humanist culture, ask if humanist (or dwarvist,                Each god or belief system has suggested aspects
 or elvist, and so on) is the term that they use for the        presented for convenience, but they are easily
@@ -38261,8 +41021,6 @@ Sharlthiss the Redeemed       Death, Dragonborn, Morality, Redemption, Undead   
 
 <section class="multi-col" id="pg_631">
 
-
-
 TABLE: RELIGIOUS CONSPIRACIES
 
  D10   RELIGIOUS CONSPIRACY
@@ -38368,8 +41126,6 @@ TABLE: RELIGIOUS CONSPIRACIES
 
 <section class="multi-col" id="pg_633">
 
-
-
 ELEPHANT                                  CHALLENGE 4
 HUGE BEAST                                    1,100 XP
                                                               GIANT RAT                                 CHALLENGE 1/8
@@ -38389,9 +41145,11 @@ Senses passive Perception 10
                                                               Senses darkvision 60 ft., passive Perception 10
 Languages —
                                                               Languages —
-ACTIONS
-                                                              Keen Smell. The rat has advantage on Perception checks
-Gore. Melee Weapon Attack: +8 to hit, reach 5 ft., one
+
+**ACTIONS
+                                                              Keen Smell**. The rat has advantage on Perception checks
+
+**Gore**. Melee Weapon Attack: +8 to hit, reach 5 ft., one
                                                                that rely on smell.
  target. Hit: 19 (3d8 + 6) piercing damage. If the elephant
                                                               Pack Tactics. The giant rat has advantage on attack rolls
@@ -38401,12 +41159,14 @@ Gore. Melee Weapon Attack: +8 to hit, reach 5 ft., one
                                                                within 5 feet of the creature and not incapacitated.
  saving throw, falling prone on a failure.
                                                               ACTIONS
-Stomp. Melee Weapon Attack: +8 to hit, reach 5 ft., one
+
+**Stomp**. Melee Weapon Attack: +8 to hit, reach 5 ft., one
                                                               Bite. Melee Weapon Attack: +4 to hit, reach 5 ft., one
  target. Hit: 22 (3d10 + 6) bludgeoning damage.
                                                                target. Hit: 4 (1d4 + 2) piercing damage.
-BONUS ACTIONS
-Trample Underfoot. The elephant makes a stomp attack
+
+**BONUS ACTIONS
+Trample Underfoot**. The elephant makes a stomp attack
                                                               GIANT SHARK                                CHALLENGE 5
  against a prone creature.
                                                               HUGE BEAST                                     1,800 XP
@@ -38434,13 +41194,16 @@ Languages —
                                                               Bite. Melee Weapon Attack: +8 to hit, reach 5 ft., one target.
 ACTIONS
                                                                Hit: 21 (3d10 + 5) piercing damage. On a hit, the shark
-Multiattack. The ape attacks twice with its fists.
+
+**Multiattack**. The ape attacks twice with its fists.
                                                                can make a second bite attack as a bonus action.
-Fists. Melee Weapon Attack: +8 to hit, reach 10 ft., one
+
+**Fists**. Melee Weapon Attack: +8 to hit, reach 10 ft., one
                                                               Tail. Melee Weapon Attack: +8 to hit, reach 10 ft.,
  target. Hit: 21 (3d10 + 5) bludgeoning damage.
                                                                one target. Hit: 15 (3d6 + 5) bludgeoning damage,
-Rock. Ranged Weapon Attack: +8 to hit, range 50/100 ft.,
+
+**Rock**. Ranged Weapon Attack: +8 to hit, range 50/100 ft.,
                                                                and the shark can swim 20 feet without provoking
  one target. Hit: 26 (6d6 + 5) bludgeoning damage.
                                                                opportunity attacks.
@@ -38523,15 +41286,18 @@ Skills Perception +3, Stealth +4 (+1d4)                        throw, falling pr
 Senses darkvision 60 ft., passive Perception 13
 Languages —                                                  WOLF                                      CHALLENGE 1/4
                                                              MEDIUM BEAST                                      50 XP
-Keen Smell. The tiger has advantage on Perception
+
+**Keen Smell**. The tiger has advantage on Perception
   checks that rely on smell.                                 AC 12
                                                              HP 11 (2d8 + 2; bloodied 5)
 ACTIONS
                                                              Speed 40 ft.
-Bite. Melee Weapon Attack: +5 to hit, reach 5 ft., one
+
+**Bite**. Melee Weapon Attack: +5 to hit, reach 5 ft., one
  target. Hit: 8 (1d10 + 3) piercing damage.                    STR       DEX       CON         INT       WIS       CHA
                                                               12 (+1)   14 (+2)   12 (+1)     3 (-4)    12 (+1)    6 (-2)
-Claws. Melee Weapon Attack: +5 to hit, reach 5 ft., one
+
+**Claws**. Melee Weapon Attack: +5 to hit, reach 5 ft., one
                                                              Proficiency +2; Maneuver DC 12
  target. Hit: 7 (1d8 + 3) slashing damage. If the tiger
                                                              Skills Perception +3, Stealth +4
@@ -38543,7 +41309,8 @@ Claws. Melee Weapon Attack: +5 to hit, reach 5 ft., one
                                                              Keen Hearing and Smell. The wolf has advantage on
 BONUS ACTIONS
                                                                Perception checks that rely on hearing and smell.
-Opportune Bite. The tiger makes a bite attack against a
+
+**Opportune Bite**. The tiger makes a bite attack against a
                                                              Pack Tactics. The wolf has advantage on attack rolls
  prone creature.
                                                                against a creature if at least one of the wolf’s allies is
@@ -39867,8 +42634,8 @@ Character Appearance                                 Followers & Strongholds
 
 Character Backstory                                  Allies & Organizations
 
-Equipment                                                                    Prestige           Prestige Center
- Wt.   Item                    Properties
+**Equipment                                                                    Prestige           Prestige Center
+ Wt**.   Item                    Properties
 
                                                                              Treasure
 
